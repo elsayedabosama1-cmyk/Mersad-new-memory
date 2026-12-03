@@ -1,0 +1,565 @@
+{
+ "schema": 1,
+ "sources": [
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "s01",
+   "mode": "auto",
+   "name": "BBC عربي",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "s02",
+   "mode": "auto",
+   "name": "DW عربية",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "s03",
+   "mode": "auto",
+   "name": "فرانس 24",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "s04",
+   "mode": "auto",
+   "name": "أخبار الأمم المتحدة",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "s05",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "s06",
+   "mode": "auto",
+   "name": "جوجل نيوز: عالمي",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "s07",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "s08",
+   "mode": "auto",
+   "name": "العربية (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "s09",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "s10",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "s11",
+   "mode": "auto",
+   "name": "جوجل نيوز: عربي",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s12",
+   "mode": "auto",
+   "name": "المصري اليوم (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s13",
+   "mode": "auto",
+   "name": "الشروق (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s14",
+   "mode": "auto",
+   "name": "بوابة الأهرام (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s15",
+   "mode": "auto",
+   "name": "مصراوي (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s16",
+   "mode": "auto",
+   "name": "الوطن (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s17",
+   "mode": "auto",
+   "name": "الدستور (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s18",
+   "mode": "auto",
+   "name": "اليوم السابع (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "s19",
+   "mode": "auto",
+   "name": "جوجل نيوز: مصر",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "s20",
+   "mode": "auto",
+   "name": "يلاكورة (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "s21",
+   "mode": "auto",
+   "name": "في الجول (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "s22",
+   "mode": "auto",
+   "name": "جوجل نيوز: رياضة",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "s23",
+   "mode": "auto",
+   "name": "جوجل نيوز: الدوري المصري",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "s24",
+   "mode": "auto",
+   "name": "الشرق للأعمال (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "s25",
+   "mode": "auto",
+   "name": "المال (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "s26",
+   "mode": "auto",
+   "name": "البورصة نيوز",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "s27",
+   "mode": "auto",
+   "name": "جوجل نيوز: اقتصاد",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "s28",
+   "mode": "auto",
+   "name": "جوجل نيوز: البورصة المصرية",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "s29",
+   "mode": "auto",
+   "name": "جوجل نيوز: أسعار الذهب",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "s30",
+   "mode": "auto",
+   "name": "جوجل نيوز: الدولار والعملات",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "شؤون إسرائيلية",
+   "id": "s31",
+   "mode": "auto",
+   "name": "تايمز أوف إسرائيل بالعربية (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "شؤون إسرائيلية",
+   "id": "s32",
+   "mode": "auto",
+   "name": "i24NEWS العربية (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "شؤون إسرائيلية",
+   "id": "s33",
+   "mode": "auto",
+   "name": "جوجل نيوز: الشأن الإسرائيلي",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "s34",
+   "mode": "auto",
+   "name": "جوجل نيوز: صحة",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "s35",
+   "mode": "auto",
+   "name": "جوجل نيوز: وزارة الصحة المصرية",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تكنولوجيا",
+   "id": "s36",
+   "mode": "auto",
+   "name": "جوجل نيوز: تكنولوجيا",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تكنولوجيا",
+   "id": "s37",
+   "mode": "auto",
+   "name": "جوجل نيوز: تكنولوجيا مصر",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ثقافة وفن",
+   "id": "s38",
+   "mode": "auto",
+   "name": "جوجل نيوز: ثقافة وفن",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ثقافة وفن",
+   "id": "s39",
+   "mode": "auto",
+   "name": "جوجل نيوز: الفن المصري",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "منوعات",
+   "id": "s40",
+   "mode": "auto",
+   "name": "جوجل نيوز: علوم ومنوعات",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تعليم",
+   "id": "s41",
+   "mode": "auto",
+   "name": "جوجل نيوز: تعليم",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "حوادث وقضايا",
+   "id": "s42",
+   "mode": "auto",
+   "name": "جوجل نيوز: حوادث",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "سياسة وبرلمان",
+   "id": "s43",
+   "mode": "auto",
+   "name": "جوجل نيوز: البرلمان المصري",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s44",
+   "mode": "auto",
+   "name": "جوجل نيوز: محافظة الغربية",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s45",
+   "mode": "auto",
+   "name": "جوجل نيوز: المحلة الكبرى",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "شؤون دولية",
+   "id": "s46",
+   "mode": "auto",
+   "name": "جوجل نيوز: شؤون دولية",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "مقالات",
+   "id": "s47",
+   "mode": "auto",
+   "name": "جوجل نيوز: مقالات رأي",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s48",
+   "mode": "auto",
+   "name": "جوجل نيوز: تحقيقات وتقارير",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s49",
+   "mode": "auto",
+   "name": "جوجل نيوز: المحليات",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "البورصة",
+   "id": "s50",
+   "mode": "auto",
+   "name": "جوجل نيوز: مؤشرات البورصة",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s51",
+   "mode": "auto",
+   "name": "القاهرة الإخبارية (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s52",
+   "mode": "auto",
+   "name": "إكسترا نيوز (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s53",
+   "mode": "auto",
+   "name": "dmc (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s54",
+   "mode": "auto",
+   "name": "MBC مصر (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s55",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s56",
+   "mode": "auto",
+   "name": "الجزيرة (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "s57",
+   "mode": "auto",
+   "name": "الشرق للأخبار (يوتيوب)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s58",
+   "mode": "auto",
+   "name": "جوجل نيوز: القاهرة الكبرى",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s59",
+   "mode": "auto",
+   "name": "جوجل نيوز: الإسكندرية والساحل",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s60",
+   "mode": "auto",
+   "name": "جوجل نيوز: الدلتا",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s61",
+   "mode": "auto",
+   "name": "جوجل نيوز: الصعيد",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s62",
+   "mode": "auto",
+   "name": "جوجل نيوز: القناة وسيناء",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "s63",
+   "mode": "auto",
+   "name": "جوجل نيوز: المحافظات",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s64",
+   "mode": "auto",
+   "name": "أريج (صحافة استقصائية)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s65",
+   "mode": "auto",
+   "name": "درج",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s66",
+   "mode": "auto",
+   "name": "رصيف22",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s67",
+   "mode": "auto",
+   "name": "إنكفاضة",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s68",
+   "mode": "auto",
+   "name": "حبر",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s69",
+   "mode": "auto",
+   "name": "مدى مصر (جوجل نيوز)",
+   "ok_last_run": true
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "s70",
+   "mode": "auto",
+   "name": "جوجل نيوز: تقارير مصرية",
+   "ok_last_run": true
+  }
+ ]
+}
