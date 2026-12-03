@@ -1,5 +1,5 @@
 {
- "items_considered": 3456,
+ "items_considered": 3554,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -145,9 +145,15 @@
      "id": "a1cdba00d8a00",
      "outlet": "الأسبوع",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zTEs4dTgwbllxb3hieks3QjdvZWktVnpGUkhvZEhBbGw5U0FUU3BzUG96RWthUThaMXZYZ2IyNWZ3NWlzNGw2Uw?oc=5"
+    },
+    {
+     "at": 1796324624000,
+     "id": "aec47bbf04601",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxONElMa0RlNWMxUEtwWFNYOERtMjZpbTBmTnUyeF9QOVNVX2xBMVFNLUpmOHlaS05nazlzanROdW9PQ3VJczEtTEVtZ3UxWmVPTXlSTVF3cHpYUm9qdjRQN3RLb2p2MmN3U1ZYcHQ3RXRxSnZqRGd0MDZFMERabGRXXzJGZWpleUZ1ZWFZMFZZX215SldyY1RHMUZWS3dfQk1HZ3JYYVQ2S3NtWWlEZzJCTGVVNXF2QW1DeFAtUGpCSWRiSGExQUE2eDZuWE51QWhxemc3Y1pXY1diNXpjTjVDWURMSlJxejFhUGN2a0M2clhneU5ESklUbkluMFF2VEFPaDRsaEhUMHlqUjdJRjViOGJ6eEJYVDAtQTdDaS0xSE1vMW1WOEFORTF1aHJNdThidm4wdmswSGZ4cldrM25pNmQ4Wjh1QW9vZEc1OTN3blBrWkRkVlgwV1VjNXE5VXdvdHNNdThLaTNBamV2Ri1zYkoyTWRmVkY3MnlsT3RrODhRWXdSNEFnOHI0NDVzTEI5cG94cUJn0gGQA0FVX3lxTE4xdXl4eGVWMHNSNFNqdDRrTTV6bmJLeTQyRXdVX0xrTks3bG5qeHpXWmdrbldHS08xclBxeGFOMzhaaVZ1V2lIZVZHTk5ZYmlDenhvV0djUmdVcC1YMUE2MTJoR2VmNlh5dUs2SVhOQ1RJZHZqTEtWZzVTd3RhRzdpNE1rNkhlSGZGMEpyaml4ZDQ1aEZFektYR2g2T1dReUttdGU2N2RwM0lacmNWdlhtak4yc3p1V2NyQXNTVHBPTC1PSGhoWlI2a2ItUWd2c2dYTTJnVHZKUklkMUlrZVZMUG9HMG96LWNCSHdCajNPc0l0S3NHVTZrNkQ1QUVFLWJOOEJ1b0kxMW1Fb0FiN0ZrMFphWG9DREdoVFM0R3JjQ00zRXpmZUQ3U0g2RXpNbWJzMExtSGxvY25Nckw5SEl3WUREU3luOVFodjFGb2F1T0x0N0tPUVRpYnRQa2QzcFZvMFVmMDR4RW9tSDhaSmRoenlxbGx0b3hTODFteGdGMXhRUVN2cDlIdUZHZHdTbUs?oc=5"
     }
    ],
-   "last_at": 1796316105000,
+   "last_at": 1796324624000,
    "outlets": [
     "CNN الاقتصادية",
     "أهل مصر",
@@ -993,6 +999,51 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1796283116000,
+   "id": "s9917b9390c",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1796283116000,
+     "id": "a4baf8277ad6e",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZ1p5NDF6Ti1OZzhYN0c1ZjFGOU4zU0hOSGFHSjNXZThZUnR3SHVTUmtOZXNjVTIzNy1GcWxHWjZTTXRpc1JMVFd5Y1lLMkc2UVlZa0xfWWViLXFQ?oc=5"
+    },
+    {
+     "at": 1796283740000,
+     "id": "a9701c2f7e00f",
+     "outlet": "جريدة البورصة",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yTTBhN1J3SUFSRC1oUTZSdVBwS2F3Q0stTTJjaVRpcmZpTFF2c0cxTE9aamtQbnhDRTV1RmR1bGtXZTJjQmgwX2NSRnJ1b1c1dTJUZ1pB?oc=5"
+    },
+    {
+     "at": 1796303704000,
+     "id": "aceafe63c50a5",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/03/2011137"
+    },
+    {
+     "at": 1796319420000,
+     "id": "a25cdbde488c0",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCay1XSUNDZWRSU2U3S19ya0N1WTRCUGd6VTA1cGNQdmVmV0tPRlNCMnNwbmJRR01OZ1MyQ0dmZFJkVXR2clA4WUZlQkJIYWpxNGJPaTV3?oc=5"
+    },
+    {
+     "at": 1796324100000,
+     "id": "ae65900890c7f",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNm83WFVuLWY2ZG5fWGk0RjRYbkh4NWVXejh1T294MVRTWUVlN3lXMy1ROTd6YkZuYTdiYXhJeGU4NUpFOThWbmxidk5meVVLSkZmeU1B?oc=5"
+    }
+   ],
+   "last_at": 1796324100000,
+   "outlets": [
+    "البورصة نيوز",
+    "الوطن",
+    "بوابة الأهرام",
+    "جريدة البورصة"
+   ],
+   "title": "سعر الدينار الكويتي اليوم الخميس 3-12-2026 في مصر.. اعرف أعلى سعر للبيع والشراء"
+  },
+  {
    "first_at": 1796251200000,
    "id": "s018d4463e2",
    "independent_outlets": 4,
@@ -1080,45 +1131,6 @@
    "title": "سعر الذهب الآن وعيار 21 في مستهل تعاملات الخميس 3 ديسمبر 2026"
   },
   {
-   "first_at": 1796283116000,
-   "id": "s9917b9390c",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1796283116000,
-     "id": "a4baf8277ad6e",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZ1p5NDF6Ti1OZzhYN0c1ZjFGOU4zU0hOSGFHSjNXZThZUnR3SHVTUmtOZXNjVTIzNy1GcWxHWjZTTXRpc1JMVFd5Y1lLMkc2UVlZa0xfWWViLXFQ?oc=5"
-    },
-    {
-     "at": 1796283740000,
-     "id": "a9701c2f7e00f",
-     "outlet": "جريدة البورصة",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yTTBhN1J3SUFSRC1oUTZSdVBwS2F3Q0stTTJjaVRpcmZpTFF2c0cxTE9aamtQbnhDRTV1RmR1bGtXZTJjQmgwX2NSRnJ1b1c1dTJUZ1pB?oc=5"
-    },
-    {
-     "at": 1796303704000,
-     "id": "aceafe63c50a5",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/03/2011137"
-    },
-    {
-     "at": 1796319420000,
-     "id": "a25cdbde488c0",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCay1XSUNDZWRSU2U3S19ya0N1WTRCUGd6VTA1cGNQdmVmV0tPRlNCMnNwbmJRR01OZ1MyQ0dmZFJkVXR2clA4WUZlQkJIYWpxNGJPaTV3?oc=5"
-    }
-   ],
-   "last_at": 1796319420000,
-   "outlets": [
-    "البورصة نيوز",
-    "الوطن",
-    "بوابة الأهرام",
-    "جريدة البورصة"
-   ],
-   "title": "سعر الدينار الكويتي اليوم الخميس 3-12-2026 في مصر.. اعرف أعلى سعر للبيع والشراء"
-  },
-  {
    "first_at": 1796296440000,
    "id": "sc569e0886a",
    "independent_outlets": 4,
@@ -1158,49 +1170,43 @@
    "title": "السيد الرئيس يحيّي أبناء مصر وبناتها من القادرين باختلاف في اليوم العالمي للأشخاص ذوي الإعاقة"
   },
   {
-   "first_at": 1796251560000,
-   "id": "s8982e036e3",
+   "first_at": 1796305260000,
+   "id": "sf69d96b193",
    "independent_outlets": 4,
    "items": [
     {
-     "at": 1796251560000,
-     "id": "a420e6d724726",
-     "outlet": "DW عربية",
-     "url": "https://www.dw.com/ar/الإمارات-تعلن-الانسحاب-من-المجموعة-الرباعية-بشأن-السودان-والخرطوم-ترحب/live-80088858?maca=ara-rss-ar-all-1125-xml-mrss"
+     "at": 1796305260000,
+     "id": "acc7e3338a5c3",
+     "outlet": "الرسالة نت",
+     "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPZHVkdFAtYURMN3dYM1dqS3dtR2dJUnktSW5Sc0ZpSmFwa09tZWhTMTNSME1BRDhyWXllZkEyOFlCc3MxQ01RSjRiUzBWT0JyblBHQW1fWW8zUWNwVmhOeFlMWWhHck9FRVFoT1g4djVpdUFiNDQ1djEyX0VSbXJkQ3R3V0RIZmVQczE0RldaQU5DVUhIcVVPNGdaLVFqVy03dXF4SUZPNGZFZExQQ3dRdnoxaERYbGUzVjRIOWp6eVRjdjY0THFRMkVGa2laMVFjQmp6UWJiU0xPMjM3djRpWjJxTDN6U0I3M3p0YWxELUJITUFlbGF5NlpSUjdBR0p4aHdjT01JV0NVRHlyR3J6UW8wZXNrZE9UNHN0b1ZSbTdDT2k3Z21oTkNYN2hNVWpjN3JGMDF3U05PTUxXS2pCdEs3RkVtaXdCTEs3U0NBOUFtb3ZnaTlSNGZtSjNNQVJvdm1TQzNzeXp1TkV5QmQ2T2loMTJMWmtkU1d2eVlDRkdlaWpLRzVfNzFvVkZCel9YOVVtWlRJaWFVY1NaR0J5RzNId3NUTDl3b2Nmb3I0dE1KVnY1YkZfalNrb21VZTF6SGNkNFF2UmEyYV80bmszNndZblhfS1g2MWpCaExfU25HUlRvaVg1V1h6LTk5S1FJdnpsZGtVTjhBMWNucnZoaldLaHNaeWZZeVFoNHBuR1NEb1hzUHNkQXdMSVZTRGJBNUFrSnlLLWlPQQ?oc=5"
     },
     {
-     "at": 1796253588000,
-     "id": "a40f1bb963a25",
-     "outlet": "الشرق الأوسط",
-     "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNNWdiQkF3LVI5aUpCQ1JwR0llUkg5NWg2NHhRZmQwODRsbkhiQklXakx5QlFCVDZvSUJ5TENkaElGU0hrMC1SN3cyQTBaeTFCQXdCU1d2WFVDNUJzdGxmX1BvaWsxZDJFYndtdVYxZlpBbDdxMlZRcVdIN1V0ckFuakNra3ZUNXFEMTFBaTk0eFZ1SzJHa1h6UHB2R1JLT2FicVV3R3NYX3VDS29EZWpycUJmbFpPVFd1SWc3Tkk3Qkx3M1dyVWcxRWpmaWE0Tk5OWWRXZEFwZHA0eWd0dDZ0ZkNSakpJUHltZ2lqckdIUTZBMkdGa2t1cjVuS3Q0anlsY0lDVGNOY05LUDZQV21UMGxQazhCQlBYcTFZTVJuelNEdDV5Q1FzY1FHd1ZSQlYzNVpCMVU3bjVMUEkzTHh3bHZKMWM0OWxwb19raUFyY3hxbnZXMXY0cU5zVTRvbjdDV1N1WEVSS3dNV1djVF8wcXIxbnJUaXNIRGl1RHNjUVFZSUt1U01OYkZVZUoyVUJ2RTJtbE9mcjhQbnZKMjVzc1FCenQ4b1BjTUM0NE9ydk9TN2FLLUZRMmVrVVFPbjg1bWd2WHhVRkVsR01UdXBHV1Bla2RvQS1QdDBxSUlqc202eHBlOWdfbTVJTQ?oc=5"
+     "at": 1796306100000,
+     "id": "a7eed05b43907",
+     "outlet": "وكالة سوا الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPN3BQc1djZmZONXlqamxZWTg1YjdSNW02U0VPOFk3ZHhuZzlqS05QdmttTWdhaHZ0elhLNE4wMkE5Q0VNZ1I3ZDVpNEkybmlnS2Flc3RrdVgzeTVTMXhXblZwcFNoeGFFUU5QUjFmenpfS2VVLUZRMEFwRmh4M0x3SHdfWUFxd0FFMjRFZVBsbFJualRZMVNYZkViMFVMSXhud3Z1alBDbVhnZm1Fcm1hc0FTdV9WaDh6c1NqbmFPZFNnWjIzTWhyZTlSeGFINmVRYjdEUFcyaG1MQUZ1ZzFGazRfbWJhTlE1UmdaU2hNNDhtcGRFMGIxT243c3ZUeHdza0tETVJDeDluOWpYcjN5d1dYcmNfeWlpWTd1cjZLUkpZbHFJTVZaS1BETTY?oc=5"
     },
     {
-     "at": 1796282802000,
-     "id": "ad096fc65a56a",
-     "outlet": "سكاي نيوز عربية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=GSFyrch-WbU"
+     "at": 1796311800000,
+     "id": "ac878e876fed7",
+     "outlet": "بوابة الفتح",
+     "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxQd050UEREcWs5WmtDdDJrLUpXcGVURmpaNUp5NU1SNW9Fek5EaC1sRTktZGpqUTQzb2RtM05ZUGZvSjkySkk3WFliQko3Qnh6SVBEZ2xnTmZWV3BENjZQTk5Ga2tySElab2FvelJfQXdpaHhadV9qWUtSRnlLWUdpcnlCMGhQMV9EQks2eTh2UllYQXVvS0w5SllmUjROVnJtR2hDV18yck96YmpxdmhmZVhIRXgxcGFpZW1JUzhORFpnSXVON3ppYm9KYnZUZjF5ZmdCNDRhcnVNM05yY1RDQmxlTmtOM3dtSmEtbk9SRi1ZNGJJVDh2LThuSERtSzFsZG1uVFpmb0laWTB5WkxSSkdJYTd1S3Z3T1JGNmhxZjZGUG53N09IN1ZwTFVIdTJKY2wtejBhMS1obWh0TDJ0aHotMTJHTE9HMmZQbDBzQ2k2UkZsNmd1NmdGSjN1dHJLTGZ1WThsZDFENndwZnhmY1dsazk0RV9mRVh6YWQ3eEp3VTRxal9UTU9FRnhfN01mYW1rYmdiMDVjQjR6d0VHd0tUZ2ttQWl1ZGZybUdPVnRLMS1tRkl6cEdobXA2Tk5KU1NlV2F4Q1lnMGFZa3dXOUg5TGNkMXhDNGxyVzdtWkR1X3RqZEVIWTdlMmgyeGFuQnJEMXFyYnlpQTJmN1BJSUtWZ3VaYTRmRldlYUNiR09WemtBUS1haDFwRlRWN2h6MVZiZ0czZ1I1QnRUTHgtWGJ5QVlSOWtrSk5mQ3lzU0tWbUp2OTl1WXJxNGcwckowR1NOQzdwZHZOdHZnNEpvYnRFYlJKUWhtVkREUlR2dXNHRjdvd0FBbGhzazNhTllwc1JvcXhUclVCV2FJMHJYYmk0RldQdU1TNVZVX1JIU3lOUFBYT1JiTDgzT2F1N0JlY2hr?oc=5"
     },
     {
-     "at": 1796283086000,
-     "id": "a668524e2a66f",
-     "outlet": "سكاي نيوز عربية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=9N4-Uq13QGo"
-    },
-    {
-     "at": 1796310753000,
-     "id": "acd8f08d4c821",
-     "outlet": "BBC عربي",
-     "url": "https://www.bbc.com/arabic/articles/cmr4gk24nke9o?at_medium=RSS&at_campaign=rss"
+     "at": 1796312703000,
+     "id": "ac5d5620becf7",
+     "outlet": "الجزيرة (يوتيوب)",
+     "url": "https://www.youtube.com/shorts/iFCLEeMikx8"
     }
    ],
-   "last_at": 1796310753000,
+   "last_at": 1796312703000,
    "outlets": [
-    "BBC عربي",
-    "DW عربية",
-    "الشرق الأوسط",
-    "سكاي نيوز عربية (يوتيوب)"
+    "الجزيرة (يوتيوب)",
+    "الرسالة نت",
+    "بوابة الفتح",
+    "وكالة سوا الإخبارية"
    ],
-   "title": "الإمارات تعلن الانسحاب من المجموعة الرباعية بشأن السودان والخرطوم ترحب"
+   "title": "وزارة الصحة تعلن توقف خدمات النقل الطبي ونقل الطواقم بسبب أزمة الوقود"
   },
   {
    "first_at": 1796162520000,
@@ -1758,6 +1764,38 @@
    "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ6 محافظات (تحديث)"
   },
   {
+   "first_at": 1796288898000,
+   "id": "seaef170326",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796288898000,
+     "id": "a934720bb629a",
+     "outlet": "التعمير",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5Zll1cGxpZDc5RFNaS3NxN0Y0ZVdrNExmM1I2anBjeFV0ZGNzZ0pvR041b0x3MlZlcVZkTG8yZ2xuekFYT0NlZlh1bUlxZw?oc=5"
+    },
+    {
+     "at": 1796289321000,
+     "id": "a512cfa57fa53",
+     "outlet": "موقع مصر الإخباري",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRXAzeHNWSmthd28zWVFvRV9fVm5Hb204bU5rd21Bc1VDaml6R0g2Rk5XdzdwUk9yX0xveFJUb2JQaUR0djJIQUcwYy1sY1ptMjFpdmtVa09BNEpzMFR4QVJkclJsRXdMTjlibGJPWVRGT2FXYXBoU2g5NnBRTjZEWFlwZURZUHNPZGEyQVJMSkFtYUpKX0dYSHNtM3ptel9kVmxQaWRJZ01zZS1SWWtsYk84TDVoMzRLand6MGJJQVZJS01NQVFnb0p0T3RxUklwZ29KTDlZMm04bmExa1dleW5TSXJuMHc2SjktVTRHZ2UwZ0R5V1oyeHdoRzlYVV9KbjJ5bHBza1dkaTlhSHNWZ1JLLUZyQ3A0a2oyVjVVUUhnc1k?oc=5"
+    },
+    {
+     "at": 1796324340000,
+     "id": "a8cfe001bb45e",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxPWDlaQmZ3RmtXcGhfV2llVHJTeFVRXzN0SjVrWWN2MmQ4Y3VEZjBzQmJiZ1dYbzlVdUpnenhyLV9QQXY4Umx2cWlrN1FoMFlrRmlqbXl5OU82d2gyY3JGOFFkS3h4VFRkM1Y1M2ZlZ1gxWHdrWks5eWF3bVNHSXZDUDFNbWUzVlp1LUYyaUlTOXFWb0V5WldUS1JmbmlUVU1Xb185b3AyTEJSbXZYSlprSHA0cUNabmJiRFlhdG9jWmtrcG14eUZuWjEwSmRwNnV6SWpEVnNicDBnVFhab3U1TTJ6V05KSUxtNFpvNWJFMy1SMXdGNkdPTnBxeldnTzVKUWJRTzF1RUgtdkRqOWdJNlhiX3BLWWEtb052NnIzZWZyaFB3dlBFdDhDNmxybE0xZ3VKbk5KTHY0QThTV0JER0pPcEJnSlhEMVBMVDBlVnNJb2EtMjhRRFc1ZUVidEZieEMzenItWWNaYV80amJwZUtQSFZnY2lKaXpURWRyOGdFNEZsNFBFQmNUUGlPaURFdjRLMVBnUl9aUGVVWGFIei1OOV9mZ083NUwyQ09XTkMxYzdMSmlwVHFqeVk4TG5ZNE1hMzltX0p5d3NuNWMzeUU1Rm4zNm1aSHNxdFJEdS11Mko5dmJka21SQXItOUYzcE9TRF82VFRnSnl3cDhsZmFIS0hSX3JOcXFwcmxqVGZzWENXNVg2RlBrRVl2OWtfcEtQb1lvMmRhLXlRalRGRU9kblVzd9IBuwRBVV95cUxNM1dKRkN6b3dzZUFyNFhWZEtScm9SaVB5MmVidDVVX3Fqbm1DV2ViMzFFbVJPRTRlOUhjYXBOVjRJaml5d0tFZjlQS2MwVWNUeWI5OVhobmktTjdiVzJFMnhNaThnZF9ncUFSRHBERlZkd2FSQWJTYjg0eU9pd2I4OFY1X0dpZ2dZWGpWTzFpZEVpblBvOVcwaUFySXREMFIwTnZLa3VvdlhyTUVFZnBrYU8yYlVLdDhFOEtDTWQ0Nk44WWR1RzZpQkF1N2o5VXhBNHJkSDRDLU9KZVMyNHRPbzgxUVZLNm84QXVnTGhtRWNpbDVsSE1jQmlTNlVYUmQyU2tfWDBVcGhIblRNMzl1bXVqV1IwcW92dVFrNlJ3Vkc2OHQ0RTFmTjI2eTAzV0IxZ2czZGVsOEFndGtBa3BZeGdXM0ktZjlNRVJRQUFyV0h5b0xBMnhNM3Nna2xRS2NERDZNVzJhdFNsUmx6V2xiSDVsdi1xS2VGYkRQU0tJb04zaTNhUkxjQzBEbTdTQ0d3ckJuQ00tRng2X3VMWkNsZXlkNHNCaEliQm5pVEpHMGsyaWxzLWZCXzNqM0M3cjl3OFpiWnI1M09SNXl5elJTV0NSaC1sQVpfa0o0VU1yc1h1akRDSWZrS0pHc2ZEZEVYNmhKd2kwRkJEN215WHQ3YVJBZ0hYenVDNXk1QjR6cXB3VUs2UVktWENPTmw4UzdwQTRiZXpzclFvd2FMWktrb2F2SFlhNy01Yno0?oc=5"
+    }
+   ],
+   "last_at": 1796324340000,
+   "outlets": [
+    "Masrawy",
+    "التعمير",
+    "موقع مصر الإخباري"
+   ],
+   "title": "«معلومات الوزراء» يطلق مجلة «صوت جيل Z» لتعزيز مشاركة الشباب في الحوار وصناعة القرار"
+  },
+  {
    "first_at": 1796296080000,
    "id": "s4af5241d4f",
    "independent_outlets": 3,
@@ -1843,6 +1881,12 @@
      "id": "a96afa38cd34a",
      "outlet": "بوابة أخبار اليوم الإلكترونية",
      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOcnEyRzhjV2hUMXgwSDB2TE9fSGEzazR5cE40X2hUU0VDdV9wRHgxSlZlLVVScmpJc2hGTVh1TXNrU2pvWUZvXzhUMnVscHJKSG00LUptSjVDM2R0RUJDa0lQVGgtUU0xWGtHZ1hCRDdoVE4yMVFyOUtieExSV0VUN2dSSF9JVXBRZ3VXcXhiRmVwa2syeVh5ekt3TmRnOTA4bDlpY0xVQkNmZGF3Q2JodVBINnd4M0NWTXV1VUZvWTlQOUg0cXpYQUVOcXRkeE9CbURfajBoSXdrdmdoSDdpU1RSMms0S2xZTl9Nb2dLTEdmVTF4OWdwTDNwU1Z1bko0MnVfVmtTWGhCdUxKc0ZtSjF3dHViQUQ4ODg2OEhfVTVON0E5RHpwa000Z29xdzFoQl93WFJmdGtHellIMkJEb3J0RmFSVWdZSWVrRXB1NzBoX0NFbEt3SUl0OTh5TnNrMF9ZYkZ0V25VVXNaclRoNlJIWHBrRzQ?oc=5"
+    },
+    {
+     "at": 1796319840000,
+     "id": "a89703ed0c956",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDZ3NHYkJqMzBwSDZRN3diMG5ENWNRWnRKV2dHSk03TXRQM2tfdTZBZmpaSDlFVG5tSWwxTl9NeW81MFZSRzVjNExaRmhqMTVaNGlYdE1R?oc=5"
     },
     {
      "at": 1796320260000,
@@ -2116,36 +2160,36 @@
    "title": "وفاة الفنان تامر مسعد أحد أبطال مسرحية الحالة خطيرة جدًا"
   },
   {
-   "first_at": 1796305260000,
-   "id": "sf69d96b193",
+   "first_at": 1796310257000,
+   "id": "seba45f460f",
    "independent_outlets": 3,
    "items": [
     {
-     "at": 1796305260000,
-     "id": "acc7e3338a5c3",
-     "outlet": "الرسالة نت",
-     "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPZHVkdFAtYURMN3dYM1dqS3dtR2dJUnktSW5Sc0ZpSmFwa09tZWhTMTNSME1BRDhyWXllZkEyOFlCc3MxQ01RSjRiUzBWT0JyblBHQW1fWW8zUWNwVmhOeFlMWWhHck9FRVFoT1g4djVpdUFiNDQ1djEyX0VSbXJkQ3R3V0RIZmVQczE0RldaQU5DVUhIcVVPNGdaLVFqVy03dXF4SUZPNGZFZExQQ3dRdnoxaERYbGUzVjRIOWp6eVRjdjY0THFRMkVGa2laMVFjQmp6UWJiU0xPMjM3djRpWjJxTDN6U0I3M3p0YWxELUJITUFlbGF5NlpSUjdBR0p4aHdjT01JV0NVRHlyR3J6UW8wZXNrZE9UNHN0b1ZSbTdDT2k3Z21oTkNYN2hNVWpjN3JGMDF3U05PTUxXS2pCdEs3RkVtaXdCTEs3U0NBOUFtb3ZnaTlSNGZtSjNNQVJvdm1TQzNzeXp1TkV5QmQ2T2loMTJMWmtkU1d2eVlDRkdlaWpLRzVfNzFvVkZCel9YOVVtWlRJaWFVY1NaR0J5RzNId3NUTDl3b2Nmb3I0dE1KVnY1YkZfalNrb21VZTF6SGNkNFF2UmEyYV80bmszNndZblhfS1g2MWpCaExfU25HUlRvaVg1V1h6LTk5S1FJdnpsZGtVTjhBMWNucnZoaldLaHNaeWZZeVFoNHBuR1NEb1hzUHNkQXdMSVZTRGJBNUFrSnlLLWlPQQ?oc=5"
+     "at": 1796310257000,
+     "id": "abe46b8dcc4f3",
+     "outlet": "الجزيرة نت",
+     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOeGxON0ZnWGlQOXNITklkU0RRazhRRFREaGdmQTF3dkFsMGtiWUFTUkVMZjVnX2FvRkptTHpVekROYjZ1RXYtMHRoSm04bG5scEVadEZtc2RoSnprQnFiY19WYWt5YnlDYzlRTExIeV9iQjBfYThmbFRnNi1YLUtKek5LMFRUY2dRcXBiTnZ5WG9keHJGNlpVckszdzNEb2h6WEFXd0h1NDFOa1VFTzhoNzJNbkJjeVBSejFYNlQ1OVFlTjdmazNlcmxBVGhUcXp4QWVmWEd6WkVDRTJMQ0F6dTVTUjhucE81NmxENkVrWXRUSmpfYTNRQzJuVDFfNVNFcFFMbnBkR2NPUVE1MHJNVEpWdVV2M2w0SzhlSVY4ZFVYYnViSG5IYWVVb2dveHpnVGRBd2Q2bGpqUC1NMVp6VlZSOG9KRDZEeVl1TGRjYllZOVo0cm5nNDNRR3E?oc=5"
     },
     {
-     "at": 1796306100000,
-     "id": "a7eed05b43907",
-     "outlet": "وكالة سوا الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPN3BQc1djZmZONXlqamxZWTg1YjdSNW02U0VPOFk3ZHhuZzlqS05QdmttTWdhaHZ0elhLNE4wMkE5Q0VNZ1I3ZDVpNEkybmlnS2Flc3RrdVgzeTVTMXhXblZwcFNoeGFFUU5QUjFmenpfS2VVLUZRMEFwRmh4M0x3SHdfWUFxd0FFMjRFZVBsbFJualRZMVNYZkViMFVMSXhud3Z1alBDbVhnZm1Fcm1hc0FTdV9WaDh6c1NqbmFPZFNnWjIzTWhyZTlSeGFINmVRYjdEUFcyaG1MQUZ1ZzFGazRfbWJhTlE1UmdaU2hNNDhtcGRFMGIxT243c3ZUeHdza0tETVJDeDluOWpYcjN5d1dYcmNfeWlpWTd1cjZLUkpZbHFJTVZaS1BETTY?oc=5"
+     "at": 1796312071000,
+     "id": "a4e4593a743ad",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sVWg3c3VtbElIRThmYzUxMnJUWkU2Uno3Q3BvY1poaGdMdjN0V29tYjF0V0xrMEF2elRpdFpTVjJkU05oTFo0bTdkd2lWODhSenBB?oc=5"
     },
     {
-     "at": 1796312703000,
-     "id": "ac5d5620becf7",
-     "outlet": "الجزيرة (يوتيوب)",
-     "url": "https://www.youtube.com/shorts/iFCLEeMikx8"
+     "at": 1796313466000,
+     "id": "af47bc0b111a5",
+     "outlet": "جريدة الشرق",
+     "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQOGRSRHI1bWlXZ3dpSnBJRlAzbDcyRG1CamRhbG56T1FtcDBmUWU3dWM2NEQzbUpvOWgya0RhREZzYU5vekpGMHFNc3NHX09JVDYxbkZwbWMwWDZrUkZfbzNoSm1fNnlwQzk0SUJ3a1hXWkM3Q1dlNDJmQ0VQVkpoQlA5dDhEN0t6eXJ4ZmVMSEw5THlacVVnbnJ0U3BCYXB4cDZqVFBSX2tEam1FQllfd3BGUTUwREltazB5clVmTkhscGp2QXpLUE41ZWZhRTNRVjFjOWlDQ3JDMDd3bWZ3WXUyUUpGZUJZb2ZWUU1iLUM1dzhDM2lRWmtSWkpoNk9CN0gzR3M0emtmcGJnVlZwZ1Fsc3dDSVBKdEpXb3hFbXlxR2xTb1p0WVMydzVucEFYd2hfTFdZbTZqYk5sSUR0alZ0ZlJrU1I1SmZxX0pjcG14YnNMUHB2dFFMUzNSRlliSmZTMldVQ3VJYkEwekZ6NUY2SmRpSWtVZkROY1lGNFB4MnhSZmp1b20yckw5bV9kc2hN?oc=5"
     }
    ],
-   "last_at": 1796312703000,
+   "last_at": 1796313466000,
    "outlets": [
-    "الجزيرة (يوتيوب)",
-    "الرسالة نت",
-    "وكالة سوا الإخبارية"
+    "الجزيرة نت",
+    "جريدة الشرق",
+    "شبكة تواصل الإخبارية"
    ],
-   "title": "وزارة الصحة تعلن توقف خدمات النقل الطبي ونقل الطواقم بسبب أزمة الوقود"
+   "title": "الأهلي يعلن حسم النزاع مع بيراميدز حول لقب الدوري المصري موسم 2024-2025"
   },
   {
    "first_at": 1796282004000,
@@ -2242,6 +2286,44 @@
     "يلاكورة"
    ],
    "title": "دونجا الزمالك يتحدى المنطق أمام مولودية الجزائر"
+  },
+  {
+   "first_at": 1796251560000,
+   "id": "s8982e036e3",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796251560000,
+     "id": "a420e6d724726",
+     "outlet": "DW عربية",
+     "url": "https://www.dw.com/ar/الإمارات-تعلن-الانسحاب-من-المجموعة-الرباعية-بشأن-السودان-والخرطوم-ترحب/live-80088858?maca=ara-rss-ar-all-1125-xml-mrss"
+    },
+    {
+     "at": 1796282802000,
+     "id": "ad096fc65a56a",
+     "outlet": "سكاي نيوز عربية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=GSFyrch-WbU"
+    },
+    {
+     "at": 1796283086000,
+     "id": "a668524e2a66f",
+     "outlet": "سكاي نيوز عربية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=9N4-Uq13QGo"
+    },
+    {
+     "at": 1796310753000,
+     "id": "acd8f08d4c821",
+     "outlet": "BBC عربي",
+     "url": "https://www.bbc.com/arabic/articles/cmr4gk24nke9o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "last_at": 1796310753000,
+   "outlets": [
+    "BBC عربي",
+    "DW عربية",
+    "سكاي نيوز عربية (يوتيوب)"
+   ],
+   "title": "الإمارات تعلن الانسحاب من المجموعة الرباعية بشأن السودان والخرطوم ترحب"
   },
   {
    "first_at": 1796245740000,
@@ -2960,6 +3042,38 @@
    "title": "إحالة المتسبب فى إلقاء مياه الأمطار داخل حديقة النصب التذكارى بالمحلة للتحقيق"
   },
   {
+   "first_at": 1796289750000,
+   "id": "s45589a1c5c",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796289750000,
+     "id": "a5384a34436e2",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxORE1EcGNuX0RpeHpKWkhOYVFMTzF3NUZrb2FqcTRtSVRrNW9pcEV6dkhVODQtTGlPMnd4eTF4OVVWYXNnNVdLRW44Vk1GRE1sTnowc2YwQ25DNFYyUUJaVlBfTmF0dGpaS1RhRmNlVklFZ0RIUHE0Q1NzT041UHhaRC1RN1RuRTk2UWxEMm1qclktS2xWOHdHX1NManhpLTZ4dlZfOWNVZE94cU1VeXdpVXVXQjRldm5UazBtbXl0VGcwRlBJNHQ5aElCbUZwcldFV3V3ZG9vRWtzSml2YXE2RDBiNGxrWHpUcUVPU0x3WnFDSWRscDFWRW1ZQXNWckRUTHZLSV9uQ0czanJtbG9XbXZVZ2JUMHFFdEU3ZThQcWF1ZlBaYTgxd2tDZzdab1RIYk9pYVUzSDlsUGVuZ3VUZ0c1ek5CUG1HVHl6cjZIdlp2OW44b1BvbGN3a1JTUG9Ja0hCUFNQcW1ON0xPRXBxOW9EWUNfOTgwNHQ3QjMxdUhSb1FDS1pRX2NhTjVCMjBFM1kySjhwc2YxbTRIanBlV3ZQMnZqMXBmX0lUVmpodGs2SjZJbkZtakVtQmxGc28?oc=5"
+    },
+    {
+     "at": 1796291579000,
+     "id": "a102f2c1b0c91",
+     "outlet": "صحيفة اخبارنا",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15OVlHbjFoazlCT0FNOWFlN1AwZTFjeHRMOGxFdjhvQmtmdlFRNF9mV1lpZFNGb2F3SWFnRWticXEwblRlaXFNX05QYU5HeU0yU0oyX0ZHRmhzeVpMaFdnbXBDX2pMeGd1S0xfSVc4TWJCODQ?oc=5"
+    },
+    {
+     "at": 1796293200000,
+     "id": "a2ce67cc8c1c4",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxQQUtnQWdnX0ZDTE0tcHotZm4zQVFDd3l0RlBEOWw2NThjQmI4SlhEVFhhSE9kSURoeF9Bd3BjQkxIaEVhMjR3NmNUUmZqYTkzRUF0RVh6NVdNUldyc0tKa1VCODdLanhxeHFZQ1k2QzVGZURZVnBaVHNEa0xCbGV5MVVwcE9OVzBKY3F1djJKZW92Rk5CNHlGQlFTNUZkdWtybWh3Z3Z6NUNrWWF1NFJoSXZfRWlxMnF2czFuQjkzcE9ISEdUbGZNYVlXSnVHWnd4M0VzRHZKdm1oR0tQcS00Wi1POHIxQzZQQ2RFOEJPejFsLUFZVHgzVmJPNDYtU0ZYWnI4MFdLV2tJU2hRTXBHZUlnNlhBX1pJdGU4ajVYN1JqTVltcmFncXA5TEkxV0tkcjRfbWs0R3F1TTZQZXo4NHE0NGJQQjhaYjNOMDNZR2NQQXBrQVNWLS16NjEtMTZTa3o1S0JKM3NranFMaS1JZ19ZNXZPSHZiUGFJOVZuUER0dHppVTRwNEt3TmtHWEFZdl9mMXEtT1ZNVmhIcXZXVVhkMXNpaTFwR2MzQlhxdjhrSXlfcmViSkV5TmxXdlFDYlFOZjU2U2E0VlBDb3FrVTlVd2toMFMzNGdUVFU0eTBFVGZHVHlFRmM3TTVpSEpQX0RSSUM1d3UtU2ZKcTJPNUJBV0w0MTUxMlNtWVNzSG44TmFJMkVCQ3ZHcks4RDVXeXk4REJiTWk0QU9nVVRXd3BISFY4eWlxZi1uVGFSdkx0MlJzVkJ6azNackE4T1N1alpjYkJuR0NKbkg0QlZnNU95eVNhNUdmaDhCNDd0TFFGSmdWd2ZOQ2NQVHB1WEhhTS1RQkYwckFNVndmQThTMUhhTUJwa3dOTnhadGdxbGxWSm_SAagFQVVfeXFMT0ZfcUlTSGhFRGhxbWhZcjNTenI4cUtodEpOd2lCbVJfQi0taFZOa0tSUi1pZ29pY210bXlqOFJjTERpTmlpd3otSmlGUGw2NDkxeFVqV0x6SmMwLTBhRXBPaDNuci1MZGo1X0l4Qy1nSlNDanI1Wl83ZHV1d1Jpc052M2laTEFvUG9tMEhMTVFPNGpQWGVfa252c2RDZ2tzU05RUDByUG9pZFZ1NGdNbUVCcDJpZ1hRS2pqSE02dkY5QXZ6RnBPaDltbk9HVmVVWVFOMnk4UHpBelFIX0R2MHZxenY2cWdwVW03bmRFWlN1R2lMZjFuSGgzLUhrX0FFbEJyV2p2aFoxZXM3WG5ELW15NjRfNzVOQzN3aElqVmFZTE1wczlOcUpVLTRYTU5MRWFGbmhqejZuTk4zaUItYmlmUDRWY0std05pZmtvdXRNQi1KRzhlVG9VZjRZQkl0S3NnMEdla0hweTB5OXlBTkhxSlZ0UTh0VF9ueEhPYWtyT3dRNmI3SzVMU2tWOWF0ZFhGUVV6QUNDejdTZE5Va25VaV9fMlZwSnU0OHNPY1RjbENXS1JpR2VkUlJiWWJPa3lvdGJ3Q1hFZ1FxLVQ5dlExTk9FUUx4ZzQ2NE1UdDk0akZKc3MxbklCemozV3l1cDF1cUs3RUJMdmJNcXBZQjhyYVA3WEhodmpmeXlJc3prTzdDV0ZISTFKWWNIcTdpNWpZSlBJcm5Jb1oxQlZWeWd6cjJ1VUZCRmlpYlNHR2U1WWptaXlWbWVRRnBTa1JYMkJLMXZxVU9LbVN4OVBZcnNRcmRxU1Z6OTU2LUlYUDdpbUh6U08wQWhWNENtOWhHVWhjalhIcnY5ZUJ0TGx3ZlllVGFsNE5UY0w1ZjlqODhHdTFETzY5cWU?oc=5"
+    }
+   ],
+   "last_at": 1796293200000,
+   "outlets": [
+    "Masrawy",
+    "الشرق بلومبرغ",
+    "صحيفة اخبارنا"
+   ],
+   "title": "مصر ترفع تقديرات خدمة الدين الخارجي 23% إلى 24 مليار دولار في 2027"
+  },
+  {
    "first_at": 1796284876000,
    "id": "sfd4cc6ac0e",
    "independent_outlets": 3,
@@ -3566,6 +3680,56 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796324340000,
+   "id": "s49dc86585a",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796324340000,
+     "id": "a66c247e5d4e1",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOM1d6Wm1fdzlvamtKNzA3MmtkbzdRbkNUbWhCaWRIc1FxV2FJc2VPT04xTnBsRFBZWnFrZHc3YW9sNjg3d1pmcmdubDBBbG41MEZSYXZqeVlPRkhaXzg2NnNzRzhFVkQwdUw3VGlBMnVkNElfNl95a3dXelRKNDRxRTl5eGdiUklWb0o4ajk3QVZZaV9TSzlZNHpiNnV1MkNtaG1TMVVYNjBoWWMxTkNOQ2w3OWN6UVY5X2dMamxFZDdDSHVwallweHNxOVhWMVY4aGFyTWRWWFlxNC1xQ2F1MVFGNjlaUjMtcUZkcFNKckFoajVZcHZnOVQ5ZFJjZkNnRDhOR2dlMnNsWWY4VWdvandYdXRCM0IxMVBOU1kzN0FTWE12elB4dzlWV2JXaTdhWTRiZ0xTN1I0QjZQV0ZLYzlGRTJwLTQzSld3M3dTTlZQVzlUcHhzUzAxd0lfTzFTYTZPalVFTk5QelpqZ0tRRDdPM1dSMndkcEJwdk5fQlBwbDQzbTA5dDdNQlk2THA3ang0ZlJjN3Y2UkRXOTZIQzF3TWh6ZGNoaWtGVk1HeFJFVkNoMUtJUjl2cHZ0ZUZsTl9YV0FKLUx2aXplRWlSdnBjNVE3UmM5RDZLbml4SXo0WTJvV1NFOFBKVEp4RFdFTnZvbVBVdm1POUJYbTBxb3ZXSEpzSHY0MVNCeUlYMnJWQ01jeTgtc2pNTTNvZlpjd3prRi1FRTdITXB4TVpBbGF2UmI2MElxYS03cElvSl9DRFh6XzUtatIBzgRBVV95cUxOQ1BEdWpSNEExazMyVTVwLVltaUpqR2R3cFVuZTlnTWNZZk5GNGJUYXpQU215SXQyNGtsb3FJaldSVnNFcEtGWXJ2Rl9ObVdnOU94YzN6VDN0QlBQWHJyTjFHZlpxaElQWkxmcjRCTEd6VFRiNkFpZDNGcVJ5UzVLTlJ2cTRHYkpOYU5aTWhCN3ktMWtUTjRqREFvZXlQY21BeTBKendtWERoa0syYXFEVWc1NlBGcnRxWkc1ZzZ4d2o5Y2dMcU5LNnR2bm9Yc2w3N1JFVmFublFHZEx0cUlYQi1zbzRZTFN2bWgyVGcwTzBFY3g1M09EVGJHVGxRcm1qd2JHd2dGREFqLWFoTkxyX2l2UFI5a3kyc0Q5YzJOTGl5YjlOYlRrN3J3SU1yeDE5eE8zM1pBV2x2SDlXOFJpa3NmckFPdDhia0lLLWRhcFhQUVpKM3pNTEs5Zi1iZGl5UEYwTWpWTXVlNncxZElwcTlWVHV6anFaWTE0YWxjajNzMXFOOExyR2lrN3BGVS01RnlBaHp4N2NkaHdxX3RFQXRaem9IQzVPakwzaEFrUDh5elYzelh4N1h0OE02LW9PcWw5LVFzZHVFS0E2RHpmM3VxOTZlS3V2MFFCQ0thdTU2bGl5dS1rWWY1QU5ZZVRHNlhqdTdhY05TSDVzZWFWVTJ4cGZLMHNMakRmOFhoWkNEMWc4UHoyTzhHNk9Tb0tYYXYwcjdMSHNBNVBFcDV5M3RHLVBra1RWc1NCX0xkcDI0bFNBZHFmYmVQQk5Ydw?oc=5"
+    },
+    {
+     "at": 1796325180000,
+     "id": "a75d926703344",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tN0sxaDNiV2dCOXJ0R2VSYVowT1JvbjNtQmtNMVlVNXo1Xy1zOXFMcXVBWG9NbzhBRS12eTktM1AxWmI5T0J4RzdYY2doenBJTklRa09IVkQ2QTZobmE0?oc=5"
+    }
+   ],
+   "last_at": 1796325180000,
+   "outlets": [
+    "Masrawy",
+    "المصري اليوم"
+   ],
+   "title": "بسبب أزمة المسعف.. اتحاد الطائرة يقرر إعادة مباراة الزمالك والطيران"
+  },
+  {
+   "first_at": 1796318330000,
+   "id": "sb80c931c86",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796318330000,
+     "id": "ac8649d108b66",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Yb3U2TzZmSHFvQ2xTdkZnSUN2YVprV2cwbzQyZENoTWdyeGQ5UlRTUDhYaF9jbXhLekVxSzFnU24xemtIVVc5aDFpdDZBUnF2X0VyMi1wc1RNRGU4?oc=5"
+    },
+    {
+     "at": 1796324400000,
+     "id": "a9adbd82a0763",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQS0Z2Q2NWc2RjVXFPV3pFaVJjaDhycWdCUVl5NEVIZHNJdi1HOWFnWmo0dUZYNHNPWm1qN3Q4YVVIQVdPWWxPeEp6bWd5STdHOWdQVzIyQ28xQVh6ZzdPNWVsTm9mcC1ROU84bU05T1A1Uk1IUi1JZC1ONEJqMmM2aHZMSllweFhNTGtKdFFjZ3AxX1h0OVFQYkczOWFsUlZWRUtIOVRuZDBIeURnVWZXZExsM2dsV28taFF6Tl82bHNiTkpEbEpqMzJHbFJTdk5Oam9aWUFNdVBwam4zYmlmeTBaRGdCd25ReGFIUTIzZkFCa1Y2U2dsQ3gxNGdHRlhtSUw0OUFxVUlnMlBlcDBfdlZRZHZwYldrLV81UExPM2djcTNCZGhFZFRCZVZ0YWxYRkkyVmVMWjFCTzR3UDhITWp4Wk9VTTZDWnhZS3htdFVGV0hEaFNWTl9aVlZnRzRQZzlHemMyOTdRZmxQRFhDazc0QXdic3d0TmfSAfQCQVVfeXFMTWtGaGVCdkc3aFpKZUh6X2g5d1B0MGVSeTluRUtyejhUT1E5YUdpREw2c0lPaHNBTy16WHNNbmVTa1RhVEhWVXRMdDduYTN5NGpBdF8xdnVHZllSY0s0SnZ5QTRzWUhlYnl3c2tJTERUZUlJTjRhZzB1aXZwTE1kdFZMb3pBc0JVWGtHT2o5d3JuZ3BKSkoyM3FFT3dFaWF3cWFHbEt5ZnVDNlg0dXpFemVYd3ZmSUl6UkxaS1pFbkhuSG9BWnA2d2I2V1JQdHBNRHNNanhHdFdGRDhabUZhOWJPRE42ZmF2ekNxcnQ5NnBXZ3pvb0dVdGllb2wtRGFVd2M2X0Q5TS0yMmE0cU1LSVdoTXFKdjNQamh4OUpJdktQQlRPa0pkOVZ3YjN1amZLdEpNbXUzeVFwVEFhVFNRdlVBT2FiOGQtLVVEYUJDbXI2NEpxVWc3c2xCX0Zpb1E2VG5qVTFHUG0tQ1pDNUdHLWlsbjZr?oc=5"
+    }
+   ],
+   "last_at": 1796324400000,
+   "outlets": [
+    "الوطن",
+    "اليوم السابع"
+   ],
+   "title": "سعر الدولار خلال التعاملات المسائية اليوم الخميس 3-12-2026.. آخر تحديث"
+  },
+  {
    "first_at": 1796316660000,
    "id": "s69bb1400bd",
    "independent_outlets": 2,
@@ -3614,6 +3778,31 @@
     "بوابة الشروق"
    ],
    "title": "جوهر نبيل يستقبل تركي آل الشيخ لبحث فرص الاستثمار في الإسماعيلي"
+  },
+  {
+   "first_at": 1796320683000,
+   "id": "s1aa7998721",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796320683000,
+     "id": "a729dda358a2c",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQMHlDQWFxd181X3A2VmZZVS1DcmlLRWZWNHNnY0NLeVN2RWF4VUZJVlpYNWJOU2dYamNiOWluZ0RHWWN4YTNYV3UxRnI1TFJHdC1XV0RJdnNUWFY5aXFpdE9MWGF5ZFBsVjRmc3RDM0R5TGJLUHU3RnM2cmsxZkVKdzllN0tBa0RaN3FhMTdqREpNTFpmemtOWlJHS0VaWWdUcDdfd0FSNmhweDhRVTQ1YzFlVjEwZzNtaXNjOEVCRXZHcnZ5RlNWVkJIQ0pOSHVzUEF4TWVGNnItNHh2dnF5RWx5QXNBS284Sm0za3B0S00xVHNaOWJFRGJ0UHBLR3JQSWctWUtaUlM5Q2F5ckNIMDIxRDJpZzg4U2YwOTBLWXRPMi12OVN6NDgwYTlZU1Vkc2dieHVpUUYxMkpVSjYwWnlqaUctcmo5aldSQmFn?oc=5"
+    },
+    {
+     "at": 1796322303000,
+     "id": "a7f7d662b4ecf",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/03/2011197"
+    }
+   ],
+   "last_at": 1796322303000,
+   "outlets": [
+    "البورصة نيوز",
+    "جريدة المال"
+   ],
+   "title": "جهاز مستقبل مصر يوسع شبكة «سوبر توفير» لتضم 1642 منفذًا ونشاطًا في 25 محافظة"
   },
   {
    "first_at": 1796318803000,
@@ -3766,6 +3955,62 @@
    "title": "الصحة تطلق مشروع التغذية للمستقبل بمحافظات المرحلة الأولى"
   },
   {
+   "first_at": 1796291306000,
+   "id": "s1cc035076a",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796291306000,
+     "id": "a851095a90ac8",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE14Z3JxYkZpM2U5YWhUYlZaUl8xS0gyNmE2ZkRtTF9KVUJobFMtcTJZdXNNLS1aYTQ1bllWY2s0ek90NlN4?oc=5"
+    },
+    {
+     "at": 1796320390000,
+     "id": "a2cc4975958e1",
+     "outlet": "مصر تايمز",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hNWo3WXRlV2l4cXNHSEJMUVZrUGEyS0M4VVdOckVDak90VG1naWZvczNJUUdwaEJ6X29jY1JYUmhvcVkxS1BR?oc=5"
+    }
+   ],
+   "last_at": 1796320390000,
+   "outlets": [
+    "جريدة الدستور",
+    "مصر تايمز"
+   ],
+   "title": "أكاديمية الفنون تطلق اسم أحمد بدير على الدورة السابعة من مهرجان المسرح العربي"
+  },
+  {
+   "first_at": 1796307000000,
+   "id": "s4f0f1461f6",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796307000000,
+     "id": "ac694bf17bec3",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14UklsdFdLdm5DQzdQa1hYMHd0dzBVWll2WHoyVlFKay1ZQnN4Z2RIV1d1WlRIeVVmbXpkWlNNeV9jOTdhZExv?oc=5"
+    },
+    {
+     "at": 1796317800000,
+     "id": "a585776db265d",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQSzFoV1ZWYmZuTDdoUkg0QmE5amhaMnM1aThBOFlCdVFkMl92dG96Y0h6UWYwS19qdVktLXYwdWFaX2hiejdpdlFyblNxTDVpRnZvSlllMXRFeFczbXJ3a2t1QmloR0kzeWxsOFp5R3NSWC11VjZ2VTNCY1R2d19OSG9iSU9Gal80dkdpQWxQbllKLVJIRTFiUFNyZ21EQ0ZaMUtDNkVjbTJuZ3cwb2dLVGVCQXl5MHdQeW5NUDVHWDc2dzJFeWF3QktzNzA3aXRXN3R4QlhJai1vV2RSZ3VqZ2pFU2lkUTdtQzZDbEtwWm5BUnNWcXUwdDJfb1J0RDNlN0E4WlFZeWNocEMzTWw0MlN1cmR3VWdOd1BBS2UzYktXTE53OFRrRXdZUm1QV2hKdDJkVGJyZGxyREpvV19UdHl5T3ZBcjdqamhzV3FRNGdxVDN2NW5uTFBPMzBWQTBlX24xdHhDM0J4b24xV2JDeG5CckxGSUcwdUhfbGpBbmpNWERlaVBtcWlOY0JHM3N3T1HSAYwDQVVfeXFMTUt3QzAyc0Mxd0NNYUx0blNzNmJVSnNkaFZ2R2theFY3a0NCcHphd003VmttVzdBUEFiS2xwR2Z2NTFKRVltUExhal9FUHN5TXdrUDIwYl85eWNoZk0wXzh5UjUzWGRiMzlPT3hlbW1IQmhITHN4bHRtd2FaVFA0ODVVUi1kenZRNllDUzI0S2xHMm94Wm9ZVU8zcm5HdWk4MUtRaHg4eElNTHhfT0ZpUmN0cjR3OXcwWTBmZ096MUxlUHhzeVlvNEE3WDZnQXpsNEZCRXZBTkxLRG9sei1RcHMtVkxMV1NWMWR4MXVsUEpfeFJSVUVvWTN6Sm0wZ0VOYWx1UnVkNjBMNENxaHhvRFVDcXBrNDhhN1R2YUR0dWNjYk5ZZmZiOGxqSkwzbHVMeW91cGJweFVndmd1QTVIeTZxcmxIS3hCaU5SeklWZjBGd3VmUDAwSDRDLWE5b2ROTlUyRlJlNzhxVUFyVE5NOUlwaFliY3NUVUlubEJGNU80LTBTYk43cE5Wbm1C?oc=5"
+    },
+    {
+     "at": 1796319780000,
+     "id": "a917996a908e4",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kTndQNGlweWtTNGt0UmRER0NRd0pTdDBmX3lmcDBELXdmMDJsU1A3R1QwdzhTYzZQUlpQSHZURmtIclhDTFJB?oc=5"
+    }
+   ],
+   "last_at": 1796319780000,
+   "outlets": [
+    "اليوم السابع",
+    "صدى البلد"
+   ],
+   "title": "مفاجأة في أول التعاملات المسائية.. سعر الذهب في الصاغة الآن"
+  },
+  {
    "first_at": 1796318917000,
    "id": "s7a777536bc",
    "independent_outlets": 2,
@@ -3864,31 +4109,6 @@
     "الشرق الأوسط"
    ],
    "title": "مقتل وإصابة ضباط سوريين خلال تدريب بحري بالسعودية.. ما سبب الحادث؟"
-  },
-  {
-   "first_at": 1796307000000,
-   "id": "s4f0f1461f6",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796307000000,
-     "id": "ac694bf17bec3",
-     "outlet": "صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14UklsdFdLdm5DQzdQa1hYMHd0dzBVWll2WHoyVlFKay1ZQnN4Z2RIV1d1WlRIeVVmbXpkWlNNeV9jOTdhZExv?oc=5"
-    },
-    {
-     "at": 1796317800000,
-     "id": "a585776db265d",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQSzFoV1ZWYmZuTDdoUkg0QmE5amhaMnM1aThBOFlCdVFkMl92dG96Y0h6UWYwS19qdVktLXYwdWFaX2hiejdpdlFyblNxTDVpRnZvSlllMXRFeFczbXJ3a2t1QmloR0kzeWxsOFp5R3NSWC11VjZ2VTNCY1R2d19OSG9iSU9Gal80dkdpQWxQbllKLVJIRTFiUFNyZ21EQ0ZaMUtDNkVjbTJuZ3cwb2dLVGVCQXl5MHdQeW5NUDVHWDc2dzJFeWF3QktzNzA3aXRXN3R4QlhJai1vV2RSZ3VqZ2pFU2lkUTdtQzZDbEtwWm5BUnNWcXUwdDJfb1J0RDNlN0E4WlFZeWNocEMzTWw0MlN1cmR3VWdOd1BBS2UzYktXTE53OFRrRXdZUm1QV2hKdDJkVGJyZGxyREpvV19UdHl5T3ZBcjdqamhzV3FRNGdxVDN2NW5uTFBPMzBWQTBlX24xdHhDM0J4b24xV2JDeG5CckxGSUcwdUhfbGpBbmpNWERlaVBtcWlOY0JHM3N3T1HSAYwDQVVfeXFMTUt3QzAyc0Mxd0NNYUx0blNzNmJVSnNkaFZ2R2theFY3a0NCcHphd003VmttVzdBUEFiS2xwR2Z2NTFKRVltUExhal9FUHN5TXdrUDIwYl85eWNoZk0wXzh5UjUzWGRiMzlPT3hlbW1IQmhITHN4bHRtd2FaVFA0ODVVUi1kenZRNllDUzI0S2xHMm94Wm9ZVU8zcm5HdWk4MUtRaHg4eElNTHhfT0ZpUmN0cjR3OXcwWTBmZ096MUxlUHhzeVlvNEE3WDZnQXpsNEZCRXZBTkxLRG9sei1RcHMtVkxMV1NWMWR4MXVsUEpfeFJSVUVvWTN6Sm0wZ0VOYWx1UnVkNjBMNENxaHhvRFVDcXBrNDhhN1R2YUR0dWNjYk5ZZmZiOGxqSkwzbHVMeW91cGJweFVndmd1QTVIeTZxcmxIS3hCaU5SeklWZjBGd3VmUDAwSDRDLWE5b2ROTlUyRlJlNzhxVUFyVE5NOUlwaFliY3NUVUlubEJGNU80LTBTYk43cE5Wbm1C?oc=5"
-    }
-   ],
-   "last_at": 1796317800000,
-   "outlets": [
-    "اليوم السابع",
-    "صدى البلد"
-   ],
-   "title": "مفاجأة في أول التعاملات المسائية.. سعر الذهب في الصاغة الآن"
   },
   {
    "first_at": 1796250173000,
@@ -4226,31 +4446,6 @@
     "مجلة البوصلة الاقتصادية"
    ],
    "title": "267.7 مليون جنيه صافي مبيعات العرب والأجانب بختام تعاملات الأسبوع في البورصة"
-  },
-  {
-   "first_at": 1796310257000,
-   "id": "seba45f460f",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796310257000,
-     "id": "abe46b8dcc4f3",
-     "outlet": "الجزيرة نت",
-     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOeGxON0ZnWGlQOXNITklkU0RRazhRRFREaGdmQTF3dkFsMGtiWUFTUkVMZjVnX2FvRkptTHpVekROYjZ1RXYtMHRoSm04bG5scEVadEZtc2RoSnprQnFiY19WYWt5YnlDYzlRTExIeV9iQjBfYThmbFRnNi1YLUtKek5LMFRUY2dRcXBiTnZ5WG9keHJGNlpVckszdzNEb2h6WEFXd0h1NDFOa1VFTzhoNzJNbkJjeVBSejFYNlQ1OVFlTjdmazNlcmxBVGhUcXp4QWVmWEd6WkVDRTJMQ0F6dTVTUjhucE81NmxENkVrWXRUSmpfYTNRQzJuVDFfNVNFcFFMbnBkR2NPUVE1MHJNVEpWdVV2M2w0SzhlSVY4ZFVYYnViSG5IYWVVb2dveHpnVGRBd2Q2bGpqUC1NMVp6VlZSOG9KRDZEeVl1TGRjYllZOVo0cm5nNDNRR3E?oc=5"
-    },
-    {
-     "at": 1796312071000,
-     "id": "a4e4593a743ad",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sVWg3c3VtbElIRThmYzUxMnJUWkU2Uno3Q3BvY1poaGdMdjN0V29tYjF0V0xrMEF2elRpdFpTVjJkU05oTFo0bTdkd2lWODhSenBB?oc=5"
-    }
-   ],
-   "last_at": 1796312071000,
-   "outlets": [
-    "الجزيرة نت",
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "الأهلي يعلن حسم النزاع مع بيراميدز حول لقب الدوري المصري موسم 2024-2025"
   },
   {
    "first_at": 1796306729000,
@@ -4638,6 +4833,31 @@
     "البورصة نيوز"
    ],
    "title": "رئيس الوزراء يلتقي كبار المصدرين للتعاون في تحقيق المستهدفات التصديرية عقد الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، اليوم بمقر الحكومة بالعاصمة الجديدة، اجتماعًا مع كبار المصدرين للتعاون في تحقيق مستهدفات الدولة التصديرية، وذلك بحضور كل من السيد/ أ"
+  },
+  {
+   "first_at": 1796300029000,
+   "id": "s5eb14fb078",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796300029000,
+     "id": "a7029584a4798",
+     "outlet": "Alayam.com",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5POUZETWI3YXJkeFYzZ0NqUEhMSS0zZmZQRXQzUEEyU05ETEtLbngyV0hKV0lTd3p6TDYtZmxUdGNpclZEMExPdFRBNTdqbEhJWnJlWF9kbW5sMlpvaVY5V1diOA?oc=5"
+    },
+    {
+     "at": 1796308462000,
+     "id": "ad5074fea03da",
+     "outlet": "sabanew.net",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kQ3BiZlo2OHRnQkFQdllTY01RZ2hCRVY4VFJYNV8tR1l5TGFHazBYTG92aUt0N2NmQktJZlZVQXdFNXNndWFrblhNcw?oc=5"
+    }
+   ],
+   "last_at": 1796308462000,
+   "outlets": [
+    "Alayam.com",
+    "sabanew.net"
+   ],
+   "title": "مملكة البحرين تدين بشدة استمرار الاعتداءات الحوثية الإرهابية على المنشآت المدنية في مدينة الرياض"
   },
   {
    "first_at": 1796303235000,
@@ -5493,6 +5713,31 @@
     "الوطن"
    ],
    "title": "قرارات عاجلة من وزيرة الإسكان بعد أزمة الأمطار في التجمع الخامس"
+  },
+  {
+   "first_at": 1796284911000,
+   "id": "see73e15b4e",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796284911000,
+     "id": "a0e018361933f",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/ebusiness/2026/12/3/%d8%a8%d9%8a%d8%aa%d9%83%d9%88%d9%8a%d9%86-%d8%aa%d9%87%d9%88%d9%8a-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-11-%d8%a5%d9%84%d9%89-%d9%86%d8%ad%d9%88-53-%d8%a3%d9%84%d9%81?traffic_source=rss"
+    },
+    {
+     "at": 1796300462000,
+     "id": "a0321190d38b7",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMDY3RDc4MGZfYXFyUGhLVHNHQXlQamJPbjhqVEVyc3VYaXBHb05COV9fdXNZNmt6UThCZW16QmdFWlVCdmUxSjRsdjhlWWIyaXlUX0tsVUNfSVluN2hZczhfVmhoLUZiQXVDcUZvaGE5bFN2U0pvcGZ0MFJoYjVIVjl5OE1sMHAtR09zZmJndUxGcU5hM1NvaXlHWjhoLVFFdUU5NlJsTTgwdUQ5WVhnQlJXZUYxNDg2WlNULUlteE8yaGdWOXMzTmhJMHFSRTRLSjhqbkdPM2pPQkU?oc=5"
+    }
+   ],
+   "last_at": 1796300462000,
+   "outlets": [
+    "الجزيرة نت",
+    "جريدة المال"
+   ],
+   "title": "بيتكوين تهوي بأكثر من 11% إلى نحو 53 ألف دولار"
   },
   {
    "first_at": 1796295600000,
@@ -6407,31 +6652,6 @@
    "title": "لبنان.. القضاء العسكري يرفض إخلاء سبيل أحمد الأسير"
   },
   {
-   "first_at": 1796289750000,
-   "id": "s45589a1c5c",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796289750000,
-     "id": "a5384a34436e2",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxORE1EcGNuX0RpeHpKWkhOYVFMTzF3NUZrb2FqcTRtSVRrNW9pcEV6dkhVODQtTGlPMnd4eTF4OVVWYXNnNVdLRW44Vk1GRE1sTnowc2YwQ25DNFYyUUJaVlBfTmF0dGpaS1RhRmNlVklFZ0RIUHE0Q1NzT041UHhaRC1RN1RuRTk2UWxEMm1qclktS2xWOHdHX1NManhpLTZ4dlZfOWNVZE94cU1VeXdpVXVXQjRldm5UazBtbXl0VGcwRlBJNHQ5aElCbUZwcldFV3V3ZG9vRWtzSml2YXE2RDBiNGxrWHpUcUVPU0x3WnFDSWRscDFWRW1ZQXNWckRUTHZLSV9uQ0czanJtbG9XbXZVZ2JUMHFFdEU3ZThQcWF1ZlBaYTgxd2tDZzdab1RIYk9pYVUzSDlsUGVuZ3VUZ0c1ek5CUG1HVHl6cjZIdlp2OW44b1BvbGN3a1JTUG9Ja0hCUFNQcW1ON0xPRXBxOW9EWUNfOTgwNHQ3QjMxdUhSb1FDS1pRX2NhTjVCMjBFM1kySjhwc2YxbTRIanBlV3ZQMnZqMXBmX0lUVmpodGs2SjZJbkZtakVtQmxGc28?oc=5"
-    },
-    {
-     "at": 1796291579000,
-     "id": "a102f2c1b0c91",
-     "outlet": "صحيفة اخبارنا",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15OVlHbjFoazlCT0FNOWFlN1AwZTFjeHRMOGxFdjhvQmtmdlFRNF9mV1lpZFNGb2F3SWFnRWticXEwblRlaXFNX05QYU5HeU0yU0oyX0ZHRmhzeVpMaFdnbXBDX2pMeGd1S0xfSVc4TWJCODQ?oc=5"
-    }
-   ],
-   "last_at": 1796291579000,
-   "outlets": [
-    "الشرق بلومبرغ",
-    "صحيفة اخبارنا"
-   ],
-   "title": "مصر ترفع تقديرات خدمة الدين الخارجي 23% إلى 24 مليار دولار في 2027"
-  },
-  {
    "first_at": 1796259780000,
    "id": "sff9c574aae",
    "independent_outlets": 2,
@@ -6667,31 +6887,6 @@
     "بوابة الأهرام"
    ],
    "title": "فخامة الرئيس السيسى يهنئ رومانيا بذكرى العيد القومى"
-  },
-  {
-   "first_at": 1796288898000,
-   "id": "seaef170326",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796288898000,
-     "id": "a934720bb629a",
-     "outlet": "التعمير",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5Zll1cGxpZDc5RFNaS3NxN0Y0ZVdrNExmM1I2anBjeFV0ZGNzZ0pvR041b0x3MlZlcVZkTG8yZ2xuekFYT0NlZlh1bUlxZw?oc=5"
-    },
-    {
-     "at": 1796289321000,
-     "id": "a512cfa57fa53",
-     "outlet": "موقع مصر الإخباري",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRXAzeHNWSmthd28zWVFvRV9fVm5Hb204bU5rd21Bc1VDaml6R0g2Rk5XdzdwUk9yX0xveFJUb2JQaUR0djJIQUcwYy1sY1ptMjFpdmtVa09BNEpzMFR4QVJkclJsRXdMTjlibGJPWVRGT2FXYXBoU2g5NnBRTjZEWFlwZURZUHNPZGEyQVJMSkFtYUpKX0dYSHNtM3ptel9kVmxQaWRJZ01zZS1SWWtsYk84TDVoMzRLand6MGJJQVZJS01NQVFnb0p0T3RxUklwZ29KTDlZMm04bmExa1dleW5TSXJuMHc2SjktVTRHZ2UwZ0R5V1oyeHdoRzlYVV9KbjJ5bHBza1dkaTlhSHNWZ1JLLUZyQ3A0a2oyVjVVUUhnc1k?oc=5"
-    }
-   ],
-   "last_at": 1796289321000,
-   "outlets": [
-    "التعمير",
-    "موقع مصر الإخباري"
-   ],
-   "title": "«معلومات الوزراء» يطلق مجلة «صوت جيل Z» لتعزيز مشاركة الشباب في الحوار وصناعة القرار"
   },
   {
    "first_at": 1796288599000,
@@ -7835,6 +8030,31 @@
     "صحيفة اخبارنا"
    ],
    "title": "بعد اعتراض نقابة التمريض.. مواعيد عرض مسلسل «عنبر الموت» وأبرز تفاصيله"
+  },
+  {
+   "first_at": 1796223115000,
+   "id": "s02dcee3f86",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796223115000,
+     "id": "a28ca9b53e0e9",
+     "outlet": "BBC عربي",
+     "url": "https://www.bbc.com/arabic/articles/ck8685v3jl89o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "at": 1796253588000,
+     "id": "a40f1bb963a25",
+     "outlet": "الشرق الأوسط",
+     "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNNWdiQkF3LVI5aUpCQ1JwR0llUkg5NWg2NHhRZmQwODRsbkhiQklXakx5QlFCVDZvSUJ5TENkaElGU0hrMC1SN3cyQTBaeTFCQXdCU1d2WFVDNUJzdGxmX1BvaWsxZDJFYndtdVYxZlpBbDdxMlZRcVdIN1V0ckFuakNra3ZUNXFEMTFBaTk0eFZ1SzJHa1h6UHB2R1JLT2FicVV3R3NYX3VDS29EZWpycUJmbFpPVFd1SWc3Tkk3Qkx3M1dyVWcxRWpmaWE0Tk5OWWRXZEFwZHA0eWd0dDZ0ZkNSakpJUHltZ2lqckdIUTZBMkdGa2t1cjVuS3Q0anlsY0lDVGNOY05LUDZQV21UMGxQazhCQlBYcTFZTVJuelNEdDV5Q1FzY1FHd1ZSQlYzNVpCMVU3bjVMUEkzTHh3bHZKMWM0OWxwb19raUFyY3hxbnZXMXY0cU5zVTRvbjdDV1N1WEVSS3dNV1djVF8wcXIxbnJUaXNIRGl1RHNjUVFZSUt1U01OYkZVZUoyVUJ2RTJtbE9mcjhQbnZKMjVzc1FCenQ4b1BjTUM0NE9ydk9TN2FLLUZRMmVrVVFPbjg1bWd2WHhVRkVsR01UdXBHV1Bla2RvQS1QdDBxSUlqc202eHBlOWdfbTVJTQ?oc=5"
+    }
+   ],
+   "last_at": 1796253588000,
+   "outlets": [
+    "BBC عربي",
+    "الشرق الأوسط"
+   ],
+   "title": "الإمارات تنسحب \"فوراً\" من المجموعة الرباعية المعنية بإنهاء الحرب في السودان"
   },
   {
    "first_at": 1796250480000,
