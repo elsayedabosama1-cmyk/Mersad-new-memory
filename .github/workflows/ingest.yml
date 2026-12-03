@@ -17,7 +17,7 @@ jobs:
       - name: Tests
         run: python3 -m unittest discover -s tests
       - name: Ingest (read-only from the public Mirsad data)
-        run: python3 scripts/ingest.py
+        run: python3 scripts/ingest.py && python3 scripts/link.py
       - name: Commit memory
         run: |
           git config user.name "mersad-memory"
