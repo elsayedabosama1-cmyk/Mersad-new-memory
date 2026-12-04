@@ -1,5 +1,5 @@
 {
- "items_considered": 4754,
+ "items_considered": 4801,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -594,9 +594,15 @@
      "id": "aa262ba098574",
      "outlet": "بوابة دار الهلال",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14RlRzSm5HcHhjcHZmbXNTeFNuelJSOTA1OUpDcTdxd1ozaW9RSjVMRUJoNThoY1g0RTFLX0JXTmhpWlRCYWNycTJIYUtSUnd5NEE?oc=5"
+    },
+    {
+     "at": 1796359088000,
+     "id": "ae6ba469bcb53",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DcWplTGFMM2d5TjlBVjlQVEgtT3hrbTRUVUxXTDd5U0hOVnVjOElya1liQ2RLN3BLVDJma0NGVUs4bUxtN3RONkVtVXh5dmNZeXhR?oc=5"
     }
    ],
-   "last_at": 1796346937000,
+   "last_at": 1796359088000,
    "outlets": [
     "الجريدة العقارية",
     "المصري اليوم",
@@ -1482,6 +1488,45 @@
     "جريدة المال"
    ],
    "title": "وزير السياحة يوجه بتشكيل لجنة لمعاينة تماثيل الكباش بميدان التحرير بعد تعرض أحدها لمحاولة تخريب"
+  },
+  {
+   "first_at": 1796162441000,
+   "id": "s29b51a3726",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1796162441000,
+     "id": "ac0d96217486e",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPS3BYM21NM3dBRk9IaElEVi1ubXpMOW9UdTEwTDNSTEtpVlVvd1gxRDFoaUpaQjJoaHBpbHRUZmZ4akNoZUdGNjk0cHJaRXlNYkk5b2FlT0tRa3FvQlhrSlhYRXJTczkyUmFWYXRpMmFocy1EYnlYdFZETlRzUE5DbWhTY0hXZGZtMUZRWEpBenJVSmVkdEd1R0V2VU5BUGRoeDVjN0FONzV6bVNkVDNNZUd6a05tcS1aSTJCRlZQZm5BcWlJRFVCQjlRZ0kwRk91bVZOd1ViVE4wVGotRnY3VkZrZllYWVRUMmljME9qbDFKTG1BQ2ZhRk81bzhnWkEwcm8zREJPYjB4N1VVR1Z2LVQ2YkVoYXJBeGlvdlhueW92SllLZWM2REtYdjFUWmZzLTBETFZLR0ZFS3pXVDdmcmwycFVsN1VaQ250Rm5LRnFxUHFMNkdOWTNfeU9oUQ?oc=5"
+    },
+    {
+     "at": 1796197762000,
+     "id": "a6b9c823b361e",
+     "outlet": "جريدة المستقبل",
+     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOTlRlbnRZNTc4YURqaUNrSG1ydlo1MmlaUDJKRUhGMVNieVZmWklVcnd4YzZFOV9ENVJudkZ4YUVDMVd2WWNCMEY0bmV0VjNzTUo0SkhydEpFbTdtQXVURGd6eWxzekJvMjJrM0xYZmZXWmprWnpvV21tejEyMkdWOEZDMjR5bkc5cEI4b19fY3NDTXQ3ZlRXWllBTFlWajdkNEVNRmtsMUZrZ3hhblNBTi1JeENFWE4wNmFoTHVPcHFIRnJIWFRYRjgtTFIycjIxRU1Hd3V2ZjVuZ3lISkpTUFZUZDltYzVIcXFVc3llSVJ5djItYkIwRjROcGo1cTRNQkJvM3RWamVXSFFYT0toRzBnaVFmTlM3cHlKeWUtb2wxdVlhMWMwMzlJS0FTWnExQUVWUHlCbk5xcTVzRGNjbE9yVHBEdFkwQnAzRFI1dFlvZHM?oc=5"
+    },
+    {
+     "at": 1796324940000,
+     "id": "a2641cd385365",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zc2ZpR1F0RndpX2lJc3dROXc3UlJnU3NscXUtcHg3Vy1tNnlJRWpndnVTUXdOM2xCZkV1SW5XWHhMeG1ZOUwwSU5tSWhsSm5ZRldRR25B?oc=5"
+    },
+    {
+     "at": 1796325900000,
+     "id": "a26ba7f2e9988",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPekZoemVLTkplT2s3aC1uamM4LXkzVHdUeTNKM19ZNmZKTnZsVlB5a2RkdGlHNlg0SnBmWDQ5Wllzd1VLeEFSMlNDYmREbDY1QmtRUU9TVEZSNmttay1FSWhDQnZ3aThlbTlJX19rcVJzU3p4UUZkelVsTmNLQkdQMFNvbzdjS285bW5aT2RYVDRITHBXTEhDUkxSS1Q1cm03c3ZfdFczZHdUVnBXcXhUc21xOExqQ2ZCVXZVUjl2aURMMWQ5eWdhbEstOTJfbXkwYl92X2NmV0hQTl9OZjdlUTNnTG1DY2M2LWlQcWJGSUN2d0k3Z08tYi0zbXRqYUswZERGZm5obWtlTmNZUm0tdEVXRUhqNkp4N3QwZGJ2R28wWnlFZy1PaExxc3lTSHFlUzA2OXZOM1RJVEJBRGd4ZWRlTkc4UUNXcC1EOWtsbkNmb0lUalZBT1ozSjBqM25QSWxIdTJRY3ZTRk5fSENVWi1ZeElWb1R0T1NPbURLd09UcHAyc3VaNElDUlloVlJBYXpsOUNscjBHZDdxMXpjUl9yVGNJRWN0clh1SFFXdGh5Zm5BZ2liX2syRnBOdk42U0FyZkJGbDV0TXh6RVdVdjQtbFVYdmJwbkNqaEJSN2NMMDlRY1BWa3pucWoxVUlqUVI5SFI4X2JfWjlnUWfSAfgDQVVfeXFMTVkzVE9YS2E2TWIwOHlXZlZMRXdQdUNVYnlsbktWeDJES2M4aTBLM2p6ZFFsMG5jeC1iR3dsZVR6MlpRLWNPQWFYX3VUOExpSktJVkdXeFRFQkNzcEo4T0RTanNmMmFYcEQ5ckN0M3BaNDZaRHY5N1pDNWx6NHNpeGtyREVfcDVqNldpd1FvTXZRWGlOX0U4UUVyX29QaGtFVjY5WDF6SUFvcDJMU3hkejZ4ME9fdTZNYnJWUnJ4ZVZoR0dMV1NCNjBDWmZsUTZlSEh2Zm51dE8tRnUxVXNaUzNOTHNsRTZ4VEFoRG5TMnNnRi1nbTZuZVloR0hkNW15MmJPZEF2cmk3T1ZXQmp2eEFZZ2tnbGZCaEg5b2gtN05vNmFXY1AzNmFYSDI2ZVRhc1NpYmJ2ZXhKc3Bqc0NmNjdjcEZMY291azlweFFWTlpnX3QxcElRbkkweF94QzYxUGJ4by15ZWIxZEp0NXp0QnhsQ29HLUNPV3hNTndDbEFBSlYzeFZua2tUV0pCQjNGODRBaWhfMWFxUENYOG5xc1hjcEhNbmQtRlVQemJ0Q3czanluU3pRNGo1bjBEdlVVNFRZYjIxQ0VQa2pmNnpXVGhMZ1BOM0tGQmJ0TDZRVW14clZxd3BLV3Rod1lFdzVnSDdlaHQxQUJV?oc=5"
+    }
+   ],
+   "last_at": 1796325900000,
+   "outlets": [
+    "اليوم السابع",
+    "بوابة الأهرام",
+    "جريدة المال",
+    "جريدة المستقبل"
+   ],
+   "title": "أمطار متوسطة تضرب الإسكندرية مع نوة قاسم.. والأمواج تصل إلى 4 أمتار"
   },
   {
    "first_at": 1796251200000,
@@ -2435,6 +2480,70 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1796308654000,
+   "id": "se1220cc2d0",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796308654000,
+     "id": "a2288d03cad31",
+     "outlet": "Kooora",
+     "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxNa0oxUmtXX0d0N2NkWG5sbXR6WnRtaEdVVi10eDJLSVFpMnhpSEVCeUdXOS0yd1dEbURCTVhhS0ZaeWpGV24yWmVqcjk5LXM2cnFVSm5JeWNzYkxoalY0a2M1NkZ6dmhyQ2tpMFdFdkNReEpwUjNjbXJmSS1BN3VIRkZ4QVBmSlBEcXFqTlpwM01CaHpWQldhUHc5Y2NmOXRBalVIakFEOHFmQVhpcjJwTGl6TmJWRzRfeHJJWjVYd3phRmFfVUJfdmtTVDB2R3FaRnFqZ0hvU2g3c0tZaDVrUXYzYUlscERER0pGclctR1cyRTZ4TzBFdWgyUlczWVVkSWQtWi14ZVlJd0ZQWldSV1ZEMlBhcmtHdHNOVHl2VEc3dDVRTVk3Tm1RRDU4bWo2ZVlIMFEyNkV5c2lzNHFuUGpONG1HTWNwQXJlOTdFMkw3SmpPRkxoNU9tSWJ1M3lHdkp3OE5tVU5mM25aM2VKWENlRm53Q2kxa2tqSDBIZ1pUSDZYbkdKUzJJcnFaWWYwSUxjZFZBdkwzNkhlZ00tYkQ3ZzNmUlN3X0VMMjhoRXVyNFJSeUtKZTVmbmhMM3NGMlY5ZGxIdkZZMUVRMC1KRy1NbHFtSlFTa0gzcWdVeEw3dWw1UVAtakk3cjF6U0JtS1hGbk9tNUlmaE92SEhwdy1JQkFPV1B2aF9QU3lxOXV0N1hyVXoyaHlsRFQxeFVTdWs5S2R1QlAtMkxwS0U1ekdlQl9XNmhqOUx6aEN1T3ZjX1JmZHRpLTcxMk54Wkw0WGVQd211V3BJZktkZURxaDJSNTRwV1dyOUdhTHVrUmxnbVR6STRBV1E4NTQzZjJ4SGpMeFhvMHpRd3VaMzhsU19tLWR3cXhCTmF2TmtpeWJkenpKNWVta0xhMkhQelAyeWozZlZiN3RFNVFBZzJubXlDWjFpYXV5bWZiNzlINmFFZnIzSjctdDdpOXE5ajEtNmsxUXlvMVRjX28wQ1hGNDBsMGcxeFgybWhvVA?oc=5"
+    },
+    {
+     "at": 1796309474000,
+     "id": "ac5cb48a9eb2d",
+     "outlet": "صحيفة الخليج",
+     "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxPTTF6b3Y3WkNxZkZZc0ZKRUlqTDZ0ckVmLUZzdmpFVXFVaWVNODEwUTMyQ1Jxei13T2l0SmFvNExVTWVBMnN3OVhJNEFSUkFFM1ZmNFNINkg3S3Y0bi1JcmlLSVZrYkZqdGxWSW4zcFBKYW16SWtfcUhDQWE0R1pOMFd0aXM4RGlhOXdEb3ZTT3lLcV92UDA1ZTFUVHJnWmRDblV0V0xSWkFIQlVNSHd1QlZjaThic0hMU3k2UFBkOHpIdTMyUy1LemF6Q1J2dmFwSnZPU2tualRQYlVrX1hmLXEzTGdDTDRXMGpvUVEwUmRKV1h4R0dUMnRWblpuQTNzcnBja0VpTThUZFZMYllRSjJtQ3BnMks3RDZsbVNRTlJFcjVvbUZJWkVDNV9zb2VHOThaSmZVbzAtRUwzVmI0X1BNRTJLVzVzMzhKX3U0N2lfZ3NqRTZxSkpFXy1Lb29uTkpWUXhJbGx3NFZob0dBU1NwQXZDUFdYNkZRWTFmWmgxeTFTaGdiUFY0TG9sSlJMM2V0V2UxaDgtejBBcE9BQ1RKU0lKZ1FPcmhCMmNuVWlNNzM5QmdiYlBxZi05dl9VaEpnTk9KbWZ4VHBDeTdDSXhRa2ZHQjU3bUFLOGRla0htelgzeWxGTXhzRVZCYzJacE9vMVJXX1J2TmVXYlVUYURIb3FXdWFQVVFiRXFUM1k1alJLTWdzRkZGcHNhQ2NVQUZEXzgtQWtxYUpjUTV4eXJ4WHJ2TnQ4UTNzODZPX1BvUDB1a2ZrN3lKT2dVRnZZVFJpUElXRkRseUd1a0VJYkdSNnBnUWdrRmxqTzgzNmhNSUw0UVBTLUVWRWtLbHNpVGFKMXJNUzhWYlF1ZWxMSGRzMnRqdllQVlBiV1Q1MzVQdS1wY2hLR3RNRVplWEJpQ2VzbENVb1pzcGZGTkZqMjFWa25xOXFfU29BUXpMaV9XQ1otczV5RWpCZEFzT1o3LTY0ZzVn?oc=5"
+    },
+    {
+     "at": 1796349550000,
+     "id": "ac29127c12795",
+     "outlet": "السعودية نيوز",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjhaTGhJLWMwbUI5eVo1U3N2azN3SkN3Zm5ET29WSXg0MkhpSDk3ak9jVFpZSDNmOHdjeUxuRmx2X0tpUnNFWE5lcWVFY3B6SDRlSHRBdnVmdVM5V3pLS0F2amRlbG9DZ05fSnZUS2lndlY2N3FsNG5Qc2VQcTVkX3FURTl5eVhhTEJDQS1PdTFtczJvWGh6ZGhvT1dPaUxqNUp6aS1QNUVJZmhlb3BvaFRlNHhtTm55Tkk0?oc=5"
+    }
+   ],
+   "last_at": 1796349550000,
+   "outlets": [
+    "Kooora",
+    "السعودية نيوز",
+    "صحيفة الخليج"
+   ],
+   "title": "الأهلي يحسم نزاع لقب الدوري مع بيراميدز.. الفيدرالية السويسرية ترفض الطعن على حكم كاس"
+  },
+  {
+   "first_at": 1796330400000,
+   "id": "s6160d24242",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796330400000,
+     "id": "af72d33792681",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3R3o0Z2VzNmtkUkduMHBwNkdoY0ZaQm5GTGRmRUFWYlpxRlpWMkRVTU5PbGwxRWFFQkhpWkdhZUU5NTJSVFQ1eVJ4cGtvcFdMQ2t5WV9B?oc=5"
+    },
+    {
+     "at": 1796342340000,
+     "id": "a9d200c0bd8ea",
+     "outlet": "الهيئة الوطنية للإعلام",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNblp0NWFhM1Y4YUgzM1RjVlZ0bFYyZUp2Z3VHbF9UWlhUT1BnSG5CZzg3dlBaUjRESnpRZ3FRZUF5WnJYS2RVT3RtVlg1LWJvb1E3RnVWc1JYMXNCN09JZURkTXJGUTI5MTc0UlJtemo2UWVGVFZJazItTW9aa2ZXaWkxa3ZqTE5lTUZPOWIzVlV1TE95c3VnVDNZWG5lVDdJbDJjZnRoZGxYTHBIRTVOUmEtdTlBSUJpNzhmQWhpZlNMV2Jmc0IwRndDcWNZaTlCOEpuX1d2RzBzeWFSRUNhajZUdFlIZDM4QVZCRjcxWjB6MkpIVDFLb2wxMEM1TEtSMjhGcmRFUTA0dThHZVBsLTN5WTd0VFliS1E2M08xeWgxa2NtZnF1UmJxOG04WTN1QXFsTTRrVlItb2hyQTZlT1BaX1o5QV9jSjUtVDFqZ0RVa0hpWGFsdDVZeGZFU25fX0RmTnRDNVlQZWtQdDQ4Y0Jpa3RGWFRHbmdjb21pWmdTcGZxQU1WdVZtRXVHckxfNVk0RHFYcWNIOUJqekNwdFI3M2hTSUI2aktOWExzNktfcDN6dENCOW54XzV2U3dqaFkxTVNrcms5OWM2U25TSHpjcElDYUtrVzRIRUpTLV9fZTdFM0dyTDBvNG9PZmltOVRfNTJB?oc=5"
+    },
+    {
+     "at": 1796349188000,
+     "id": "ac5c94cbff3e0",
+     "outlet": "بوابة أخبار اليوم الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQWFZoUXQzb2VZdW9DLThQV3pxdDFRLW83aWcwUVJOWDZSS0dBbVF6c294SXhobS0wWnhkTHRXRHhreExOSkJTWkdfeUc1VVFobVhGWnFzalNNeVpiMzVWZV9YcnBrN3A5eXFEbVJ2QURYUnpLXzhDTUdCdlBWNjNjSnF1VkJyUVlvcFFIRFJkVVpZWnhKYUt0NS1BVUtTOVFfNHJmVmMwcE4xSVctSG5rT18xU0FfWURVcl9hWFBXaVpYWG1oeEc2RU5JZzZYZTFaWlMyMy1IS2drS3JwYmE0UkxaYUl3TEtzRlNfLWhraGtfZnV5SjFrZk1qUGE0TzN0MTlmOXFQNldnc0J1VlV4TFFnNGIzU01sT0JXal9YV29yelRjVElJaVAwR3dFTE5RXzlZQXhxRUJCMnlncGpKLTFwR1ZDcldiVnZGaXdmRDFRTjN3QkhfUjNnUl9TVWM1clhVT2ZIdEk0eGszREFpSA?oc=5"
+    }
+   ],
+   "last_at": 1796349188000,
+   "outlets": [
+    "الهيئة الوطنية للإعلام",
+    "بوابة أخبار اليوم الإلكترونية",
+    "بوابة الأهرام"
+   ],
+   "title": "منتخب مصر ضمن المجموعة السابعة في بطولة العالم للكرة الطائرة 2027"
+  },
+  {
    "first_at": 1796310099000,
    "id": "s6c0960aefb",
    "independent_outlets": 3,
@@ -2739,38 +2848,6 @@
     "سكاي نيوز عربية"
    ],
    "title": "البرازيل تنهي مغامرة المغرب في كأس العالم الناشئين بثنائية قاتلة"
-  },
-  {
-   "first_at": 1796162441000,
-   "id": "s29b51a3726",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796162441000,
-     "id": "ac0d96217486e",
-     "outlet": "جريدة المال",
-     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPS3BYM21NM3dBRk9IaElEVi1ubXpMOW9UdTEwTDNSTEtpVlVvd1gxRDFoaUpaQjJoaHBpbHRUZmZ4akNoZUdGNjk0cHJaRXlNYkk5b2FlT0tRa3FvQlhrSlhYRXJTczkyUmFWYXRpMmFocy1EYnlYdFZETlRzUE5DbWhTY0hXZGZtMUZRWEpBenJVSmVkdEd1R0V2VU5BUGRoeDVjN0FONzV6bVNkVDNNZUd6a05tcS1aSTJCRlZQZm5BcWlJRFVCQjlRZ0kwRk91bVZOd1ViVE4wVGotRnY3VkZrZllYWVRUMmljME9qbDFKTG1BQ2ZhRk81bzhnWkEwcm8zREJPYjB4N1VVR1Z2LVQ2YkVoYXJBeGlvdlhueW92SllLZWM2REtYdjFUWmZzLTBETFZLR0ZFS3pXVDdmcmwycFVsN1VaQ250Rm5LRnFxUHFMNkdOWTNfeU9oUQ?oc=5"
-    },
-    {
-     "at": 1796197762000,
-     "id": "a6b9c823b361e",
-     "outlet": "جريدة المستقبل",
-     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOTlRlbnRZNTc4YURqaUNrSG1ydlo1MmlaUDJKRUhGMVNieVZmWklVcnd4YzZFOV9ENVJudkZ4YUVDMVd2WWNCMEY0bmV0VjNzTUo0SkhydEpFbTdtQXVURGd6eWxzekJvMjJrM0xYZmZXWmprWnpvV21tejEyMkdWOEZDMjR5bkc5cEI4b19fY3NDTXQ3ZlRXWllBTFlWajdkNEVNRmtsMUZrZ3hhblNBTi1JeENFWE4wNmFoTHVPcHFIRnJIWFRYRjgtTFIycjIxRU1Hd3V2ZjVuZ3lISkpTUFZUZDltYzVIcXFVc3llSVJ5djItYkIwRjROcGo1cTRNQkJvM3RWamVXSFFYT0toRzBnaVFmTlM3cHlKeWUtb2wxdVlhMWMwMzlJS0FTWnExQUVWUHlCbk5xcTVzRGNjbE9yVHBEdFkwQnAzRFI1dFlvZHM?oc=5"
-    },
-    {
-     "at": 1796325900000,
-     "id": "a26ba7f2e9988",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPekZoemVLTkplT2s3aC1uamM4LXkzVHdUeTNKM19ZNmZKTnZsVlB5a2RkdGlHNlg0SnBmWDQ5Wllzd1VLeEFSMlNDYmREbDY1QmtRUU9TVEZSNmttay1FSWhDQnZ3aThlbTlJX19rcVJzU3p4UUZkelVsTmNLQkdQMFNvbzdjS285bW5aT2RYVDRITHBXTEhDUkxSS1Q1cm03c3ZfdFczZHdUVnBXcXhUc21xOExqQ2ZCVXZVUjl2aURMMWQ5eWdhbEstOTJfbXkwYl92X2NmV0hQTl9OZjdlUTNnTG1DY2M2LWlQcWJGSUN2d0k3Z08tYi0zbXRqYUswZERGZm5obWtlTmNZUm0tdEVXRUhqNkp4N3QwZGJ2R28wWnlFZy1PaExxc3lTSHFlUzA2OXZOM1RJVEJBRGd4ZWRlTkc4UUNXcC1EOWtsbkNmb0lUalZBT1ozSjBqM25QSWxIdTJRY3ZTRk5fSENVWi1ZeElWb1R0T1NPbURLd09UcHAyc3VaNElDUlloVlJBYXpsOUNscjBHZDdxMXpjUl9yVGNJRWN0clh1SFFXdGh5Zm5BZ2liX2syRnBOdk42U0FyZkJGbDV0TXh6RVdVdjQtbFVYdmJwbkNqaEJSN2NMMDlRY1BWa3pucWoxVUlqUVI5SFI4X2JfWjlnUWfSAfgDQVVfeXFMTVkzVE9YS2E2TWIwOHlXZlZMRXdQdUNVYnlsbktWeDJES2M4aTBLM2p6ZFFsMG5jeC1iR3dsZVR6MlpRLWNPQWFYX3VUOExpSktJVkdXeFRFQkNzcEo4T0RTanNmMmFYcEQ5ckN0M3BaNDZaRHY5N1pDNWx6NHNpeGtyREVfcDVqNldpd1FvTXZRWGlOX0U4UUVyX29QaGtFVjY5WDF6SUFvcDJMU3hkejZ4ME9fdTZNYnJWUnJ4ZVZoR0dMV1NCNjBDWmZsUTZlSEh2Zm51dE8tRnUxVXNaUzNOTHNsRTZ4VEFoRG5TMnNnRi1nbTZuZVloR0hkNW15MmJPZEF2cmk3T1ZXQmp2eEFZZ2tnbGZCaEg5b2gtN05vNmFXY1AzNmFYSDI2ZVRhc1NpYmJ2ZXhKc3Bqc0NmNjdjcEZMY291azlweFFWTlpnX3QxcElRbkkweF94QzYxUGJ4by15ZWIxZEp0NXp0QnhsQ29HLUNPV3hNTndDbEFBSlYzeFZua2tUV0pCQjNGODRBaWhfMWFxUENYOG5xc1hjcEhNbmQtRlVQemJ0Q3czanluU3pRNGo1bjBEdlVVNFRZYjIxQ0VQa2pmNnpXVGhMZ1BOM0tGQmJ0TDZRVW14clZxd3BLV3Rod1lFdzVnSDdlaHQxQUJV?oc=5"
-    }
-   ],
-   "last_at": 1796325900000,
-   "outlets": [
-    "اليوم السابع",
-    "جريدة المال",
-    "جريدة المستقبل"
-   ],
-   "title": "أمطار متوسطة تضرب الإسكندرية مع نوة قاسم.. والأمواج تصل إلى 4 أمتار"
   },
   {
    "first_at": 1796288898000,
@@ -4721,6 +4798,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796342809000,
+   "id": "s184e305b03",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796342809000,
+     "id": "a3ad77315aa85",
+     "outlet": "الشرق الأوسط",
+     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQZ090QlJIV2xONHZ5LWxZVk9nbW5XcTIwcTV1eGVTbHJEejdrSV9qVHFLeWU5VndETnA3cTJseF9zN3U5eHljMDV0dmVySVFubW5YWllLVEk0S1ZfOWNsS0xLTUoyb0IxYVE0U1JoaEJESzJTOHdWVm9UaFpQU1NucXRyVFFwdGpBdHA3bEp0azBtYUdkRFNERGhJQi1KQ09LLWVSMktYYWVXeG9Mc2xPSHp1d0ZDTEVUWmN1VF9UcGRjcXVhX2NBbkowQ0tkVE1LNnJVTXFxZGc3UEVxQThkMmU3OUdfb1BOZ01nRTUwUTFLZWQtRzhYTWN1X3B3NDJfRS1jNG9SN2FxcXVxRUc4akgyNWRnY0JzTHJRTkkxVDNIRnY3blVpWUg5SFg4bmFMWmpUSHppb29yZzhOQ3A5UExBclZtWEwya3lxVUhxTTVOal9KemhvMFM0ZTRkMzE2N2hSdE1RN0k?oc=5"
+    },
+    {
+     "at": 1796357790000,
+     "id": "a2085b2026239",
+     "outlet": "المشهد اليمني",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JZ3JiUVA3STJGTzFpTG5MTTVNXzMzT2t2VGl0RVg2NVhkcXVxbURaS05ZOWNhN0FMNzgxb2tGVS14RmF0ZS00dGJUb2pOb29ldXc?oc=5"
+    }
+   ],
+   "last_at": 1796357790000,
+   "outlets": [
+    "الشرق الأوسط",
+    "المشهد اليمني"
+   ],
+   "title": "السفير والتز وحكاية من القرون الوسطى"
+  },
+  {
    "first_at": 1796307000000,
    "id": "s4f0f1461f6",
    "independent_outlets": 2,
@@ -5323,31 +5425,6 @@
     "العربي الجديد"
    ],
    "title": "\"طلعت مصطفى\" تقتنص مشروع تطوير أرض \"الحزب الوطني\" في القاهرة"
-  },
-  {
-   "first_at": 1796330400000,
-   "id": "s6160d24242",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796330400000,
-     "id": "af72d33792681",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3R3o0Z2VzNmtkUkduMHBwNkdoY0ZaQm5GTGRmRUFWYlpxRlpWMkRVTU5PbGwxRWFFQkhpWkdhZUU5NTJSVFQ1eVJ4cGtvcFdMQ2t5WV9B?oc=5"
-    },
-    {
-     "at": 1796342340000,
-     "id": "a9d200c0bd8ea",
-     "outlet": "الهيئة الوطنية للإعلام",
-     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNblp0NWFhM1Y4YUgzM1RjVlZ0bFYyZUp2Z3VHbF9UWlhUT1BnSG5CZzg3dlBaUjRESnpRZ3FRZUF5WnJYS2RVT3RtVlg1LWJvb1E3RnVWc1JYMXNCN09JZURkTXJGUTI5MTc0UlJtemo2UWVGVFZJazItTW9aa2ZXaWkxa3ZqTE5lTUZPOWIzVlV1TE95c3VnVDNZWG5lVDdJbDJjZnRoZGxYTHBIRTVOUmEtdTlBSUJpNzhmQWhpZlNMV2Jmc0IwRndDcWNZaTlCOEpuX1d2RzBzeWFSRUNhajZUdFlIZDM4QVZCRjcxWjB6MkpIVDFLb2wxMEM1TEtSMjhGcmRFUTA0dThHZVBsLTN5WTd0VFliS1E2M08xeWgxa2NtZnF1UmJxOG04WTN1QXFsTTRrVlItb2hyQTZlT1BaX1o5QV9jSjUtVDFqZ0RVa0hpWGFsdDVZeGZFU25fX0RmTnRDNVlQZWtQdDQ4Y0Jpa3RGWFRHbmdjb21pWmdTcGZxQU1WdVZtRXVHckxfNVk0RHFYcWNIOUJqekNwdFI3M2hTSUI2aktOWExzNktfcDN6dENCOW54XzV2U3dqaFkxTVNrcms5OWM2U25TSHpjcElDYUtrVzRIRUpTLV9fZTdFM0dyTDBvNG9PZmltOVRfNTJB?oc=5"
-    }
-   ],
-   "last_at": 1796342340000,
-   "outlets": [
-    "الهيئة الوطنية للإعلام",
-    "بوابة الأهرام"
-   ],
-   "title": "منتخب مصر ضمن المجموعة السابعة في بطولة العالم للكرة الطائرة 2027"
   },
   {
    "first_at": 1796335774000,
@@ -5984,6 +6061,31 @@
     "بوابة الأهرام"
    ],
    "title": "كأس ملك إسبانيا| إشبيلية يتأهل بفوز كاسح.. وخيتافي يودع أمام فريق درجة رابعة"
+  },
+  {
+   "first_at": 1796323292000,
+   "id": "s0e7cfb6888",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796323292000,
+     "id": "aeeeefd99c16f",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNU19GdC1GQW1mRHJ4WlFVNF9EcEN6RWVlT2JxcVh1UW90dUM0Rzd3MThWaXZVOWZ5a2JIMXl6VngxWEs1Qm5nR2Z3SkVwOFo1aDE0?oc=5"
+    },
+    {
+     "at": 1796331031000,
+     "id": "a1baeff6b1568",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5OUzVQek5xaXh1cnM0TWJUdVh1Tzd4dXV6V0JRSVJGc3o3Y0ZTSGtuQkdaNjdqblExRS0wcGpieVBZYW9B?oc=5"
+    }
+   ],
+   "last_at": 1796331031000,
+   "outlets": [
+    "المصري اليوم",
+    "جريدة الدستور"
+   ],
+   "title": "تدهور الحالة الصحية محمد منير"
   },
   {
    "first_at": 1796327760000,
@@ -7863,31 +7965,6 @@
     "اليوم السابع"
    ],
    "title": "10 غيابات فى قائمة الأهلى لرحلة توجو قبل مواجهة أسكو كارا.. بنجديدة الأبرز"
-  },
-  {
-   "first_at": 1796308654000,
-   "id": "se1220cc2d0",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796308654000,
-     "id": "a2288d03cad31",
-     "outlet": "Kooora",
-     "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxNa0oxUmtXX0d0N2NkWG5sbXR6WnRtaEdVVi10eDJLSVFpMnhpSEVCeUdXOS0yd1dEbURCTVhhS0ZaeWpGV24yWmVqcjk5LXM2cnFVSm5JeWNzYkxoalY0a2M1NkZ6dmhyQ2tpMFdFdkNReEpwUjNjbXJmSS1BN3VIRkZ4QVBmSlBEcXFqTlpwM01CaHpWQldhUHc5Y2NmOXRBalVIakFEOHFmQVhpcjJwTGl6TmJWRzRfeHJJWjVYd3phRmFfVUJfdmtTVDB2R3FaRnFqZ0hvU2g3c0tZaDVrUXYzYUlscERER0pGclctR1cyRTZ4TzBFdWgyUlczWVVkSWQtWi14ZVlJd0ZQWldSV1ZEMlBhcmtHdHNOVHl2VEc3dDVRTVk3Tm1RRDU4bWo2ZVlIMFEyNkV5c2lzNHFuUGpONG1HTWNwQXJlOTdFMkw3SmpPRkxoNU9tSWJ1M3lHdkp3OE5tVU5mM25aM2VKWENlRm53Q2kxa2tqSDBIZ1pUSDZYbkdKUzJJcnFaWWYwSUxjZFZBdkwzNkhlZ00tYkQ3ZzNmUlN3X0VMMjhoRXVyNFJSeUtKZTVmbmhMM3NGMlY5ZGxIdkZZMUVRMC1KRy1NbHFtSlFTa0gzcWdVeEw3dWw1UVAtakk3cjF6U0JtS1hGbk9tNUlmaE92SEhwdy1JQkFPV1B2aF9QU3lxOXV0N1hyVXoyaHlsRFQxeFVTdWs5S2R1QlAtMkxwS0U1ekdlQl9XNmhqOUx6aEN1T3ZjX1JmZHRpLTcxMk54Wkw0WGVQd211V3BJZktkZURxaDJSNTRwV1dyOUdhTHVrUmxnbVR6STRBV1E4NTQzZjJ4SGpMeFhvMHpRd3VaMzhsU19tLWR3cXhCTmF2TmtpeWJkenpKNWVta0xhMkhQelAyeWozZlZiN3RFNVFBZzJubXlDWjFpYXV5bWZiNzlINmFFZnIzSjctdDdpOXE5ajEtNmsxUXlvMVRjX28wQ1hGNDBsMGcxeFgybWhvVA?oc=5"
-    },
-    {
-     "at": 1796309474000,
-     "id": "ac5cb48a9eb2d",
-     "outlet": "صحيفة الخليج",
-     "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxPTTF6b3Y3WkNxZkZZc0ZKRUlqTDZ0ckVmLUZzdmpFVXFVaWVNODEwUTMyQ1Jxei13T2l0SmFvNExVTWVBMnN3OVhJNEFSUkFFM1ZmNFNINkg3S3Y0bi1JcmlLSVZrYkZqdGxWSW4zcFBKYW16SWtfcUhDQWE0R1pOMFd0aXM4RGlhOXdEb3ZTT3lLcV92UDA1ZTFUVHJnWmRDblV0V0xSWkFIQlVNSHd1QlZjaThic0hMU3k2UFBkOHpIdTMyUy1LemF6Q1J2dmFwSnZPU2tualRQYlVrX1hmLXEzTGdDTDRXMGpvUVEwUmRKV1h4R0dUMnRWblpuQTNzcnBja0VpTThUZFZMYllRSjJtQ3BnMks3RDZsbVNRTlJFcjVvbUZJWkVDNV9zb2VHOThaSmZVbzAtRUwzVmI0X1BNRTJLVzVzMzhKX3U0N2lfZ3NqRTZxSkpFXy1Lb29uTkpWUXhJbGx3NFZob0dBU1NwQXZDUFdYNkZRWTFmWmgxeTFTaGdiUFY0TG9sSlJMM2V0V2UxaDgtejBBcE9BQ1RKU0lKZ1FPcmhCMmNuVWlNNzM5QmdiYlBxZi05dl9VaEpnTk9KbWZ4VHBDeTdDSXhRa2ZHQjU3bUFLOGRla0htelgzeWxGTXhzRVZCYzJacE9vMVJXX1J2TmVXYlVUYURIb3FXdWFQVVFiRXFUM1k1alJLTWdzRkZGcHNhQ2NVQUZEXzgtQWtxYUpjUTV4eXJ4WHJ2TnQ4UTNzODZPX1BvUDB1a2ZrN3lKT2dVRnZZVFJpUElXRkRseUd1a0VJYkdSNnBnUWdrRmxqTzgzNmhNSUw0UVBTLUVWRWtLbHNpVGFKMXJNUzhWYlF1ZWxMSGRzMnRqdllQVlBiV1Q1MzVQdS1wY2hLR3RNRVplWEJpQ2VzbENVb1pzcGZGTkZqMjFWa25xOXFfU29BUXpMaV9XQ1otczV5RWpCZEFzT1o3LTY0ZzVn?oc=5"
-    }
-   ],
-   "last_at": 1796309474000,
-   "outlets": [
-    "Kooora",
-    "صحيفة الخليج"
-   ],
-   "title": "الأهلي يحسم نزاع لقب الدوري مع بيراميدز.. الفيدرالية السويسرية ترفض الطعن على حكم كاس"
   },
   {
    "first_at": 1796302188000,
