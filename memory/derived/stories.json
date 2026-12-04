@@ -1,5 +1,5 @@
 {
- "items_considered": 4959,
+ "items_considered": 5009,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -390,7 +390,7 @@
   {
    "first_at": 1796292651000,
    "id": "s986890fa0a",
-   "independent_outlets": 11,
+   "independent_outlets": 12,
    "items": [
     {
      "at": 1796292651000,
@@ -463,11 +463,18 @@
      "id": "a5addfd2e62c3",
      "outlet": "البيان",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQ0p1cE5YWUVKLWFjSVRNbnpaQXNyRTk5ZXdQekpybWREMkx1eGl5V3h6QXVWck5CdURMOVRjZlE2WUhNVWs5ZEpuUDdZZXd3d0hjckI0SzRubDQ?oc=5"
+    },
+    {
+     "at": 1796366100000,
+     "id": "ab640c5306a43",
+     "outlet": "DW عربية",
+     "url": "https://www.dw.com/ar/قائد-قوة-الاستقرار-في-غزة-يمكن-نشر-500-جندي-خلال-60-يوماً/live-80125650?maca=ara-rss-ar-all-1125-xml-mrss"
     }
    ],
-   "last_at": 1796361354000,
+   "last_at": 1796366100000,
    "outlets": [
     "Al Akhbar",
+    "DW عربية",
     "Masrawy",
     "Reuters",
     "أخبار الغد",
@@ -2556,6 +2563,38 @@
     "بوابة الشروق"
    ],
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
+  },
+  {
+   "first_at": 1796342400000,
+   "id": "s979602e4b4",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796342400000,
+     "id": "adadaba681cfc",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOekczaUhXSDZUck9XRGhzbGE3OFQ2dW9Kall3V2JCMmlWbHRZUlp4VlkyNFRLTGZFQVFOVnRCaHNETVYxMlo0d25hN3N4WWwzYU9IMGp6UEZlS3NqaUNWQVFBekhnSlV5TFlmTjMtS1RrODcwTjBXS2lwMDF5ZE8xd1ZIOGQ0S3hMYzJTYXhUd0hyVXlubEg1My1hb3FsQXdScXg1dlVlYUxpNkl3VEdPbTBVOENSSzl4eW1zUmlCLTU1Q2ppaHNPYjVFTWpVOVc0T0JhZkxmd3g3S291cUhYRlNWZlA5ZldOUjQ5Uk5fenJUbEpFb3FMeHYzOGZvQUhtanZqM0V5ZXFOamdaR1V1Um1ISW5oUmtiTzFONWFxQzJURjFsQXBZWkpkV2tBV1NzeEhvNUw2Zzlla3I1cVpLV3pYaWJoTEN2ZEdEbC1Pd19Edk84V2ZKTXQwLW9leGpsWmY1MjFZUlBSZTlFUWVFNDdILUZpcktoaElMYnVJNEwwdC1sRnRUX0g3MEdfc2plR2tobWxudU5DZDhlNkpjR2puQzNJMlRGT3c5bVdua0N4cDNMbEZGSjBtd1FNdXpZUEFiRkZaS29rT1hUbXpPQklTUTh5WUdSVk1GdFAyU2YwZnhPY2VXaXJOeTA4Z9IB8wNBVV95cUxNRk5rckdNbkFYbjhVeTRtTXZFZnc4U2FrOExUbGJBY3dxRV9EOExDc1lyUUtNSjVHRGxGQXd4TzUtSmtla0R6VGFZa2pVMC0tXzZXMGJHRWo0SjhxZHJkcFl4V1RXWE1QX0o5UnpWTl9tM2NtMzcySWxPdUtuN0VjNFBjVmxOemhqZXRiZ2VzS1BKQXRWd1ltemhDdDBjTFlvdmZCajNYVFV2RE1EYUxsWFRCaFQ4a3FjNWZuS3N5VjgzNkdZcFRMZUEyQ1hQM21yeENSRkd1dDFHTlNSY0x1N1NIbEJ5ZzVNUVhHN1p5N2phVUxSMjFiWkxNQklVb3FheTdYdlhmUk5NZ2txUllreVh5MUlHcEdfTEVPLTdMMkZMT0JjUTBSTmhmY2VZWk1tXzNDNDdzWTJaMWJZclBSSDl1TGF5T1dxUE8wR183elZvUjU4SHdHVDJ2cVVpNXh3SFQwMmloSEhpY0JsN2wzeFBqZlhOcWswR1ZXMzc0ODZtSmJtY3JGd1Q3TFFtUjhrNzdDTi15aHZQYUc2ZWl1TF9KWkxCUkhuTmFUX0lOQnlZbXBwYTVKX2ctbmJXQzlLWm9KUm45T0lNalRfMGR0Y1gzQkZadndGeVU0UUl3T0ljWlJUellvTU5LdGJGRjZPQVJz?oc=5"
+    },
+    {
+     "at": 1796342400000,
+     "id": "ae6f14ca55a52",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNN0J2QkhVRldaS2JILTFJUE40eUJYTDhBVVJub1A0UndyeXJfbUVKdU1NaXVRUndfbFd6LUxXOC1kaW5uUFFHQkNTeVQxS2pQbHJFSXlDVXF5UEtscnp2QmZVaVdGWlFtRHIxMEZQYVI3ZnlJdm1wdDRjYkFCQ2JXUzNWY0p6SkY2bW1UaDJHdl9JX3VxRmhZNWhqYlBjQmNrTXFKRjV2TDRqVFdqa0ZMNjRQZDJwZVlCZmpyQlh1SjRLOUM5djlZemd0R0l4ekt1NUFMaGlPV19MZUlFT3hEWFJZcU1QNWdHNlc5bndrLS1FbUZzV2ZKWGhwVENGNWl6LUdXNlJZWFZFdThxQ25DZUNoeG1NVFM2elpTaXZZSUlocllSQ0Ruenl2OVFIQm1INm9nSEtqVnFjZzlmd19MWTFSSVNiNTVCR21oMjdFV05lczVzNnpYMFNMX2pWMjlEbElaNS14ZnVJREV5ZndrcjBrc2tOMnFzMy1oU1p1WUNiSWgtVDMycFBSSm1ZRnJwVVg0ZVhiWXZzNy1aa2JlS1l1QVpGZ9IBoANBVV95cUxOQzFoMy1zZUlKa0J2WWtNWHlIZklCay1ra2FUSUJveTc0ODMyanBMU2NNNUhLVi1hOWtvRThDTFJyQVBkSDhYQWQyWnZRZ3pSRDJrSHEtRVdQN2lqRjRhLW5uVzE0T2lsTFlTT3Y3UHVwcFdoU0hIQ3lFODBmc2xLbUxSQ0dhM01mY3ZORDlScWRBMFR1Uk1sLU9LZUVTWU9RbnlqMHNTWkluWlhGMVltNDdWOW5Ydi1NQ191aVFZNjFrdGUwdFNjdnBoMmsxc1NUUEJ6VEpDamtlTjRtNHM3OTNOanJRZHpPRnFEMHZuZ1gzOGpta09oUGNfX29PSWt5Y2syZ3g3a25fZTZuU2NLWDNRZXRJZ09JZG8wSHJXMGpwVDJqTjd4NFVZTzJZT0p5UTI4VFpDaV83dlhJMWFuanB0YXM1OFNpMUhkNHJzMmVSb2p1Ri0tSUtrMWFxeEhEWXlvSlpLMlpfa3hYT1dNWFNYYnhsLUx4c2pNTHJXZjY5cmZseDFwSWtpVzNUZmU3YmJBU2d4cmlNZllockpYTQ?oc=5"
+    },
+    {
+     "at": 1796361000000,
+     "id": "ac21999a2e5ef",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOER0eDV4aFBzUVFGMXpsSGxYVXpjTzQ1T0JPY19vWjdwQnV0Si1HQklFajIyNHowNEdWdnJFUkh6dXptSFNUV29sMFVrYVc1c0ZiUUl6aVBobldpNncw?oc=5"
+    }
+   ],
+   "last_at": 1796361000000,
+   "outlets": [
+    "Masrawy",
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "title": "الزمالك أبرزها.. مواعيد مباريات اليوم الجمعة 4 ديسمبر"
   },
   {
    "first_at": 1796283472000,
@@ -4978,6 +5017,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796353020000,
+   "id": "s3464c34707",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796353020000,
+     "id": "a91bf9dd7646a",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RNGxaQ0xFLW9XM0ZRbUpUNl9OU0ZfaGp3MEJZbEZaVmJFa1UyeHpWdE1IZG9VTFVxUWpLbXh1aFFEY2p1cGo5MlhCYVVVVVFXLXRhT2V5YVdzRktvVVBr?oc=5"
+    },
+    {
+     "at": 1796365620000,
+     "id": "a99ba68602242",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IZU9XeG9PWnAzZmxTU0o3QkliMkV4bm11QVBoTG9SX0NndFJtY0VRZ19IUHRqZUwwR1Z1ZXR5U2ZoOS11SFVuN3JSRHBGOXN3RVFFMjBB?oc=5"
+    }
+   ],
+   "last_at": 1796365620000,
+   "outlets": [
+    "المصري اليوم",
+    "بوابة الأهرام"
+   ],
+   "title": "بعد الارتفاع الأخير.. سعر الذهب اليوم الجمعة 4-12-2026 عالميًا"
+  },
+  {
    "first_at": 1796356921000,
    "id": "s6fe8d30f9d",
    "independent_outlets": 2,
@@ -4993,14 +5057,76 @@
      "id": "a570da99f5ce2",
      "outlet": "شبكة تواصل الإخبارية",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GOHNVNlJmdC1BbUFEYlNXa29kZ3Rya2ZpbmNXZzRFWVg2WTQ0SWNXZ2w3UEJqRnZHUGpzVjJtdlNZeHNPcWgyeFRiSkltMERsOEUw?oc=5"
+    },
+    {
+     "at": 1796365577000,
+     "id": "a577c5f759e40",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMTJ0ak5oS3ZpSUR4RVI5MmgySk82cjlMb1gySkFUYy1qUHpNUWpqV0pzdnJYNUlSZjh6RTJCQXhwR1JiR2ZDdVFuREtRV1pyTGM0?oc=5"
     }
    ],
-   "last_at": 1796364453000,
+   "last_at": 1796365577000,
    "outlets": [
     "www.eldyar.net",
     "شبكة تواصل الإخبارية"
    ],
    "title": "أسعار الذهب اليوم الجمعة"
+  },
+  {
+   "first_at": 1796363255000,
+   "id": "sf4e0cb77d0",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796363255000,
+     "id": "ac3f611a386e6",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yZzQ1b0M3NGpYd3JEU0NtcWJLWnRSdm1RdTU1MmtaQWV0RFU0NFM5clZDRmtFNC1HekdzUTVycHlzWl9zdGhtV1M0ajZTT1RscFBPbmo3M0p5SHBi?oc=5"
+    },
+    {
+     "at": 1796364374000,
+     "id": "a49de260b4f6d",
+     "outlet": "www.alestad.com",
+     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNRjJ3R1p6c2IyU1FmNXBLanFtMS1Kd0t6WHVYQWZfbWJKNDFEMjl4aTdCZ19WcmVJYm5FSmFjTEpsV2JCNVQxc2FvcnYySlR6Vnd2MWI4cWlyY0gxVVh2WjlJWVdIZGlmMEdsemE5TjFkZVpyUHVwMmJDcnNkOTB6bm1KbHlPUG1EcDllWEtrNEsxQ2diLUVwV2NOWGRPaHd0Ym92QlZrTnpQU25abUxrNWFFZlQtRXFtbWxiTzRYRktPaWdsNWYyS3VOMWVMNmJJRjJFWjhFNmlpa0FaRFlIcUxjbFlaenRTRXJ1NTBuelFwbkJDWGVTcXRwVDl2VkliazVEREp4TWNEVENWNWgwWVpnTkc0cW13X0FKUzFObThZYWJWcUxMWDRSN1NMWktRdDdBWndzcklEcTBEazR3QTAwYVJMbmN4ZFBYQg?oc=5"
+    }
+   ],
+   "last_at": 1796364374000,
+   "outlets": [
+    "www.alestad.com",
+    "الوطن"
+   ],
+   "title": "السعودية تصدر أول جنيه ذهبي بنفسجي في العالم احتفالا بمرور 300 عام على تأسيسها"
+  },
+  {
+   "first_at": 1796310720000,
+   "id": "sf405c405b2",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796310720000,
+     "id": "a251ab1e29f7c",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KUVhKTFB3aWw1M3RDNk8tQUhaSkpfY1hZX0xxY1RrazlKbUhna2NZZEF5NDZtOEl2RUladEFaNFlIaHRieWQ0?oc=5"
+    },
+    {
+     "at": 1796335200000,
+     "id": "a38da948c427b",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZjNuSjdtb3pkTHVlVkJMUUlIYWJqU3g1RXRGd1NCX0hLQ3pIWTRGN1N6Q2dQWUJNZVZjdlJ6bEliZmJsZWpJ?oc=5"
+    },
+    {
+     "at": 1796364257000,
+     "id": "a625a2a6457c1",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zam40Y0xQajdGS2VFeTR5OGlUMTE4M19FODA4bWw1VzZZV2ExQTNuc1JybzFxeTJGdHgzNGFMWEVCV1VrSXFwUV9RNU5hdDhQaXk4?oc=5"
+    }
+   ],
+   "last_at": 1796364257000,
+   "outlets": [
+    "شبكة تواصل الإخبارية",
+    "صدى البلد"
+   ],
+   "title": "نزل 5 جنيهات.. سعر عيار 21 في الصاغة الآن"
   },
   {
    "first_at": 1796337278000,
@@ -5051,31 +5177,6 @@
     "بوابة الشروق"
    ],
    "title": "الزيدي: القرار سيبقى عراقياً ولا مكان للفاسدين"
-  },
-  {
-   "first_at": 1796342400000,
-   "id": "s979602e4b4",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796342400000,
-     "id": "adadaba681cfc",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOekczaUhXSDZUck9XRGhzbGE3OFQ2dW9Kall3V2JCMmlWbHRZUlp4VlkyNFRLTGZFQVFOVnRCaHNETVYxMlo0d25hN3N4WWwzYU9IMGp6UEZlS3NqaUNWQVFBekhnSlV5TFlmTjMtS1RrODcwTjBXS2lwMDF5ZE8xd1ZIOGQ0S3hMYzJTYXhUd0hyVXlubEg1My1hb3FsQXdScXg1dlVlYUxpNkl3VEdPbTBVOENSSzl4eW1zUmlCLTU1Q2ppaHNPYjVFTWpVOVc0T0JhZkxmd3g3S291cUhYRlNWZlA5ZldOUjQ5Uk5fenJUbEpFb3FMeHYzOGZvQUhtanZqM0V5ZXFOamdaR1V1Um1ISW5oUmtiTzFONWFxQzJURjFsQXBZWkpkV2tBV1NzeEhvNUw2Zzlla3I1cVpLV3pYaWJoTEN2ZEdEbC1Pd19Edk84V2ZKTXQwLW9leGpsWmY1MjFZUlBSZTlFUWVFNDdILUZpcktoaElMYnVJNEwwdC1sRnRUX0g3MEdfc2plR2tobWxudU5DZDhlNkpjR2puQzNJMlRGT3c5bVdua0N4cDNMbEZGSjBtd1FNdXpZUEFiRkZaS29rT1hUbXpPQklTUTh5WUdSVk1GdFAyU2YwZnhPY2VXaXJOeTA4Z9IB8wNBVV95cUxNRk5rckdNbkFYbjhVeTRtTXZFZnc4U2FrOExUbGJBY3dxRV9EOExDc1lyUUtNSjVHRGxGQXd4TzUtSmtla0R6VGFZa2pVMC0tXzZXMGJHRWo0SjhxZHJkcFl4V1RXWE1QX0o5UnpWTl9tM2NtMzcySWxPdUtuN0VjNFBjVmxOemhqZXRiZ2VzS1BKQXRWd1ltemhDdDBjTFlvdmZCajNYVFV2RE1EYUxsWFRCaFQ4a3FjNWZuS3N5VjgzNkdZcFRMZUEyQ1hQM21yeENSRkd1dDFHTlNSY0x1N1NIbEJ5ZzVNUVhHN1p5N2phVUxSMjFiWkxNQklVb3FheTdYdlhmUk5NZ2txUllreVh5MUlHcEdfTEVPLTdMMkZMT0JjUTBSTmhmY2VZWk1tXzNDNDdzWTJaMWJZclBSSDl1TGF5T1dxUE8wR183elZvUjU4SHdHVDJ2cVVpNXh3SFQwMmloSEhpY0JsN2wzeFBqZlhOcWswR1ZXMzc0ODZtSmJtY3JGd1Q3TFFtUjhrNzdDTi15aHZQYUc2ZWl1TF9KWkxCUkhuTmFUX0lOQnlZbXBwYTVKX2ctbmJXQzlLWm9KUm45T0lNalRfMGR0Y1gzQkZadndGeVU0UUl3T0ljWlJUellvTU5LdGJGRjZPQVJz?oc=5"
-    },
-    {
-     "at": 1796361000000,
-     "id": "ac21999a2e5ef",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOER0eDV4aFBzUVFGMXpsSGxYVXpjTzQ1T0JPY19vWjdwQnV0Si1HQklFajIyNHowNEdWdnJFUkh6dXptSFNUV29sMFVrYVc1c0ZiUUl6aVBobldpNncw?oc=5"
-    }
-   ],
-   "last_at": 1796361000000,
-   "outlets": [
-    "Masrawy",
-    "المصري اليوم"
-   ],
-   "title": "الزمالك أبرزها.. مواعيد مباريات اليوم الجمعة 4 ديسمبر"
   },
   {
    "first_at": 1796335200000,
@@ -5570,6 +5671,31 @@
    "title": "الأمم المتحدة تحذر من تصاعد الهجمات على السفن التجارية"
   },
   {
+   "first_at": 1796313785000,
+   "id": "s8aede7d924",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796313785000,
+     "id": "a0b10e5f05661",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/varieties/1908849-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%8A%D8%AD%D9%81%D8%B8-%D8%B4%D9%83%D9%88%D9%89-%D8%A7%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B6-%D8%B6%D8%AF-%D8%B9%D9%86%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%AA"
+    },
+    {
+     "at": 1796346797000,
+     "id": "a2438314be49d",
+     "outlet": "صحيفة الخليج",
+     "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNM0oxR1VUVDFVMTNtVUE1VXJ2R25kY2xBVFdnLVkxMDVnQVQtQWgtQ1lRLVhWTVZscXQxaWkzRUpMNzJ3MFVpeE5lYVg3LVR1RjhxRl9ORHZyVE1iQllWYXRzR2Qzc1F5eE1pZDlzSndzQ2FMZ0FldHhBU3FQQXNFYlN2Z2pTekkxZnVRdU9zMGJCbHd3NlMtMnNtd0pVNjFkWEY1X0phcllrT08zN1pRZ2xpaTlSNGdhRXMyZ3dzMUdUczVkemhkYm1NXzhTYXQwYWQtZEJwSG5vQThZS1B4OXhyVFdmSEt6bE5SZEhQZG9jRzBCMmdoVkhCdXYzUDl2bUJvVlREVEJFRm1oVUVkQkJZNl9vY01VT2doREZ6UzVOclVPNktVakZoaG1NNU5yWVN5SlZPNmlHZmxyWnBmNW1Jc00yV3M5bzdrMXNDZG9rYTZGTWlqN0V2S3pLNk1kNHdoNGwxOFVvcnlfNk1SNU12T0hwZmlDckZFc3FXbE9vc3dkcDQ5ZVlmVWk3WFRKRXJSeU8td2hXYzN6ajV0OERuVVpXOE9FRnR3Yk85dExEc0dVaGYxVw?oc=5"
+    }
+   ],
+   "last_at": 1796346797000,
+   "outlets": [
+    "سكاي نيوز عربية",
+    "صحيفة الخليج"
+   ],
+   "title": "مصر.. الأعلى للإعلام يحفظ شكوى التمريض ضد \"عنبر الموت\""
+  },
+  {
    "first_at": 1796279137000,
    "id": "s1345761835",
    "independent_outlets": 2,
@@ -6035,6 +6161,31 @@
     "صحيفة اخبارنا"
    ],
    "title": "سعر الذهب عيار 21 في مصر يرتفع إلى 5765 جنيها للبيع الخميس"
+  },
+  {
+   "first_at": 1796337581000,
+   "id": "s61eac905fb",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796337581000,
+     "id": "a1899a633c618",
+     "outlet": "القاهرة الإخبارية (يوتيوب)",
+     "url": "https://www.youtube.com/shorts/YRG0fCvyrkg"
+    },
+    {
+     "at": 1796338099000,
+     "id": "ae8dc9b4452a8",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5teGJLSG9HOXJodVZJdDdPMlFuOEhWZGtYdmRZVEFYbDdMdVRIM2VUWTZlU21CVldHYnR0LWphVzhBVzIxTU90T1FHX0dxUHdrYm1NUHZFWnp1bC04?oc=5"
+    }
+   ],
+   "last_at": 1796338099000,
+   "outlets": [
+    "القاهرة الإخبارية (يوتيوب)",
+    "الوطن"
+   ],
+   "title": "د. أسامة شعث أستاذ العلاقات الدولية: جميع الصراعات الداخلية في الدول العربية أضرت بالقضية الفلسطينية"
   },
   {
    "first_at": 1796287712000,
@@ -6977,6 +7128,31 @@
     "بوابة أخبار اليوم الإلكترونية"
    ],
    "title": "مكاسب تتجاوز 50 دولارًا.. ارتفاع أسعار الذهب اليوم الخميس 3 ديسمبر"
+  },
+  {
+   "first_at": 1796323332000,
+   "id": "s9b94836e52",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796323332000,
+     "id": "aa1c16223cbd9",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwTUNqYlc5aDNqZ1MxRUl6OElLbUI4NXdia1ZVWVlVV3dPSDAwX1AwTkIxUkR6TkljN0RjemxocVpwWW1i?oc=5"
+    },
+    {
+     "at": 1796326860000,
+     "id": "aac4c5ac4acaa",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VdTRpeGV5aG1tVjZ2X1Q0OEhWcGJwQmp3b2FmbkFDUEFzekpoRUpxd1UwWm01NW0tWFlpY2JScWI0elVuTXlqSzZCRThFQUJPYTBEVENn?oc=5"
+    }
+   ],
+   "last_at": 1796326860000,
+   "outlets": [
+    "بوابة الأهرام",
+    "جريدة الدستور"
+   ],
+   "title": "الأمم المتحدة تُحذر من مخاطر تجدد الفيضانات في غزة"
   },
   {
    "first_at": 1796314862000,
