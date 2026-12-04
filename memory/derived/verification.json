@@ -22,7 +22,7 @@
   },
   {
    "denial_mentioned_in": [],
-   "independent_outlets": 9,
+   "independent_outlets": 10,
    "label": "عدة جهات مستقلة (3 أو أكثر)",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
@@ -55,6 +55,15 @@
    "number_conflicts": [],
    "story_id": "s4e45f9e860",
    "title": "مقتل أربعة ضباط سوريين خلال تدريب عسكري في السعودية"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 6,
+   "label": "عدة جهات مستقلة (3 أو أكثر)",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "s15d88c99d3",
+   "title": "سعر الدولار اليوم في الصرافة الجمعة 4 ديسمبر 2026"
   },
   {
    "denial_mentioned_in": [],
@@ -100,15 +109,6 @@
    "number_conflicts": [],
    "story_id": "s3d4ebb8864",
    "title": "انهيار عقار من 4 طوابق في وردان بمنشأة القناطر دون إصابات"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 5,
-   "label": "عدة جهات مستقلة (3 أو أكثر)",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s15d88c99d3",
-   "title": "سعر الدولار اليوم في الصرافة الجمعة 4 ديسمبر 2026"
   },
   {
    "denial_mentioned_in": [],
@@ -971,6 +971,24 @@
    "label": "جهتان",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
+   "story_id": "s7028ac935b",
+   "title": "المنصورة يواجه السكة الحديد اليوم في دوري المحترفين"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "sb82f9be1a7",
+   "title": "\"طلعت مصطفى\" تقتنص مشروع تطوير أرض \"الحزب الوطني\" في القاهرة"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
    "story_id": "s1b47bd1d06",
    "title": "رئيس \"إنفيديا\": لم أعتقد أن أليس هوانغ جاسوسة صينية ولم أشاركها أي معلومات حساسة"
   },
@@ -1126,6 +1144,15 @@
    "number_conflicts": [],
    "story_id": "sf753f002d4",
    "title": "\"أخبار جميلة قريبًا\".. تركي آل الشيخ يكشف كواليس لقائه مع وزير الرياضة"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "sbc7e662c21",
+   "title": "رياضة - برعاية المحافظ بن الوزير.. شباب مرخة يتوج بكأس الاستقلال الوطني في أمسية كروية احتفالية"
   },
   {
    "denial_mentioned_in": [],

@@ -1,5 +1,5 @@
 {
- "items_considered": 4266,
+ "items_considered": 4324,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -378,7 +378,7 @@
   {
    "first_at": 1796292651000,
    "id": "s986890fa0a",
-   "independent_outlets": 9,
+   "independent_outlets": 10,
    "items": [
     {
      "at": 1796292651000,
@@ -439,15 +439,22 @@
      "id": "aab7fce43a58b",
      "outlet": "Al Akhbar",
      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQT3ZvWVlVaWU4RmdUUDBDOExJWWVJMXVYTXhlWTlZenlrd3h0cTBhcE93MzFKeDZCQjBFMVlaUVBycU51Q3loRWp0cDBPSFJQcXRrQ3oxckJBV2hCUlNSMWgtX1NRZExBU1RmRDQ4VTBwR3ViUVNKV1BPU2pxeFhPRjU2RnptZzlaR1NITWx0LWpsTUdVdDM3Ym9UelZNWTBPZGxFR0ZOc1h2ckFEYkF2WEZlcVg5bnp4NEFiOFR0LVM3MS1CMnFERkdnTUJmWUFNWUFhSnlOdVBvZlJNUTNNdG9vU1hiZV9LWFZpOS1OVW5ldWozaDlNVmRIYWRzczZUUm1UUXI2TjYyNnhyR3E0Z0VNV2xTN285ZEJ0OW9yQTBzTy0xLUx1ZFdfbjdTb1lrWXlpZ2xjMXFqSk5rZFdmNmhCSEQ3UnlGMTVEcWxIc3hLY2FlblYyb1JrWnVtRkNkOW0wTnEwc204aDNfbmRDX1FUalJ1UDExbHFWajgzeWwxVXhreDlDWF9YcHV2UDlKQl9XTzRtVENKRzlvR2VVczdUNEpJUnVzVUotR0lHcldTdw?oc=5"
+    },
+    {
+     "at": 1796342243000,
+     "id": "a19688177ddbc",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5348843"
     }
    ],
-   "last_at": 1796330289000,
+   "last_at": 1796342243000,
    "outlets": [
     "Al Akhbar",
     "Masrawy",
     "Reuters",
     "أخبار الغد",
     "الجزيرة (يوتيوب)",
+    "الشرق الأوسط",
     "القاهرة الإخبارية (يوتيوب)",
     "صحيفة الأيام عدن",
     "فرانس 24",
@@ -648,6 +655,59 @@
     "يورونيوز عربي"
    ],
    "title": "مقتل أربعة ضباط سوريين خلال تدريب عسكري في السعودية"
+  },
+  {
+   "first_at": 1796335200000,
+   "id": "s15d88c99d3",
+   "independent_outlets": 6,
+   "items": [
+    {
+     "at": 1796335200000,
+     "id": "ada4f45a06ea1",
+     "outlet": "خبري نيوز",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JQ29GVDN0R1VZYmM0aHRQUHQ4eHJTSGFwMnV2VFRiTkd5X1Byby1tTlFwSEhpbzJJeGdGT09JYjJDaW9S?oc=5"
+    },
+    {
+     "at": 1796335558000,
+     "id": "a8df0db88bc64",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nYXFwS29YZ3hGRXhIYl9zUzRXRGtfS3hwS0IzaTktT29fc2FuSDFHanZCT0w5aDB5WDJxUFhKOFAyZVRLUHhPYlpNVl91cFN0YmN3?oc=5"
+    },
+    {
+     "at": 1796336340000,
+     "id": "afd1182771fc4",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc21YMlE1NjJJUjhyNm1YZGtVbmFfMFZCZDNPRGl2Uks4MTJKS2Jma0hBT0RRQ0s2bXd5aDF3d09VcFdDTk1hMjRab0ZFUmhGU3pkVmZDLUVqTWtoZEU4?oc=5"
+    },
+    {
+     "at": 1796339416000,
+     "id": "abdc90ab9fcf0",
+     "outlet": "صحيفة اخبارنا",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6bzVxakM0d3ZYOVZ3QjVDQVNPWmswc2FjazE4UzIwSl9acEJJa0RpWERNSzVfZjF1M0JIdzFRMlhOUGpqUE9MQVlhVUZUcTFheFdqSTlIRnNSemoxVTY4RXYtYkU4ajJLUG9j?oc=5"
+    },
+    {
+     "at": 1796339530000,
+     "id": "a7cfc4def81b9",
+     "outlet": "الجريدة العقارية",
+     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWW5hTGhESUxWbmxuYUo5RVZoZktzTnp6Ny1NaVVLVEhPQTN3YmpYZVBDREdrdXZZb1R4M2pDZHdKRG1Kbk5fa1VOZi0xVGxqcjY1T1dHT2hXMHN2RmxkMXJDa293QkE1STJSdEpzQXVPSG1MRmV0M1RiaFR5V29hWWMwSHVrQlptSVZoNG1Pa1BuRXFrU0FxSi1RZk5hTWZfTXNFRUFaVk0xUmJJRFg5NWN5RnVJQUlJaHRDdEVOR0NQZEx0R2dCZ3pMRUtUNnZ6SGVmMDVySFZhcXFhRVJEcndVM29JSE5hM2lyb0RmOW1wWlh4VWFuUVBZSU5UTWtzbWYzRHI3b2pXR2pjZm9fVUU5T0J5ck8zMUpndDVyNHF2UU1QTGdtREtfbHNaUXVnX0VkX21MZEJXUW84VThzWkpiYUZRX0xlZ0RMdmZFMkhBNnduZlE5N3IwTG5xUnNUX21ZQXBFVmNhTFBxVFgwYUtlZ3NhV0RTcTc5aTR5eTI5MUo0MVg5SkFjbkswQ1hFM0c1TmdENjl2TEVQSzNRb0hHbXljV0dZd3BOX2hpeFRZM2h2VkhsUlREUkFPX0JzUGJNZzA4UQ?oc=5"
+    },
+    {
+     "at": 1796342400000,
+     "id": "ab09be5ea3c80",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQR0x6bldTZmVJTy0tZEhsYXdkWFliUW1veTREcWpKcHVwRXhQSlRsdTZRVXZsOFZiNVV4LXMySjU1QjNIOWRTcTNac3NjQmFlaXhXZUgtR2czbC11QXNoVy1jWV9MVzB2VzhqaFV5cDdUdHNiNGdUdlZpeExVekYtLUtscmFudzFubWdrY0ZQQkdDUmUySlhjc1dLaTdpeml3c2F4NV9makhaTURpS01CSXlLUy1oQ3B3WXpnTFpDejRCNG5wbnZFQXo1Q091NkpIUkliYlFOWl9EUjRxWm44SnZSZEF6bzU0UktlM0ozZG1Od0EyX21zVHZfSU9IWC1TTVJZLVpDcERURVJCV05KWTVDaWcyYUduVGJuRFBYZXdEZk9YN25CaUpnb1RnVm1ZRzVmeEROOFdQNFloVkJ0clZ4S2Y2N3NLVFdjMkM2NS1iMDZyUEllT3p6Z2tvenBzSXZmeFFVR2lKR01jeXZpT0FTQWhnSHNzU3JtVmxTX0psdlZRX1Y4RzVKTzg4OS03SDR2VzFrYUlHQnNzTWNKM1QyNlVEcXRYeXhLbUtqWHRRN3RJWVltWTBCcGdGYzNDTGpieEpBbFlveDM4WEpJRW43U3FjcDV6OU9pM25TeEpxbHRWU1NxVDY2Q2VaV216QUxyRW1B0gHwA0FVX3lxTE5IMS1saWhKQVB5c1RNMXNTQlBxeks3a0VkaVFoQzduX2Y0NHdnb1Rpbk1hOUU3c2V4RC1Wb0Nnclhldy04NWhpMW9NRHFEeDhieGREaF9PaWlPX0RHSHFkRjRvcUFXaHZkYURSWkJRQ1A5V19GaUhWeGlfRDR4NHpsc01CT2lFWGRQZnIwWE15QVpOMndfekxYRDRsa25MT2ktTFBvcHdQa1VxS0p3VWpzbjRzYkJnMG5HTVdWV2plUXB6aHFoODNiWk9zb0tHaHRqZHA5SnJLOHJUMWxDaVJpX1o2eWlwRTUtcjczNU9mNkhmRUN0N081ZEJ4OHAtbWFaV2J2cjlLVVYyYUhyLV9TS1dvRFBNVnpzYnpRMldkRDRBRnVpbUhWOVlvUXpIMXlfd0lYZS14eFl6SXJPbXJkSXk3ZDl0S3BvQzZzRjVDbEtNd0tueC1nc0paWHgxNk8tSl9GNGhlZjE1ZXA1cU11MlA2YzFyYXJNRFNsLWs3RjEyNzZSWkF1Y0dmX240Q2FyV05neXdtRUpxdldoUGIwWnpJc2tyMGQycTRmZ20wS0d1ZlRKTW9tWnZIUTBHcmdoTDBxb2hSRXhOZkwtQ25XT29JSUtVd3lRdXZTLUdNVmgwcE1hN25QNXVhcVBFM1A?oc=5"
+    }
+   ],
+   "last_at": 1796342400000,
+   "outlets": [
+    "الجريدة العقارية",
+    "المصري اليوم",
+    "اليوم السابع",
+    "خبري نيوز",
+    "شبكة تواصل الإخبارية",
+    "صحيفة اخبارنا"
+   ],
+   "title": "سعر الدولار اليوم في الصرافة الجمعة 4 ديسمبر 2026"
   },
   {
    "first_at": 1796305260000,
@@ -919,52 +979,6 @@
     "موقع الموقع"
    ],
    "title": "انهيار عقار من 4 طوابق في وردان بمنشأة القناطر دون إصابات"
-  },
-  {
-   "first_at": 1796335200000,
-   "id": "s15d88c99d3",
-   "independent_outlets": 5,
-   "items": [
-    {
-     "at": 1796335200000,
-     "id": "ada4f45a06ea1",
-     "outlet": "خبري نيوز",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JQ29GVDN0R1VZYmM0aHRQUHQ4eHJTSGFwMnV2VFRiTkd5X1Byby1tTlFwSEhpbzJJeGdGT09JYjJDaW9S?oc=5"
-    },
-    {
-     "at": 1796335558000,
-     "id": "a8df0db88bc64",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nYXFwS29YZ3hGRXhIYl9zUzRXRGtfS3hwS0IzaTktT29fc2FuSDFHanZCT0w5aDB5WDJxUFhKOFAyZVRLUHhPYlpNVl91cFN0YmN3?oc=5"
-    },
-    {
-     "at": 1796336340000,
-     "id": "afd1182771fc4",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc21YMlE1NjJJUjhyNm1YZGtVbmFfMFZCZDNPRGl2Uks4MTJKS2Jma0hBT0RRQ0s2bXd5aDF3d09VcFdDTk1hMjRab0ZFUmhGU3pkVmZDLUVqTWtoZEU4?oc=5"
-    },
-    {
-     "at": 1796339416000,
-     "id": "abdc90ab9fcf0",
-     "outlet": "صحيفة اخبارنا",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6bzVxakM0d3ZYOVZ3QjVDQVNPWmswc2FjazE4UzIwSl9acEJJa0RpWERNSzVfZjF1M0JIdzFRMlhOUGpqUE9MQVlhVUZUcTFheFdqSTlIRnNSemoxVTY4RXYtYkU4ajJLUG9j?oc=5"
-    },
-    {
-     "at": 1796339530000,
-     "id": "a7cfc4def81b9",
-     "outlet": "الجريدة العقارية",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWW5hTGhESUxWbmxuYUo5RVZoZktzTnp6Ny1NaVVLVEhPQTN3YmpYZVBDREdrdXZZb1R4M2pDZHdKRG1Kbk5fa1VOZi0xVGxqcjY1T1dHT2hXMHN2RmxkMXJDa293QkE1STJSdEpzQXVPSG1MRmV0M1RiaFR5V29hWWMwSHVrQlptSVZoNG1Pa1BuRXFrU0FxSi1RZk5hTWZfTXNFRUFaVk0xUmJJRFg5NWN5RnVJQUlJaHRDdEVOR0NQZEx0R2dCZ3pMRUtUNnZ6SGVmMDVySFZhcXFhRVJEcndVM29JSE5hM2lyb0RmOW1wWlh4VWFuUVBZSU5UTWtzbWYzRHI3b2pXR2pjZm9fVUU5T0J5ck8zMUpndDVyNHF2UU1QTGdtREtfbHNaUXVnX0VkX21MZEJXUW84VThzWkpiYUZRX0xlZ0RMdmZFMkhBNnduZlE5N3IwTG5xUnNUX21ZQXBFVmNhTFBxVFgwYUtlZ3NhV0RTcTc5aTR5eTI5MUo0MVg5SkFjbkswQ1hFM0c1TmdENjl2TEVQSzNRb0hHbXljV0dZd3BOX2hpeFRZM2h2VkhsUlREUkFPX0JzUGJNZzA4UQ?oc=5"
-    }
-   ],
-   "last_at": 1796339530000,
-   "outlets": [
-    "الجريدة العقارية",
-    "المصري اليوم",
-    "خبري نيوز",
-    "شبكة تواصل الإخبارية",
-    "صحيفة اخبارنا"
-   ],
-   "title": "سعر الدولار اليوم في الصرافة الجمعة 4 ديسمبر 2026"
   },
   {
    "first_at": 1796284200000,
@@ -4434,6 +4448,56 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796293322000,
+   "id": "s7028ac935b",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796293322000,
+     "id": "a1c299357af59",
+     "outlet": "elcaptain.dostor.org",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0NkxiLVZPNUY1Y0oxUzdiWXdvU0xKZ1VldXRKdHNXTE1KTnNFcDdhZUFkTmVqMk50MFNWN1VwMnY5d2U0WGNVNEVMWQ?oc=5"
+    },
+    {
+     "at": 1796342616000,
+     "id": "aa9ac8c991953",
+     "outlet": "الكابتن",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wOWExWS1UdzNSMG80cHVIdmZfdkJpSzhjVE43MWN2NENLWm5scnVxeHR0N3lRT1paNzVaZHhEdzc5TDNIa29JUHhEVQ?oc=5"
+    }
+   ],
+   "last_at": 1796342616000,
+   "outlets": [
+    "elcaptain.dostor.org",
+    "الكابتن"
+   ],
+   "title": "المنصورة يواجه السكة الحديد اليوم في دوري المحترفين"
+  },
+  {
+   "first_at": 1796221574000,
+   "id": "sb82f9be1a7",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796221574000,
+     "id": "ac189e990d7ee",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPTlBzQ1M3aFdtVXA5djAyd1AzaXRQNTdhaDlwWXg0Zkh6QzkwNVBkejBqVXN2M0Jjbkx0b2NERkNkN3hZLURoQUZfYXRnVjhZcGtHNzZTUHo0Q2tCN0tfbkdNYVpUT3ZpYUctZkI2cUNsdHh3bUJhRFFQTFZQS0NhVjRjVWRBOV9TZEFFcU83eDZsM2hKOHJ0XzVkc25hNU15STNnUVgzLUtjVEJOZnZJVEh5eVZGMVpxdGx4bkltT2pZUDRNNm56YUhhUU5lMGRoRUxFcDBkSF9uS01kRDE4Y21rRVp4ZTV5UlpMMzZtOFh5MTEzeUltbVZhSWJ4MTZiOURSdE5neWZURWk4Q2w3MS10TnQweU5OYlJQa0huYVFGTzQ2RmZRdUJpbnF0bDRoazVDZ3UxNjNtX1dnUWZUNTVfYk50al9IQWFsOFExMkhRYmhSNnEyV0lPWXhDbFVlbUpabXd1OVpzWXVPS2haaUQycmZjU25WQkhXcVNIYkxRYlAyeXNUWVFLM3FZZksyNUNaZU9EY1JwMHhmdnNRbVZnWFlLTjV4ek9yc29HcUJfWUpfRV9jRUs0S0w1dnlWRm1oTkMyeW9ZUTZYNU14M240b0dRNndPWFN3My03Q0RPa19OSk4yZi1lV0dLMmtRdkt0cA?oc=5"
+    },
+    {
+     "at": 1796342403000,
+     "id": "ae14078cf5c8b",
+     "outlet": "العربي الجديد",
+     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNMjNkWEcwQWZTalBGRzFUdzFQbzVFUzNET3dEX3k0RmE5NTFNVENLVGZObm9WYmVldlI0TlFUZTBzSU9fUjk0OGNIMVJjM1hjbjZaVVFSZDhGVlVCTURKbVFWRkFaXzg2SGMzM1NrWjNlclh4UjBtWEhiSDZlcWFUbkhrdC10MUVHVDhRUEZsNWI1ekhMWnRNUTV5b1FQdGNWLU1FVmFzMmZNTkZMWGppeXM5NjNOMGo4alpPeU01aXFNVHNYLXI0azQyNGhvb0VaaW9iSnpZODlINFhMOUhGb3FDbnNub2FBcGNPZkdBSURhV3I3bVc3ZnY0UEw5dUtwak0wWXpTSE54WHF1MHdlRmY4UXVqOWM0X2R0VV93RnRBZEx2MElSbjk2djl5QktUYjN5cjhPUHh1Z1I4cHZqUzg5Q1pxSHM4LWJYakczLWJURHlHZnVrTHQ3eEMtZHM3ckdJWFdMcVlhLVNtcW5Db0Y3cTl3OGNBdjEzUjREZy1YODJOWXBvVWs3akxZLUNwNEs2NWU5VldOclJTcnF4T0YzQXUwZEI3MXN1empoUGN1VldmVzVuUWdXRF9tYXliTGc5OEtERQ?oc=5"
+    }
+   ],
+   "last_at": 1796342403000,
+   "outlets": [
+    "الشرق بلومبرغ",
+    "العربي الجديد"
+   ],
+   "title": "\"طلعت مصطفى\" تقتنص مشروع تطوير أرض \"الحزب الوطني\" في القاهرة"
+  },
+  {
    "first_at": 1796318312000,
    "id": "s1b47bd1d06",
    "independent_outlets": 2,
@@ -4912,6 +4976,31 @@
     "يلاكورة"
    ],
    "title": "\"أخبار جميلة قريبًا\".. تركي آل الشيخ يكشف كواليس لقائه مع وزير الرياضة"
+  },
+  {
+   "first_at": 1796328480000,
+   "id": "sbc7e662c21",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796328480000,
+     "id": "a5987eea9cffb",
+     "outlet": "عدن الغد",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KaVNHR1NJVWlOLXVXQWZxZnd4OGVtbkVYRDRqaWRmNHpZQ3M2UGVvNko1TWNEUWxlRkl1bzl2N2pUWGRaVS03dzRn?oc=5"
+    },
+    {
+     "at": 1796328598000,
+     "id": "a1725bee39e90",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHZFZYenlvZjJWLWNiaW5nUFRBdHg0eDhiVkgxTGtpX3JPcG9qX1A5UUo0eWJDVXFQMmpoZTJ1R2l0cTBlN2hvcnZrb25PZWgwRGpF?oc=5"
+    }
+   ],
+   "last_at": 1796328598000,
+   "outlets": [
+    "شبكة تواصل الإخبارية",
+    "عدن الغد"
+   ],
+   "title": "رياضة - برعاية المحافظ بن الوزير.. شباب مرخة يتوج بكأس الاستقلال الوطني في أمسية كروية احتفالية"
   },
   {
    "first_at": 1796263200000,
