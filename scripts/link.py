@@ -37,7 +37,9 @@ def load_items():
             for line in open(os.path.join(d, f), encoding='utf-8'):
                 if line.strip():
                     r = json.loads(line)
-                    r['_tok'] = tokens(g.norm_title(r['title']))
+                    r['_norm'] = g.norm_title(r['title'])
+                    r['_tok'] = tokens(r['_norm'])
+                    r['_dm'] = date_marks(r['_norm'])
                     items.append(r)
     items.sort(key=lambda x: x['published_at'])
     return items
@@ -55,7 +57,7 @@ def date_marks(norm):
 
 
 def similar(a, b):
-    ma, mb = date_marks(g.norm_title(a['title'])), date_marks(g.norm_title(b['title']))
+    ma, mb = a['_dm'], b['_dm']
     if ma and mb and ma.isdisjoint(mb):
         return False  # عنوانين بتاريخ أو يوم مختلف: غالبا خبر يومي متكرر مش نفس الحدث
     if abs(a['published_at'] - b['published_at']) > WINDOW:
