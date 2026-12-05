@@ -1,5 +1,5 @@
 {
- "items_considered": 8270,
+ "items_considered": 8308,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -1019,9 +1019,15 @@
      "id": "a6870dfda2a64",
      "outlet": "الوطن",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yS1pjTDdyWDJpdFhrMDdYdXNhNXpHcThZcVdFMG1vTGFFUWp6dG5yUTRFWUNQYlRWX0pBNklUbHpsdzItVzZ3ODRZclplY1FtLVZTcy10cmxLc3I4?oc=5"
+    },
+    {
+     "at": 1796445686000,
+     "id": "a6fd77fb111b6",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TSEZpWlc5a1pDVjg5eHdtd3lGd2Z1Y285bWxXUWlLMjNVVHNyc1ppb3ZTbEdoM1g4Q0FRazVxQmlmbzUzSVZadllpdENIcDJhdGNF?oc=5"
     }
    ],
-   "last_at": 1796418240000,
+   "last_at": 1796445686000,
    "outlets": [
     "إرم بزنس",
     "المصري اليوم",
@@ -2857,6 +2863,45 @@
     "وكالة Mea News"
    ],
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
+  },
+  {
+   "first_at": 1796373965000,
+   "id": "s0166365cb1",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1796373965000,
+     "id": "acd894d371f4c",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXT2wxSVgtT3NGVnduZ2JEY24wX0RhZW0xTktVbHZmUDZpSmM0bHp5Z3JPb0pteGVBMTBlZER0UzYzSjBPc2lhTEVuaW95LWhvbHNyMDEyUkpUbmpq?oc=5"
+    },
+    {
+     "at": 1796376368000,
+     "id": "acbe8a9a278cb",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/04/2011232"
+    },
+    {
+     "at": 1796390434000,
+     "id": "a9408ebe0248d",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSHRPcnNFOTF0ZEZ5aXNiamhESFJ5RDZnQllRMUdNVWdGdS1zem00STF1YWRyWENNd2xPai0xUld1Y1d6ZzZSVk1YMFdLWE1XbnZXSXNLVUdOd2xGdFhwNXQzQjJfNzNRU1ZpQ3NWcFkzemJsQXJxbU5kVEU2WFB1bmJEYW01R1c3a2JlQnlHUkxwRGZ0SWJrMF8wZ3BJVXgzTzZoRmlaTzRmM2xENUJVcGRYSU1PdjBQSE9yX0UwVU9SU2NieG9LRWtTQnZob2xDNVV2dFFHT055eVZyQkJxbGwxbTROYjdSXy0zaENCNnFscHdqSUhrQThTU0NDSmtPZkVfNDhWVHBQR054UUNKV3NIOHIyNkNRU25MWUhvOTZsRGJ2Z3BVYzQzbDNoa0l4REI0RV9PZk1YazJJRlo1LXl3?oc=5"
+    },
+    {
+     "at": 1796445240000,
+     "id": "a38cfa2d7157c",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TWElPal9FTXBIYXN0YlBLcnc3a1M2UUs5RlVHaERuTzRxNHVCcDFnLVVRbkpoYnFub0VINGw4NnBwTU5BRGd0dWNJcHEyak9UQ25MQ3VUdEZtZzk0UHBn?oc=5"
+    }
+   ],
+   "last_at": 1796445240000,
+   "outlets": [
+    "البورصة نيوز",
+    "المصري اليوم",
+    "الوطن",
+    "جريدة المال"
+   ],
+   "title": "«الزراعة» تعتمد 79.9 مليون جنيه تمويلات جديدة لمشروع البتلو"
   },
   {
    "first_at": 1796283472000,
@@ -6685,38 +6730,6 @@
    "title": "محافظ قنا يلتقي أعضاء مجلسي النواب والشيوخ لبحث طلبات المواطنين"
   },
   {
-   "first_at": 1796373965000,
-   "id": "s0166365cb1",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796373965000,
-     "id": "acd894d371f4c",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXT2wxSVgtT3NGVnduZ2JEY24wX0RhZW0xTktVbHZmUDZpSmM0bHp5Z3JPb0pteGVBMTBlZER0UzYzSjBPc2lhTEVuaW95LWhvbHNyMDEyUkpUbmpq?oc=5"
-    },
-    {
-     "at": 1796376368000,
-     "id": "acbe8a9a278cb",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/04/2011232"
-    },
-    {
-     "at": 1796390434000,
-     "id": "a9408ebe0248d",
-     "outlet": "جريدة المال",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSHRPcnNFOTF0ZEZ5aXNiamhESFJ5RDZnQllRMUdNVWdGdS1zem00STF1YWRyWENNd2xPai0xUld1Y1d6ZzZSVk1YMFdLWE1XbnZXSXNLVUdOd2xGdFhwNXQzQjJfNzNRU1ZpQ3NWcFkzemJsQXJxbU5kVEU2WFB1bmJEYW01R1c3a2JlQnlHUkxwRGZ0SWJrMF8wZ3BJVXgzTzZoRmlaTzRmM2xENUJVcGRYSU1PdjBQSE9yX0UwVU9SU2NieG9LRWtTQnZob2xDNVV2dFFHT055eVZyQkJxbGwxbTROYjdSXy0zaENCNnFscHdqSUhrQThTU0NDSmtPZkVfNDhWVHBQR054UUNKV3NIOHIyNkNRU25MWUhvOTZsRGJ2Z3BVYzQzbDNoa0l4REI0RV9PZk1YazJJRlo1LXl3?oc=5"
-    }
-   ],
-   "last_at": 1796390434000,
-   "outlets": [
-    "البورصة نيوز",
-    "الوطن",
-    "جريدة المال"
-   ],
-   "title": "«الزراعة» تعتمد 79.9 مليون جنيه تمويلات جديدة لمشروع البتلو"
-  },
-  {
    "first_at": 1796295600000,
    "id": "s70c11049b1",
    "independent_outlets": 3,
@@ -9597,6 +9610,43 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796418420000,
+   "id": "sc92c4a3e2e",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796418420000,
+     "id": "a4f6ee5b15993",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQY2VuMVMwcTBxYXREWWpON3otaUxSbFRvUVF0c05IbG1ValR3Q2o5Rmw1c0FKYzFnR3c3OEh2SkNjZ241SEpBbTVBRUhBaHZISktIcWhGNjltS0JvWjA2LWNXS1NkNVZfb3dCMHNXN2d0ZXkycTl0cl9IaDlvbkxnYWlDTU1CNzl6MVg1bGsyTXAxMlZnZ3o2OUtESXNIR285djRGZUwzck1VSTMzSVplS1VzY3BnbjFYaFNQZVBPaUpiZkhEMUUyd1dfbVBpdmczZ09saGYtbjdZTngtMXRuOVZNcWg0V3lVQW9hZnI4QzI2aTNPbXkwQVdqa2JiTlhTV1JmMHVuaTI2MGE4cFNVRzZCUWV6WGxuNEJqRExDZ0ZXR3BBc3AtMi1GcTRaTFZabGxLd2Z4Q0NJelNuTVpCLXNncDhFelJQMTVpLVJQd0dBc05tUG5uTGtnbEJWcFVQa1lzSC1IQnRmY1RCcjNLdVBwN2RpX2JHYjhZQ2E1V3JfV2xWZjl0dWhJa1dEMF9jcXYxNzl1X1J5d09lRFRQcC02dmdvdEtiamI0bFBfSEFRX0pTSDU4YmRsVTkzMndWcklsZ2FOeHlKX3NqZXlFcVI0c3BLUDhLWHlpZTFlTFl3Qnh3WldQWVJKSmJUV3NfNzdVUkRJUXFzZk9ieGFHeW9uWmxXcVcxRWVaa3NBRHlUNjVQOUV6dXRaN0pDZUVsM0dUeTBPUHM5QzlJSGJFd3JDdENBS3dFT1gzeEZuak9MUUVqSVFV0gHMBEFVX3lxTE1Vb3hzTjJKUlpkUjZucXdPb0hiQ1U4NTBRLXliWXdFemNKb0xLbEFBV01EZ0hUV1paN3FMTUNLNDlYeU5LMDVGQk1JVm1HbDNSVDJGZ3NUYzRLOGFBb1RudzI3X3dhWWRzNHc4aGdGc0QzcXlmem82TE1MT2RZQ2xqZldFUG1JTWJEU1hqcFZwcWFlc0FQNEdQc0FkY21QbHB1Q2g3UUlwQVdZdUVoNVFkeUdPWUR2ZHVSS1FQRHFBb3VRTzFBaDBGOGFEUEI5UFRMUnM1WV85eUZsQkVyQTZRTzNZc0dJS003UkVyeXNibEhBSnJfTUstT1dyT2dXVFg1ZVJvTzEzSWdaRk40SFNLNDZRcVZza3FvaFoxLXBtNExwUzVsdUdFVjhIdXZ4VFBfQ09Ibmdib1FlTDhEUk1rTWlqX25JZnVOUkZzeGZVZVd0eEpRaXJ1b3ZaaHpwbkt4am9vX09XcHRQeUtYMnNrTHUteHhxNEx6VFY3Y2VkYm9acW8tVjFEUXRXR0JfZTZSRUMwZW9IX1hXUnB3UmtjUlhFYzRyQ3dLVHBBTVpQUF9OYmN5dmQyMjRuRE9HRDhaVlltTmF4WTBSN01iS3ZsaUx6dlpIdDFUTWdMYldZSDU5UU1OR3FtelRoM1VfVXE2dVd1dXVpdVpUOGktVWljQVlGMWRjb3hnOXFnN25nS0tucmRWT0pHTmVIZk5aLUxPWFJSZU1LMUxJb2RGTk9EdmhqOTVJU2F1anhZMXNramtxSkN5VVdPZWNueA?oc=5"
+    },
+    {
+     "at": 1796432932000,
+     "id": "ad15d4703767d",
+     "outlet": "بوابة الزهراء الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaGV4MHRSbUJSck1GZ2lZX0FBX3ZqbUJ2d2Nfcm5XZURaa1RZMTlnV1p5YzBOdlY4WXJXVkF5cnptd1pIOURXMU9MZE91aVRtMzQ3X1JEckM1NWZVeG5jRkRhcndfUkwtRWxpT05FTU9kWWdVLV9VM0hmdDlfUUc5OVVkWUtKTkUyeXlsOWhBOERVZE1LZldtb0pSU3BmdVlPV2F2YXNUSUR5QkRSbUN4Mm9iczVCTmE5aDFKSDlJM2lZN1B6UG1Nb05kMzVsbWxTMlFrVURfYzVlS1BXY2Q2LVQ5ZTVOaXVtWnpJTDR2NFF2eFlGU2NIM2VjMGd2alF2cEJqT1NWT3dfTk5RWEI0dV9sZkhvaVZfVVV2RmFGZC1jaG1WeG5rTmVSTVFaYkhYd3ZCVlFqX0ZJN0xleEs1a2pMR0s2RENyMk1r?oc=5"
+    },
+    {
+     "at": 1796438313000,
+     "id": "aa161e1e88a30",
+     "outlet": "بوابة الزهراء الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPWmc1UXFSRk1PS2M5QXhGeU96Q1hNclg5Z1lvNTF1SF9FeUtWOURCV1pqcDhEcUFhdDdFbVl0amkzdV81Q3R3Tm9PcjZ4VWZ1NU93MDFHSFdNNzJWdV9waWFyclFBdUx2dkMweTdFd2dfQWUtTTBzeWFvVlhBdURsYm1lNlpYaHhaUnZVNFlHUVZKY1RCQ2tiR0xNX2NtaG4xOVFqbmxCcllSTW5NOTdFY0t1NlZRVFJEcjJLaUh3WTF6Q2Z4Z2RxaFVBbWFBbWhYUmUzQU9rYXU4X1o3eDlhWmR5R3V2NkJnVnRLMW9pM0ZRejd3bnM1SlA5enRXQjFwMUh5dTkwTVdUQjhEQklBTkZVTmlkSmM3dlZYQ3hWSkVxQUZrRUd5XzluWXRuM1dRT1FIMld6REZNSTFNbWxXRURIUHY4SmlfSlE?oc=5"
+    },
+    {
+     "at": 1796444321000,
+     "id": "aa3c40c02ba6a",
+     "outlet": "بوابة الزهراء الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxObGRZVU4wQ0E3Wk4yVU9WY0VNVzRjRW5qcGNFb1hLWldvYUJEUE9CbXFuc3dLakRmN1N2dm9XZzBzcTdJc0JkMHBXMWc4YVpRNWVZalhxVWJnTkc4TVUtQ1dWdEtlYWQ3Z3ZSOGRGcUxqY3h0U2FsQXl5bDJXRzlRR0s3SVBxN3J1WmJ3OG9RN3BSSHVqR21uZVppcHEyUFU1Ti1TTzg0MVQwVElrazRFUlJSbk55Y25qX1RpWG1tY3BjWWxmOUtKT1hBaGNadk42MUF5RzJNSzBuRmNPemxmZThRN1lFYTZBWnVQVlZKdmwwRjg5eFRnSmc1YXhLOWJYT2liYVo1QXN4RUlHd3pFV010ejk0VTZuSEhWMWhPZ2lBLXBoalZIblZKRk5IZlA5OVBkclFCczJWVjJVY29YcG1jYzVtaHh5ZE5V?oc=5"
+    }
+   ],
+   "last_at": 1796444321000,
+   "outlets": [
+    "Masrawy",
+    "بوابة الزهراء الإخبارية"
+   ],
+   "title": "بسبب سوء الأحوال الجوية.. تعطيل الدراسة بعدد من محافظات مصر غدًا السبت"
+  },
+  {
    "first_at": 1796375465000,
    "id": "sc7cf43f11e",
    "independent_outlets": 2,
@@ -9807,37 +9857,6 @@
     "صحيفة جدة 24"
    ],
    "title": "فيراري تكشف عن أول سيارة كهربائية «لوتشي» في الشرق الأوسط خلال فعالية بأبوظبي"
-  },
-  {
-   "first_at": 1796418420000,
-   "id": "sc92c4a3e2e",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796418420000,
-     "id": "a4f6ee5b15993",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQY2VuMVMwcTBxYXREWWpON3otaUxSbFRvUVF0c05IbG1ValR3Q2o5Rmw1c0FKYzFnR3c3OEh2SkNjZ241SEpBbTVBRUhBaHZISktIcWhGNjltS0JvWjA2LWNXS1NkNVZfb3dCMHNXN2d0ZXkycTl0cl9IaDlvbkxnYWlDTU1CNzl6MVg1bGsyTXAxMlZnZ3o2OUtESXNIR285djRGZUwzck1VSTMzSVplS1VzY3BnbjFYaFNQZVBPaUpiZkhEMUUyd1dfbVBpdmczZ09saGYtbjdZTngtMXRuOVZNcWg0V3lVQW9hZnI4QzI2aTNPbXkwQVdqa2JiTlhTV1JmMHVuaTI2MGE4cFNVRzZCUWV6WGxuNEJqRExDZ0ZXR3BBc3AtMi1GcTRaTFZabGxLd2Z4Q0NJelNuTVpCLXNncDhFelJQMTVpLVJQd0dBc05tUG5uTGtnbEJWcFVQa1lzSC1IQnRmY1RCcjNLdVBwN2RpX2JHYjhZQ2E1V3JfV2xWZjl0dWhJa1dEMF9jcXYxNzl1X1J5d09lRFRQcC02dmdvdEtiamI0bFBfSEFRX0pTSDU4YmRsVTkzMndWcklsZ2FOeHlKX3NqZXlFcVI0c3BLUDhLWHlpZTFlTFl3Qnh3WldQWVJKSmJUV3NfNzdVUkRJUXFzZk9ieGFHeW9uWmxXcVcxRWVaa3NBRHlUNjVQOUV6dXRaN0pDZUVsM0dUeTBPUHM5QzlJSGJFd3JDdENBS3dFT1gzeEZuak9MUUVqSVFV0gHMBEFVX3lxTE1Vb3hzTjJKUlpkUjZucXdPb0hiQ1U4NTBRLXliWXdFemNKb0xLbEFBV01EZ0hUV1paN3FMTUNLNDlYeU5LMDVGQk1JVm1HbDNSVDJGZ3NUYzRLOGFBb1RudzI3X3dhWWRzNHc4aGdGc0QzcXlmem82TE1MT2RZQ2xqZldFUG1JTWJEU1hqcFZwcWFlc0FQNEdQc0FkY21QbHB1Q2g3UUlwQVdZdUVoNVFkeUdPWUR2ZHVSS1FQRHFBb3VRTzFBaDBGOGFEUEI5UFRMUnM1WV85eUZsQkVyQTZRTzNZc0dJS003UkVyeXNibEhBSnJfTUstT1dyT2dXVFg1ZVJvTzEzSWdaRk40SFNLNDZRcVZza3FvaFoxLXBtNExwUzVsdUdFVjhIdXZ4VFBfQ09Ibmdib1FlTDhEUk1rTWlqX25JZnVOUkZzeGZVZVd0eEpRaXJ1b3ZaaHpwbkt4am9vX09XcHRQeUtYMnNrTHUteHhxNEx6VFY3Y2VkYm9acW8tVjFEUXRXR0JfZTZSRUMwZW9IX1hXUnB3UmtjUlhFYzRyQ3dLVHBBTVpQUF9OYmN5dmQyMjRuRE9HRDhaVlltTmF4WTBSN01iS3ZsaUx6dlpIdDFUTWdMYldZSDU5UU1OR3FtelRoM1VfVXE2dVd1dXVpdVpUOGktVWljQVlGMWRjb3hnOXFnN25nS0tucmRWT0pHTmVIZk5aLUxPWFJSZU1LMUxJb2RGTk9EdmhqOTVJU2F1anhZMXNramtxSkN5VVdPZWNueA?oc=5"
-    },
-    {
-     "at": 1796432932000,
-     "id": "ad15d4703767d",
-     "outlet": "بوابة الزهراء الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaGV4MHRSbUJSck1GZ2lZX0FBX3ZqbUJ2d2Nfcm5XZURaa1RZMTlnV1p5YzBOdlY4WXJXVkF5cnptd1pIOURXMU9MZE91aVRtMzQ3X1JEckM1NWZVeG5jRkRhcndfUkwtRWxpT05FTU9kWWdVLV9VM0hmdDlfUUc5OVVkWUtKTkUyeXlsOWhBOERVZE1LZldtb0pSU3BmdVlPV2F2YXNUSUR5QkRSbUN4Mm9iczVCTmE5aDFKSDlJM2lZN1B6UG1Nb05kMzVsbWxTMlFrVURfYzVlS1BXY2Q2LVQ5ZTVOaXVtWnpJTDR2NFF2eFlGU2NIM2VjMGd2alF2cEJqT1NWT3dfTk5RWEI0dV9sZkhvaVZfVVV2RmFGZC1jaG1WeG5rTmVSTVFaYkhYd3ZCVlFqX0ZJN0xleEs1a2pMR0s2RENyMk1r?oc=5"
-    },
-    {
-     "at": 1796438313000,
-     "id": "aa161e1e88a30",
-     "outlet": "بوابة الزهراء الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPWmc1UXFSRk1PS2M5QXhGeU96Q1hNclg5Z1lvNTF1SF9FeUtWOURCV1pqcDhEcUFhdDdFbVl0amkzdV81Q3R3Tm9PcjZ4VWZ1NU93MDFHSFdNNzJWdV9waWFyclFBdUx2dkMweTdFd2dfQWUtTTBzeWFvVlhBdURsYm1lNlpYaHhaUnZVNFlHUVZKY1RCQ2tiR0xNX2NtaG4xOVFqbmxCcllSTW5NOTdFY0t1NlZRVFJEcjJLaUh3WTF6Q2Z4Z2RxaFVBbWFBbWhYUmUzQU9rYXU4X1o3eDlhWmR5R3V2NkJnVnRLMW9pM0ZRejd3bnM1SlA5enRXQjFwMUh5dTkwTVdUQjhEQklBTkZVTmlkSmM3dlZYQ3hWSkVxQUZrRUd5XzluWXRuM1dRT1FIMld6REZNSTFNbWxXRURIUHY4SmlfSlE?oc=5"
-    }
-   ],
-   "last_at": 1796438313000,
-   "outlets": [
-    "Masrawy",
-    "بوابة الزهراء الإخبارية"
-   ],
-   "title": "بسبب سوء الأحوال الجوية.. تعطيل الدراسة بعدد من محافظات مصر غدًا السبت"
   },
   {
    "first_at": 1796430960000,
@@ -10838,6 +10857,31 @@
    "title": "تعطيل الدراسة في 3 محافظات غدًا السبت بالمدراس والمعاهد الأزهرية بسبب توقعات الطقس (تحديث)"
   },
   {
+   "first_at": 1796417280000,
+   "id": "s5473480c14",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796417280000,
+     "id": "a7790c52b8619",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxSjVCMXpLV1VhTmZJNjhWeHFWUlhuRGJLMEtkakhUQ3c0OFluaG9DakFxVFZuRzBMLXpCQjhfMlFYd1UzV0FB?oc=5"
+    },
+    {
+     "at": 1796419277000,
+     "id": "a651103964139",
+     "outlet": "الحق والضلال",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10OHdsanNKa19GZlRONExDUUY4M0FWZHNWbUNsLXBMenJ2dnlPSHhPb2t4Y2Nna1RSa2xXSWFBSmpfYVlVZnp3QnhLRkhXazlu?oc=5"
+    }
+   ],
+   "last_at": 1796419277000,
+   "outlets": [
+    "الحق والضلال",
+    "صدى البلد"
+   ],
+   "title": "لميس الحديدي: نواب الأغلبية انتقدوا الحكومة وطالبوا بسحب الثقة"
+  },
+  {
    "first_at": 1796417893000,
    "id": "s7d0f370a32",
    "independent_outlets": 2,
@@ -10986,6 +11030,31 @@
     "الجزيرة نت"
    ],
    "title": "أمير قطر وترمب يبحثان خفض التوتر الإقليمي وضمان حرية الملاحة"
+  },
+  {
+   "first_at": 1796411880000,
+   "id": "s04825c91cc",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796411880000,
+     "id": "ae1cec1f01200",
+     "outlet": "يلاكورة",
+     "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPYjh0V041NTRDdC1SSzBkS2VHSFdrMXJQZ2pyUXZqQV96VFl2QWVudXNUb1VHVl9mRnNPXzlXdlp2QUlYVHdwZG1QNFplQ1VhN2JFVXdyU2ZzRXpIUnoxWTFJNTNhLU0zX2lkQU1WcllUS1otaXB1blktVENSM19mQ1B5Y1JJX3R0WU9XSkgxNHZhcFVPMzVMWlNXdG1EZ1VXd3JqbDJveUEyMTJtNVpQVlJpcVFOTGhaMVJyM3ZaTDV1VGFsMm9IOF9xNWltYk1yblFycm9oY2xuX2VBWDg4aXpQRE4xQ0tBMEJtOXBqOTVST2ZWa2RXY2h5bXpsSWYyZ0JsUnpqalpxOE9zS2szR3pkU2ZyVFpYUUdQaVRlNzhwWlVOWTNwUWN1SHlIVlpnT3B3THFfY05uSWZNRTNWaEl4dmxwdE43MkE2RHlzYVJYLW85eFlteFBMVEtWZ3c4NkhGM0ZzbjdoRmVSMEFfSWJFN3BmQ0VEbEF1SmROcjFlU1F1ck5BdW5Kb3prNkRhZjlseUQ4dEJLNVVUWVo4X2V1Z0pIaXVHaXBEYnhoSVd3clZiX05lNlJiZnRsMGltcDNzaVNaa0lmZGU2TUxYaFI3dnFxYlBaZjROa0c5ZTBrYWRtRnY2bzFJeWRSLTA1QWF6ZHBBWTXSAf4DQVVfeXFMTXRlRW9PdWhUeVdrMmJQNko3ajZVVGRfVkNmMGM0ZUx5cUMtZUZod1pnZ0p5Uy00MjB4YmtYakJYOWlfUk1yLWh5SFJ3TmprMHlXRE9SNmRadW1XdTkyXzN1T3Bxb0J0VlRxMGFjX2QxUG1YMnFuSlVNT1Z6X2xDdEhKeHZOY0JnSnlBdmp4aGo1cmdiWDVYUlhFaFRVRUxVUEFtQlppaUpTaF9QRTJ1WU1CUU5vUWR3UEdUT0ZZclhCbGFhU3RZQlVPVkhDNlFqclBMRkhIWnFBZWpXS3ZETURIYmRHMHJicFlIMnp5d2JFbE1HQnhwdE1ZV3lrdHQ0b21aLVhVWk55eTNXT3R3UmlIWGFFajlDVmkyaTVvMVc0alZtN2hMbTV6d21SVjRRa2xlaTAxRWhwc1piUkNWSzdxNTd6aF9Ka1RVTm4yaFhnVWRiaTlsQTJ3Q0lDU2p4VTRDS1RCVjNrVTQ0UTV0am9aamVUTmR3dGFhOC1fUEhnMFlUejdGcWxOeTlxNmZZQVR4bmZZRGZmN0RxQ2xFRGJ2aUV0Z3oyVlpMS1otXzJVT3FFMzlsbWQtZ3Rza2o1ckRhT3pFcFNoZV80NlVsbjFYVjk1YXhaUkgzM0o0dEF6TER5ZmV2ZWpOOGp0cFhYR1ptWDlZbzNILXp5aEtB?oc=5"
+    },
+    {
+     "at": 1796417040000,
+     "id": "a07c44b1b4048",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41aGtfTzdrVUZZOHk3aHJQMmNtYzRaN3FCbXAxMU9TX0RqREYwN3lDMEpwTmNTSzc4eUxvQ1gyT0xhNU9HQ1VyUlhXRUN4YTJuWGhQWjN3?oc=5"
+    }
+   ],
+   "last_at": 1796417040000,
+   "outlets": [
+    "بوابة الأهرام",
+    "يلاكورة"
+   ],
+   "title": "جالاتا سراي يتجنب مفاجآت ريزه ويعزز صدارته للدوري التركي"
   },
   {
    "first_at": 1796413560000,
@@ -16818,62 +16887,6 @@
     "بوابة الأهرام"
    ],
    "title": "تحالف اليمن: تدمير منصة لإطلاق الصواريخ الباليستية في \"حجة\""
-  },
-  {
-   "first_at": 1796332800000,
-   "id": "s37199f67b8",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796332800000,
-     "id": "aecc06a8fcacb",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KdzdZRmlFRmNDUmtKZXUyb3hhcE4wZngycTNOQ3JjTkF6SUNZOTlWMEExSGRhSTVRX1NoNEVuRE9XU1lraFRFb0N5MFFmRFRtdGhsalBOYnNDRU9nOXRJ?oc=5"
-    },
-    {
-     "at": 1796333400000,
-     "id": "aff13db2d47c3",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPN3c2OHFOek5TVEJ3MWxiVWEwV3VmU0l0SXowS0lESVlCRjF1SHFjU1JNb0FZX28xZk5rTl91dW5FZmEzaFVsMDZQQmxpYm9oN0lSZXFBYXFMTXhiVXU3SkdDbnF0bGhOMWd3NWU4R3ZMeklfOXhNQ3dCVC1yaTZuc1pyMGRlZ1cyb3k4UTBVN2RybFcyay1zZ2ZmVGRKZW5xUFh4MWJKM3JsbmtnYXd3cHNXeE5FWklZemlJNVJ0enRNek9XRlRJUXRhbkoxMnFqNzZpRmtNTGEybHRnWVVXQlMwMW1jZ0JZZndwUldRUnA5b2I2NFFUc2JpbW84VWFoTkVfcVFFZExpNWo2X0pfZ1hLdGtPN2t5SHFjbXpVVDJncXd2c3luZ1NkZ19zNDBDdW44VmJNNVVwV0VzYjRrUFdzYndpOFAzSHFqWVpESkUxV1J4YkExOXFmWUZIRmdtd3dFVV9vM3lfR3dvU2loRjVsOTNIQUlsMFlkc2tFVjJUMTVGOVVBUDhRQlVybGNwbEhhLTJWbWxhUVdzYzdTS0dTTWx6REEwb3VxX2d3eEVHa2hW0gGvA0FVX3lxTE84T3J5Yi1jbkNPX01WVU1vQzNwcFhidDBoSFBvZEJzNm5ZWVRrZ1dXR0l3Yzk5OUU4bXRzLXV3N1FFUTNPSVFORzNSc0NwVjY0RGlpLUYxZDIyN0xJaDNORmFtdE5HZnRmbWFNUUE1VVlhWEh2ZVZ3Q1VoUGFYZGFtVTFuc1NCUmtxRDlfZG9PYVRfcnRWX0xLWGRuUldmYnhxQ2pja1JQbG5VZldoXzNNWm4yOVg4c1k3akN5VWNfMDNNamM3ejl5N1BJUlZ1VzhVWnZ0aHBmM1h3RUVZQjR2Wm5hUjk2SS00c3IzTXZESFg2U3p6VDI1aUpTOUsxeUtYMDlRbDZXRDlidlAtaEplMU10cnljWUpHQzc3NXhLWHpBMlltR21kamFBZWFXZUVvQXV4WUg1ek10a3hFbnpQX01nbW12LWZCMVJEQlNCakVneVhmT1dIVHR0UGVsSDRYNWJVdjhkRm1SUmlRdVcxcWFfRzJReElNaHR6a3N1SnRDVlpVNENtVDgyazlVX1FWMUxhLUFScVVXbTBsemFEc1lNWURtMFlwdUtJNWtz?oc=5"
-    }
-   ],
-   "last_at": 1796333400000,
-   "outlets": [
-    "المصري اليوم",
-    "اليوم السابع"
-   ],
-   "title": "4 مصابين بينهم فتاة في حادث تصادم على طريق منية النصر بالدقهلية"
-  },
-  {
-   "first_at": 1796285434000,
-   "id": "s2bd60cec50",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796285434000,
-     "id": "a7f06e5da9ebd",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/varieties/1908734-%D8%A7%D8%B3%D8%AA%D8%BA%D8%A7%D8%AB%D8%A9-%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%88%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%84%D8%A7%D8%A8-%D8%BA%D8%A7%D9%85%D8%B6-%D9%84%D8%BA%D8%B2-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%B1%D9%8A%D9%85-%D9%81%D9%87%D9%85%D9%8A-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%AC%D8%AF%D9%84%D8%A7"
-    },
-    {
-     "at": 1796285434000,
-     "id": "afff7ca747750",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/varieties/1908734-%D8%A7%D8%B3%D8%AA%D8%BA%D8%A7%D8%AB%D8%A9-%D9%88%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%84%D8%A7%D8%A8-%D8%BA%D8%A7%D9%85%D8%B6-%D9%84%D8%BA%D8%B2-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%B1%D9%8A%D9%85-%D9%81%D9%87%D9%85%D9%8A-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%AC%D8%AF%D9%84%D8%A7"
-    },
-    {
-     "at": 1796333029000,
-     "id": "ac1a0f6c26265",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNMkgtdjNqODJ1VFg1SjhSM1lNZ1ZWdTJVbWt5d05PamNld29PNHNHZmdZc0R1a24wUmcyM0Y4LVEzM2ZqS29ZeDRmX2MtQ1E5V1JHVjhwamM2VW5MalFWbzNURi10WmkxdnM5bXd1ZmhzX0NoUDl3aVh5U3EzejlKRXJkSnphZjVHNVN4SUpNN2pKLWU0VmJUUDBYaFI3RFA1UGEyeWJOTk40ZDZWNTF2UFRZUExVbHF0WjJuNUowSjdDb2xNU05JU0Z0ZFlSSFFhRnZBMGozeU9sUHVSN3J4UmtwajVKNEtfTHJDdGlzNzBGcjJPYUc1Skc0Q3FWbzB0MnQwc09iMDBTYl91eUFPNlhyZ25LX0NNOGN5UlVlUUFSamFGblcwS1ZGemRfLURaZktHem5vQko1bTh3YkNqSTdJaXZyMm1NMlN4MGhGMGgzemM5c2tFLXBxN19zdW05Q0lKRmhaR3g0YmZKQlFTX3V1YnU1bzRqajFNNkdjVm95REFDLWZpVUMxSFpObm5FSkJDbmtKVWhNYkZDZElHSFVneGVsRW9DUTVoVHNiSkpLNDFmeFYzS2RZeUVYb212WHNuWXVRVnY4bEFFUVlHcmVENGQzZVJzQUJSYW1OOEh3LWVnYVVJT0lkRFlVWF8zWk01TC05MGZtVng2NE1UaTZFT0toeWlwdGwtMXp4ek1FNGxheDNIb0c5R3phcjlvMkFkMWlTZDRyRWxqSHFQVFpJblBvVVlndldMaXVVMmJwV3NrNF9NcFhfZ20yZWNKNDF0YXdsb3NfS2FTZk1NR0V30gHnBEFVX3lxTE1VRUxRNnVkRlBPT29LYzJjQVRTMUdQYl80ODRtSnJzNFl3M1dDSGo1aDBOMVhhMnZPajRPVTV3WWNRR0VsMUd5S2lkSWtjaUwtc0VjTlJYQ2VFa2RaTE56VDVGeGx2dXZra1pPcFJnWnczc3l2Qm85OGZuWGVrM0pxR2hYblNROTNDdGNwWGpKZENSLUNaN0dxM29QR014dkJYblBkUDl0cnoyVkFEc0ZGbXotdVdIN0hXRDU3bTJmOUx5c1pTdXJ2WTYyMlllQ3lCQlRTM0RVdlV4U19jN1YzQ3E3TlRMTm13UGZ3SWh5Wlp1Y3VpVVpIaUtuNGIwUXR6NTFwNjd5dDFoSnVXdHBXZWwtVXpVU1VzaUQ3bFVHeGFlVzZLZTVkOHBDbWNvNDB6b3FRd2x3OUpoWUR1dTVmVVhrQkRWblhNUFF4WVlSYTJ3ZDZpd1ZjbmIxOWsxdmNDWEFHUlFLMXZoMTFXZjNRNjM1eFRLLXdiNlBreV9OQy1iYk9pbkI4T3B2MTdTRnVwM3dnNi0yLWc4RVoxbjZ6Q21jWlBpa2UxVVNXMlpDNFNMbkExU2ctVDNaOFdoNkh4cURzR3FNcHNrblpibVhJTGlTdkh3M1VFSzdaTkQ4OEo4aHNES1dQV3lyX0FiUWpjNzdQbnF5bi1SdWdFNW5JTHF3aFFrd1duRUJxUlVUVWxVMk5NRWRsR1pEcjhzak93RGZTcTBma1BfV1RLVkllRVUydUoxWFhxalZ4OTBfUkdtZnotbE5zZVlLbUhpaE5EcXYzazk4Qzl2Umw4c200ZG5fc1VDNA?oc=5"
-    }
-   ],
-   "last_at": 1796333029000,
-   "outlets": [
-    "Masrawy",
-    "سكاي نيوز عربية"
-   ],
-   "title": "استغاثة أخيرة وهجوم كلاب غامض.. لغز وفاة مريم فهمي يثير جدلا"
   }
  ]
 }
