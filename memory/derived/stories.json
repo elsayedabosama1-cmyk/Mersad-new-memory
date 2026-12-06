@@ -1,5 +1,5 @@
 {
- "items_considered": 13929,
+ "items_considered": 14017,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -4637,6 +4637,52 @@
    "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ6 محافظات (تحديث)"
   },
   {
+   "first_at": 1796540104000,
+   "id": "s113930526c",
+   "independent_outlets": 5,
+   "items": [
+    {
+     "at": 1796540104000,
+     "id": "a355d99c2ac2d",
+     "outlet": "المشهد العربي",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU8tMXlhZXNCYTY3UXFPeGhFaXVEaEVqdzN3VFVyb0lXZjZTcTdwUHhVcS1ZdVdJMzd3LUotVFRxcEN6cGlVRFpoOWlyRE9J0gFQQVVfeXFMTzJtTy0xeWFlc0JhNjdRcU94aEVpdURoRWp3M3dUVXJvSVdmNlNxN3BQeFVxLVl1V0kzN3ctSi1UVHFwQ3pwaVVEWmg5aXJET0k?oc=5"
+    },
+    {
+     "at": 1796542241000,
+     "id": "a55ef2c5aa7a9",
+     "outlet": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYXJmV0FEbEhxczhrQXdCSGlMT1NmLUs2MHhlVXF6dm5RWGJjR0tlY0pHUzNRdmdva3UyYWFlZnc1UFRrQ19hTm1zOHRBa25lNU9DY0hJWldacFQtZDh3OElyVVVhUU8xMmt6clFGMjRBMjBSWkR0X21CS1Y5MjliYVRsUVRCa3dINHc?oc=5"
+    },
+    {
+     "at": 1796550600000,
+     "id": "aaff7528f8f61",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DZVNQdDJLbFNrOHdybzVXemZHcE82aFBkRXlEejVXOFZpcEFnUm9kVm5sN2k0NDY0Z3RST3BIcDJ3V2tXWUQxWEdEdDlIVDZMSlZuMVdoZ1JjUk1nNGhN?oc=5"
+    },
+    {
+     "at": 1796573142000,
+     "id": "aad9c02cbaf59",
+     "outlet": "الجزيرة (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=QIidEpO90BA"
+    },
+    {
+     "at": 1796574540000,
+     "id": "a8a26796c1b65",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D9%85%D9%86-%D9%87%D9%88-%D9%86%D8%A7%D9%81%D8%B0-%D8%B5%D8%A8%D9%8A%D8%AD-%D9%82%D8%A7%D8%A6%D8%AF-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%BA%D8%AA%D8%A7%D9%84%D8%AA%D9%87-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
+    }
+   ],
+   "last_at": 1796574540000,
+   "outlets": [
+    "i24NEWS",
+    "الجزيرة (يوتيوب)",
+    "المشهد العربي",
+    "المصري اليوم",
+    "فرانس 24"
+   ],
+   "title": "نافذ صبيح.. ماذا نعرف عن قائد القسام الذي اغتالته إسرائيل في غزة؟"
+  },
+  {
    "first_at": 1796536260000,
    "id": "s2d22cdcf71",
    "independent_outlets": 5,
@@ -6221,45 +6267,6 @@
     "وكالة Mea News"
    ],
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
-  },
-  {
-   "first_at": 1796540104000,
-   "id": "s113930526c",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1796540104000,
-     "id": "a355d99c2ac2d",
-     "outlet": "المشهد العربي",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU8tMXlhZXNCYTY3UXFPeGhFaXVEaEVqdzN3VFVyb0lXZjZTcTdwUHhVcS1ZdVdJMzd3LUotVFRxcEN6cGlVRFpoOWlyRE9J0gFQQVVfeXFMTzJtTy0xeWFlc0JhNjdRcU94aEVpdURoRWp3M3dUVXJvSVdmNlNxN3BQeFVxLVl1V0kzN3ctSi1UVHFwQ3pwaVVEWmg5aXJET0k?oc=5"
-    },
-    {
-     "at": 1796542241000,
-     "id": "a55ef2c5aa7a9",
-     "outlet": "i24NEWS",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYXJmV0FEbEhxczhrQXdCSGlMT1NmLUs2MHhlVXF6dm5RWGJjR0tlY0pHUzNRdmdva3UyYWFlZnc1UFRrQ19hTm1zOHRBa25lNU9DY0hJWldacFQtZDh3OElyVVVhUU8xMmt6clFGMjRBMjBSWkR0X21CS1Y5MjliYVRsUVRCa3dINHc?oc=5"
-    },
-    {
-     "at": 1796550600000,
-     "id": "aaff7528f8f61",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DZVNQdDJLbFNrOHdybzVXemZHcE82aFBkRXlEejVXOFZpcEFnUm9kVm5sN2k0NDY0Z3RST3BIcDJ3V2tXWUQxWEdEdDlIVDZMSlZuMVdoZ1JjUk1nNGhN?oc=5"
-    },
-    {
-     "at": 1796573142000,
-     "id": "aad9c02cbaf59",
-     "outlet": "الجزيرة (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=QIidEpO90BA"
-    }
-   ],
-   "last_at": 1796573142000,
-   "outlets": [
-    "i24NEWS",
-    "الجزيرة (يوتيوب)",
-    "المشهد العربي",
-    "المصري اليوم"
-   ],
-   "title": "نافذ صبيح.. ماذا نعرف عن قائد القسام الذي اغتالته إسرائيل في غزة؟"
   },
   {
    "first_at": 1796563513000,
@@ -9987,6 +9994,76 @@
     "بوابة الأهرام"
    ],
    "title": "فخامة الرئيس السيسى: أهمية تعميق التعاون بين مصر ومجموعة دانجوتي بمختلف المجالات"
+  },
+  {
+   "first_at": 1796568106000,
+   "id": "sbeb126e88b",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796568106000,
+     "id": "a344133bc72b4",
+     "outlet": "بوابة الشروق",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHQ2aDNVTVRWM2VSenVNV0hqaHlVMUh3MXQ3aG95RFpONE1TTkM4Y0ljSEIwQkxQU1lmYkNvazR1WTQxTTF3aWhEd20wVkI1Z1lkZUpkMDlDN3JCSWgxS2RpdXN1cURZdC0tcnJITW9YSy1WaDlSV21TNmV6dHU0Qm80UDNjQkdyYVRUSHFvaUNjYzZUYUd6RWFvSm5UTE4xYjBSa19IQQ?oc=5"
+    },
+    {
+     "at": 1796568240000,
+     "id": "a680e2892319d",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wenJPWEVmZ0lPVncwYUpwZjdjZEY1Q2RHNFd1Q09RNE8xcXRHUDRuU1BMOElON1Z2bmxNc3hWWHo0bkwxZElWYVJlOENRRXNFNzBxQmozbm56cVdoNUow?oc=5"
+    },
+    {
+     "at": 1796568960000,
+     "id": "a83f5c415f683",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YaTdLczRHVWVaWFBPdnZ4Ql9FUy1FN29LNlk1TFo3ai0wTmZaVnBxTmtUQmpLM0tkOGFRZlA4ZnBTaEhmTVM4WWVId2dodG14cHV1R0tn?oc=5"
+    }
+   ],
+   "last_at": 1796568960000,
+   "outlets": [
+    "المصري اليوم",
+    "بوابة الأهرام",
+    "بوابة الشروق"
+   ],
+   "title": "تعديل وحيد.. قمصان يعلن تشكيل الأهلي لمواجهة أسكو كارا"
+  },
+  {
+   "first_at": 1796544960000,
+   "id": "s5f348e35ea",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796544960000,
+     "id": "abaf56ba5b1ac",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aWGJGdk5XYmVCZkFiWHJYRDlvVzY2aldUSlhvVHc0eGdXUVk3R2J1QXYxem9ZOE1TR2V0eWJXWUNxN0FYT0FTN3BSeXVCMFk0S2dFNEJR?oc=5"
+    },
+    {
+     "at": 1796546220000,
+     "id": "aa274ba3d9fc7",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nNXkxcU1jejQ2Y3VXNWVkQm0zUDJtY1AyM29CM3RBM09LNzI5WW0xaDU2YkZSYWtOUlF2SXFsVGY2TDhDQU5OWlVCVkx3V1hiZUEwTUJ3?oc=5"
+    },
+    {
+     "at": 1796568785000,
+     "id": "adfc28c04d816",
+     "outlet": "365Scores",
+     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQYjMwSDl4UF84TkROeEU2aUQzVXY3RF9RUzFWLTZBcFlVWURHT2NEWkpjQk9SS1Y3elVkNXlyQ1Ixd3RqcFBudTN6SWhZQk1wNTJfa3MzLU9rcTc4WG51Q0pXai1ZdHJtSUhMYkRVNDlKWnlfclJIb05SODdlVUg4Q2tubU9NWmFUbVpCdDVnUHgwek1kYXBoSWtidEE2NlpVbVdkMlhxZkpJMEhjcC1wc2dDNXpVZjl1N2l5YWpqQTdOWmNSWDJiNHdUaXA1Vl9iZWtUZUt0SDdrSThaa05XM250eWFVbkRrbjhJYkxDc2ZzYXVXUzY3clZhRU9CZ3YtMXRtNHhWTkxnY3NBMHQ2SHp6UmdPNWJfVkUweGRFQnJwcUdyZzF5dU41Yi1FMU9teVVuclV4R0NIaXh3RUt3dWgxWmg4WWQxNjkzbVltS0hobGFBbE1yR2x4MkwtTzdI?oc=5"
+    },
+    {
+     "at": 1796568840000,
+     "id": "acf31ed7de9fb",
+     "outlet": "يلاكورة",
+     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRFBZVzJBeHk5T3d0bFpvci04QUVHSVpEYUhZY0NOWGVxajFTNGhORndjdjg1UHliOHJRWFVacU5La201UDdjeWRZcV9Lb0U2aTlEV2hVYml1VmdiT1BMYnVpTnZldVZPblBGeU1KZER1SnRTOVFiUmpJYW1PUkhPOHBWN2t0YVVOUGcyMXFlYmlJX184SDU5TjRaWWRDSHJnQWFPNXVKYUJINjNnV2llZUstMDVVOWZDUHpLTFlGMGtwUE1IaGZMYjdNd29XWmo1aElpZUJtNGJ4Mk5wTEhMVWM4dS02Mm9uNzkzUzZzamRqaUxjODhxNVA3WGZvMVpzTTFoSGp4LUZ1YUFzWExlemVSZE9qRXFOM19iOWVES0xiNkZGZ0tMWm85dlRlVHdyU1pjUTNFYVNhRnhHbWlLbllZbjBySHhyTTJONEhaYWJQRVVqUTFidVQ4OVZwRWp4azMwTnNnNmJXUXR0SjhOdGVOcGt1THh0SWVnLXdIdUg1ZFJ5bWdmVC1vR3gxZUtPRTVseFBOWHdpN2dNcjVQV1NSZFFmcjNhYmpoUmxrUDFoWjVxem1vVW1CVnViNldLQkRCWGNaWGJNbVppSHVaQ2lZTnJzOThEZzl0WEEwUThfUktaMGh1bFltUlhFejZkZmN3RW1DN0Ywd0VvTjQxYVcxbTRDNVdaWjJWUFh1bzFMYndhaXhFQmNiTTbSAaIEQVVfeXFMUHBOZ3RTRDlJX2c4YjZoMEkyOWNOS0lveWFZVmFoSUVxWUZOZkZrc0FVakdadk95dTZVcGd5ZUlEZU5nNDQ5ZGZKb2FGb0d4LXVHNmRkQWF2eWN5Q3pnUzNYTXREX1lBS2I4V1gyOWYwN0ROX3ZCSVQzTm5ObGhyeGMzMGppS0hscTFuMVlSUGxjejRyaGg1WW81ZkFtdXJqR3Z4Tko2NUdocllEbkExekZVQmo5Z3M4QUtmYms3ZE1UN3dOdW42YUc1d0h0OEFGTDVrajdMR1dITmk2cjVxcE1vYjVkckZuaDlGU0dLOHo4NnlMMDgzakVoZlBpcmJfSk00T3RETzFHTlVhdG9TeDFFVnZVZ0lGeVdObTRJWDNtUm1RQTFBa3FJOHJXU0lsYnVWVnZwdjB3SXBzbEc0cnBvWmhLV2FCeE9Pbm9BRHVDamlIVk5SUWRVSGhJdmpOZ01hV1JFSU1jS180RTIzQkpxMS1lVnlrRW1KWW1LUDI2TW9IbURLQ3JnRHZual9JSjBpVEJESW1KbTU0M3NQN0psN3hRWHdGeUE5MW51NnZ1RFdBV3lzZ3VYWHh2VUZES2dtYm5XSzRpcFNmZ2dVcm1XOGdSYzJVS1p5eGhSMWdwZzhVcHpKMmRweGNXZk55SGZZMHhQUDVXMjZNejVQanNDbWV0cGExcDRNMVp3UXlPSXZJNjg3Tk9QSVM4N1JIckhR?oc=5"
+    }
+   ],
+   "last_at": 1796568840000,
+   "outlets": [
+    "365Scores",
+    "بوابة الأهرام",
+    "يلاكورة"
+   ],
+   "title": "مباريات اليوم.. الأهلي يواجه إسكو دي كارا اليوم في الكونفدرالية"
   },
   {
    "first_at": 1796540280000,
@@ -18009,6 +18086,81 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796471750000,
+   "id": "s72159de4e1",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796471750000,
+     "id": "a5684ddc1e78c",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/varieties/1909197-67-%D8%B9%D8%A7%D9%85%D8%A7-%D8%B1%D8%AD%D9%8A%D9%84%D9%87%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%81%D9%88-%D8%A8%D9%8A%D9%84%D9%8A-%D9%87%D9%88%D9%84%D9%8A%D8%AF%D8%A7%D9%8A"
+    },
+    {
+     "at": 1796574600000,
+     "id": "afa2748f4ab8e",
+     "outlet": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVS0tNnY2UzRVQjBDdlZKWWxGNTNoM0RSRjFlRnkwcHFQZ2JiLVJ6Mzc5eHAtcm16NXpfREZWNHFwT3ZTdzU2RDgxMzRrWnRvXy11dlZRcUp1T1o1RURQR3VURFJ0dkg3NGh6Mjh3djJNSHdaLUFJUC1aRnAwMFJkenVXSkhJbnlLNFNFTkVzNmRKM1FfUVdsRzlFZw?oc=5"
+    }
+   ],
+   "last_at": 1796574600000,
+   "outlets": [
+    "i24NEWS",
+    "سكاي نيوز عربية"
+   ],
+   "title": "بعد 67 عاما على رحيلها.. ترامب يعفو عن بيلي هوليداي"
+  },
+  {
+   "first_at": 1796561009000,
+   "id": "sd0804420e0",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796561009000,
+     "id": "a3310785af608",
+     "outlet": "جريدة البورصة",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TczhxdnBrRGZWZXBjNUxqOU1ZRmJPbUFjSXZidTNodllQcl9Uc01lSi1wYnRaajR5ZWdXREFWWXJPRmRzRVFEcUxwWGV6TnRoTlR2aE1R?oc=5"
+    },
+    {
+     "at": 1796574372000,
+     "id": "ad56c262b5a78",
+     "outlet": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPREZzdmxsbUtYTzNCQzJDczFIMXdVc19YZjZDTVhGLWl0eTUwTV9RVjFZN1UzQ1JLVnNReUw5RmF3RmM0S1BrMS1PLW9rUWJXdE4xbjMzSFVLWVRLaTFvaHUwYUU5S1FoSEhxeTFBRzhiYm93SU1YdjZZRFJYSHNneDhQYVQ0UVdrcFo5aXF2SDQ3NzBIZzQ3WHJfbGtTOW1rSnozRXB4VHZNMVIxcUZ6MDZRa3o3MHRUUEdxbS15TmltTF81MGRlZ3pqcHh3bjZqWVVKZGJvc0VnMDdUV1ZTa2YxUGhscmZuWG1Ud294Q1Q4aEt6T29VRFZzVloyQ3ZqVk9NcGNzZG05V1FWLTZvNnhibzlMeWRVTHdTaWxBVjFaaE5IV2FXeXc5OHhRVVJZOGtEODNHU3Q1ZHp5bmVWNjNkUF92S2xPYnozRkFPeGlhbUswYllad0ozOTFJRFlMQnVsMnVXM0JraEtVMzJXbGRYb1VTbUMza1pERTdmd2lCLWpmNkRVWWRSY3oxWGNQbUNNcFktc3lwR2dXcXYzSFZTcnNCZ2FSQk1xNEVCXzE0RmtKNmxQMEVlUTFSejQ5bUE0aVRWV1JwdktHRnprRF9hOUlHOWotRVRFMzdsanF0dw?oc=5"
+    }
+   ],
+   "last_at": 1796574372000,
+   "outlets": [
+    "Anadolu Ajansı",
+    "جريدة البورصة"
+   ],
+   "title": "12 ديسمبر.. مصر تعقد مؤتمرًا لإعلان تفاصيل برنامج التحول الاقتصادي"
+  },
+  {
+   "first_at": 1796492014000,
+   "id": "sabfd770185",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796492014000,
+     "id": "a330c8752c129",
+     "outlet": "El Khabar",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPWnNNNXlnOE54ZUtDQkgyOXFid2phcXJPcE5yLW55UjNUcExLaDlwR1dLSFUtUzRDVHlpRmMxYW01TGFsUC0yUTdTYlkzTFk4ZXFPc1IwOWhHOXRoUWV2TlExUHhjWjY5Zlc0QVVVTWNLcWJUSklhNEpmbXFVdXJFNjJ0UHBSeUVZUC1RekgxS3BJNkg2NmN2bEhBNkNmdHBBTDBpaktYSldXeUdPcHdobGpKaHQxa1Zra2g3S1psZVRpemxENl9zcmIzbVI4STB4SlR3X1VlTWs0RXFfZnJhN3JUeFEzSS1IMk96aUFmTzU2TTBzeU1acGRiS2kzNmltdEtUZmRzQXh4b2tZV0V0MjRpVW9zeEtOX01vblludW1qZ1JHUTJpTVdpbTVQRld2NjV5eXJST0RnU0Y3Znc?oc=5"
+    },
+    {
+     "at": 1796574198000,
+     "id": "a53618c9c3780",
+     "outlet": "الجزائر الآن",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQU1FZWUM2QUFoZ1RqVC12QkhqcGNxQ0EzVXFlQTdKZV9TOXhuY2lRZlpPUUhVTGdwREdNNXRrUU1aLXZvQ0hQS0tBa19fOE01Ulg0Y1ZWYkNYWndhQ3hja0o0T3hleU91bF91Y3BxVjJIVjNFcTJMU3M0YzR1bFBjZmllVzFMU1J2eEpSdzRIY2wyRzFCWHBZS2NPaHZzU2tZNDBwZmgxcnVVaTB1RmRPdU5CZi1PN1J6YzVWeERIcHI2MnlFZzYyaUw5VDFiX211X05rUUNxczI3TG9WMTRJWmVpY2V0NFkySHlnY1F6R3BuaTFSRVl2OEhNeXBaalpBM3dwWWp6QmJYZjhiQUd0UlRzb2FSaE1VaDlhRXJieG50Q1ZwdS00VWNaeGFIYlNMb21DYS1n?oc=5"
+    }
+   ],
+   "last_at": 1796574198000,
+   "outlets": [
+    "El Khabar",
+    "الجزائر الآن"
+   ],
+   "title": "\"انتكاسة مدوية للمغرب في مجلس الأمن\""
+  },
+  {
    "first_at": 1796548553000,
    "id": "sf4453d26b9",
    "independent_outlets": 2,
@@ -18408,37 +18560,6 @@
    "title": "الدولار يستقر عند 54 جنيهًا بختام التعاملات"
   },
   {
-   "first_at": 1796544960000,
-   "id": "s5f348e35ea",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796544960000,
-     "id": "abaf56ba5b1ac",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aWGJGdk5XYmVCZkFiWHJYRDlvVzY2aldUSlhvVHc0eGdXUVk3R2J1QXYxem9ZOE1TR2V0eWJXWUNxN0FYT0FTN3BSeXVCMFk0S2dFNEJR?oc=5"
-    },
-    {
-     "at": 1796546220000,
-     "id": "aa274ba3d9fc7",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nNXkxcU1jejQ2Y3VXNWVkQm0zUDJtY1AyM29CM3RBM09LNzI5WW0xaDU2YkZSYWtOUlF2SXFsVGY2TDhDQU5OWlVCVkx3V1hiZUEwTUJ3?oc=5"
-    },
-    {
-     "at": 1796568840000,
-     "id": "acf31ed7de9fb",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRFBZVzJBeHk5T3d0bFpvci04QUVHSVpEYUhZY0NOWGVxajFTNGhORndjdjg1UHliOHJRWFVacU5La201UDdjeWRZcV9Lb0U2aTlEV2hVYml1VmdiT1BMYnVpTnZldVZPblBGeU1KZER1SnRTOVFiUmpJYW1PUkhPOHBWN2t0YVVOUGcyMXFlYmlJX184SDU5TjRaWWRDSHJnQWFPNXVKYUJINjNnV2llZUstMDVVOWZDUHpLTFlGMGtwUE1IaGZMYjdNd29XWmo1aElpZUJtNGJ4Mk5wTEhMVWM4dS02Mm9uNzkzUzZzamRqaUxjODhxNVA3WGZvMVpzTTFoSGp4LUZ1YUFzWExlemVSZE9qRXFOM19iOWVES0xiNkZGZ0tMWm85dlRlVHdyU1pjUTNFYVNhRnhHbWlLbllZbjBySHhyTTJONEhaYWJQRVVqUTFidVQ4OVZwRWp4azMwTnNnNmJXUXR0SjhOdGVOcGt1THh0SWVnLXdIdUg1ZFJ5bWdmVC1vR3gxZUtPRTVseFBOWHdpN2dNcjVQV1NSZFFmcjNhYmpoUmxrUDFoWjVxem1vVW1CVnViNldLQkRCWGNaWGJNbVppSHVaQ2lZTnJzOThEZzl0WEEwUThfUktaMGh1bFltUlhFejZkZmN3RW1DN0Ywd0VvTjQxYVcxbTRDNVdaWjJWUFh1bzFMYndhaXhFQmNiTTbSAaIEQVVfeXFMUHBOZ3RTRDlJX2c4YjZoMEkyOWNOS0lveWFZVmFoSUVxWUZOZkZrc0FVakdadk95dTZVcGd5ZUlEZU5nNDQ5ZGZKb2FGb0d4LXVHNmRkQWF2eWN5Q3pnUzNYTXREX1lBS2I4V1gyOWYwN0ROX3ZCSVQzTm5ObGhyeGMzMGppS0hscTFuMVlSUGxjejRyaGg1WW81ZkFtdXJqR3Z4Tko2NUdocllEbkExekZVQmo5Z3M4QUtmYms3ZE1UN3dOdW42YUc1d0h0OEFGTDVrajdMR1dITmk2cjVxcE1vYjVkckZuaDlGU0dLOHo4NnlMMDgzakVoZlBpcmJfSk00T3RETzFHTlVhdG9TeDFFVnZVZ0lGeVdObTRJWDNtUm1RQTFBa3FJOHJXU0lsYnVWVnZwdjB3SXBzbEc0cnBvWmhLV2FCeE9Pbm9BRHVDamlIVk5SUWRVSGhJdmpOZ01hV1JFSU1jS180RTIzQkpxMS1lVnlrRW1KWW1LUDI2TW9IbURLQ3JnRHZual9JSjBpVEJESW1KbTU0M3NQN0psN3hRWHdGeUE5MW51NnZ1RFdBV3lzZ3VYWHh2VUZES2dtYm5XSzRpcFNmZ2dVcm1XOGdSYzJVS1p5eGhSMWdwZzhVcHpKMmRweGNXZk55SGZZMHhQUDVXMjZNejVQanNDbWV0cGExcDRNMVp3UXlPSXZJNjg3Tk9QSVM4N1JIckhR?oc=5"
-    }
-   ],
-   "last_at": 1796568840000,
-   "outlets": [
-    "بوابة الأهرام",
-    "يلاكورة"
-   ],
-   "title": "مباريات اليوم.. الأهلي يواجه إسكو دي كارا اليوم في الكونفدرالية"
-  },
-  {
    "first_at": 1796540350000,
    "id": "s8c5113e9c0",
    "independent_outlets": 2,
@@ -18462,31 +18583,6 @@
     "موقع مصر الإخباري"
    ],
    "title": "أسعار العملات العربية والأجنبية بالبنك المركزي المصري اليوم الأحد 6 ديسمبر 2026"
-  },
-  {
-   "first_at": 1796568106000,
-   "id": "sbeb126e88b",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796568106000,
-     "id": "a344133bc72b4",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHQ2aDNVTVRWM2VSenVNV0hqaHlVMUh3MXQ3aG95RFpONE1TTkM4Y0ljSEIwQkxQU1lmYkNvazR1WTQxTTF3aWhEd20wVkI1Z1lkZUpkMDlDN3JCSWgxS2RpdXN1cURZdC0tcnJITW9YSy1WaDlSV21TNmV6dHU0Qm80UDNjQkdyYVRUSHFvaUNjYzZUYUd6RWFvSm5UTE4xYjBSa19IQQ?oc=5"
-    },
-    {
-     "at": 1796568240000,
-     "id": "a680e2892319d",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wenJPWEVmZ0lPVncwYUpwZjdjZEY1Q2RHNFd1Q09RNE8xcXRHUDRuU1BMOElON1Z2bmxNc3hWWHo0bkwxZElWYVJlOENRRXNFNzBxQmozbm56cVdoNUow?oc=5"
-    }
-   ],
-   "last_at": 1796568240000,
-   "outlets": [
-    "المصري اليوم",
-    "بوابة الشروق"
-   ],
-   "title": "تعديل وحيد.. قمصان يعلن تشكيل الأهلي لمواجهة أسكو كارا"
   },
   {
    "first_at": 1796553938000,
@@ -18651,15 +18747,15 @@
    "title": "افتتاح أسبوع البحث والابتكار المصري الأوروبي 2026 بمشاركة 3 وزراء وسفراء الاتحاد الأوروبي"
   },
   {
-   "first_at": 1796546717000,
-   "id": "s97adf32bd1",
+   "first_at": 1796565539000,
+   "id": "s529f1323e6",
    "independent_outlets": 2,
    "items": [
     {
-     "at": 1796546717000,
-     "id": "a07e51e9c45eb",
-     "outlet": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Gd1VBaWo5V2k5X1lveG10dDMzYkZRLU9MN21QUVJUQzBjUi1vNWFobjlxVTdZV0ZrdmJF?oc=5"
+     "at": 1796565539000,
+     "id": "a196fe6788505",
+     "outlet": "بوابة الوفد الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WTFNRNTJUeG8wbGp5S0hsQWE0QzNacUJ6R1ktVWpiRWpnUmRrR2JWN2hsTjNUSUpsbDZhVzlWaWJQU3IyOWc?oc=5"
     },
     {
      "at": 1796567196000,
@@ -18670,10 +18766,10 @@
    ],
    "last_at": 1796567196000,
    "outlets": [
-    "Howl.Link",
-    "أصول مصر"
+    "أصول مصر",
+    "بوابة الوفد الإلكترونية"
    ],
-   "title": "البورصة المصرية تفتتح تعاملات الأسبوع بهبوط جماعي وخسائر 23 مليار جنيه - إيجي إن"
+   "title": "تراجع جماعي لمؤشرات البورصة بخسائر 16 مليار جنيه بنهاية التعاملات"
   },
   {
    "first_at": 1796556244000,
@@ -20456,81 +20552,6 @@
     "جريدة المال"
    ],
    "title": "أرباح كونكريت فاشون تتراجع 5.15% إلى 6.25 مليون دولار في 9 أشهر"
-  },
-  {
-   "first_at": 1796547761000,
-   "id": "s75127307d2",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796547761000,
-     "id": "af5e0d4ff9552",
-     "outlet": "أخبار الغد",
-     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNLS1Pa09qaFdOSkFLYk9COFl3bi00d1FYOXVZN2tkY3VTakt6My1mS2VVamNaVEZyS205SjUtOHBtb016UU5RVDBWUVlPLVQtSHRkYXNIaXJvQ0hmLTZXUVlfaUpDNndtMThjdGpHNTBkTkEzUGF2cFJzc1VqendhenBydXBBcWlTMXJSSlMxdFd5WUJzU3lmU0N4OS1HZUFjc3FqY0dlU2F1VGxSc2JxTU5EWl85NXhQZmNFSGk0WS0wMTQ0anhfaXhGaVBwZG5YNGlVNmZ2V3RCUHFGaHBJeDFwMWF6eXhxbFdwMEg1dGNRbHlvaUx2bnRreGdfUTN1ajZUbVBHTXNBNWQ4anFPY0dBd0hpOUIxaUhzdzBhNklnRzhlVkthaHpBaHlqTEMxZGMzUTBOaVYyYUFU?oc=5"
-    },
-    {
-     "at": 1796549003000,
-     "id": "a8590dd102103",
-     "outlet": "فرانس 24",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D9%84%D9%86%D8%A8%D8%A7%D9%86-%D8%B9%D9%88%D9%86-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
-    }
-   ],
-   "last_at": 1796549003000,
-   "outlets": [
-    "أخبار الغد",
-    "فرانس 24"
-   ],
-   "title": "احتجاجات حزب الله تدفع عون إلى الدعوة لوقف التصعيد في لبنان"
-  },
-  {
-   "first_at": 1796548193000,
-   "id": "sb0653ce4d5",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796548193000,
-     "id": "a9b6ca2529ee4",
-     "outlet": "الجزيرة نت",
-     "url": "https://www.aljazeera.net/news/2026/12/6/%d8%a7%d9%82%d8%aa%d8%ad%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89-%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%88%d9%86-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84?traffic_source=rss"
-    },
-    {
-     "at": 1796548560000,
-     "id": "a6ff7ab37e499",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UeVNGMTg4bnpxT3VEUHpwdjhJd3V3c1NQVmhXNDJfN1BKSUNnQXh4S0JEWXlma08yTGpPT0JxRjdqcEtqaDN3QVJRV0NtUEt4dzRfU3N3?oc=5"
-    }
-   ],
-   "last_at": 1796548560000,
-   "outlets": [
-    "الجزيرة نت",
-    "بوابة الأهرام"
-   ],
-   "title": "عشرات المستوطنين يقتحمون المسجد الأقصى"
-  },
-  {
-   "first_at": 1796463963000,
-   "id": "s10ff7f9868",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796463963000,
-     "id": "aa79c927b9c89",
-     "outlet": "جريدة المال",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWnhsVU0tXzRNTlk1OFdJSENkeVhLaDd3ZzluUXBkRk94MjN4VlFPc3MteDRiZHdTZk4wdGlQaXFhMnJrbEt4akNtNjJaMUd1TlVJc1FjcDdsY0hMc1puOVFUUUMzeW5tOHVkRzN6Z0pkR3dEODhtMUktTVd2TUJvbW5GMHZuOVdFX283TzQ0SmZVYzM5dGVmMHpxMG5paTlFc3g1UFZFejNsOGN4YmF0cFhCemVhR2daUUZENVVKSHNLQ3JubV9SU1FfQW90TVlqUHpfZmpvQU5HeXlsUndlTzRzWE1nVzdqOHliakpEZjl3TU1DUTJrV2JXZW5udno0U1p3?oc=5"
-    },
-    {
-     "at": 1796548524000,
-     "id": "a7cb56f092a00",
-     "outlet": "جريدة البورصة",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CaFdTREtiUHlFOHN6b0xfYlZQblAzLV9VM2ZsQ1kzTzJXZzBVNVdyempGMEtrQmk1bDVSY19YMXctcWNTbW4zSVZBeVUxTmd2WXFGOUlB?oc=5"
-    }
-   ],
-   "last_at": 1796548524000,
-   "outlets": [
-    "جريدة البورصة",
-    "جريدة المال"
-   ],
-   "title": "بتداولات 39.55 مليار جنيه «إي إف جي هيرميس» تتصدر شركات الوساطة في البورصة خلال أسبوع"
   }
  ]
 }
