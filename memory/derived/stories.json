@@ -1,5 +1,5 @@
 {
- "items_considered": 11937,
+ "items_considered": 11978,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -3442,9 +3442,15 @@
      "id": "a4b094912ce9d",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZnBEbDhxelRuMFUtX3FoMEt3WkRkakIxNjVfNHVDVFZVY3FJZXNzTnVRRzlGU0tqMUgyZ24wSHI3TnZsbEd3YzhyaTRwYkpnMGxESDZB?oc=5"
+    },
+    {
+     "at": 1796534820000,
+     "id": "a5c1e4a5e9925",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lOWpWSkdCX01qa2FUUzU1VHdZSTZhWDNsX0lEd0NUQUdnWUgzRWVMVHdYWktvLVM5MnJ4R2tDOHNpODVWYVNSdDd6eWlZZDRqMFZiUzRlZzlIWDQ5WV9J?oc=5"
     }
    ],
-   "last_at": 1796533260000,
+   "last_at": 1796534820000,
    "outlets": [
     "Masrawy",
     "elwatanelyoum.com",
@@ -7918,6 +7924,102 @@
     "بوابة الشروق"
    ],
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
+  },
+  {
+   "first_at": 1796466540000,
+   "id": "s4e60a2615c",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796466540000,
+     "id": "a1ae43d15511b",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQREI3Q25RTWFDTGNENWJqa3RzM2dOZFI2MEVCdEY0VVJkWTkyMHJUVFJGV2Y1YmVERTZHS1puYzFiUWF4SnNOOGV6V0R1Y1FDWWl2STVZNzZLa0dhbHFCMURvcnNEc1RqbUVkdF9hRnlRVWx5S05Tc25kTUtRaDBOWVlhRG9XM2R0M3ZMZFJ3c0t2dU1TQjV1RnlLMFRDLUp5RmlkMFkxUEVYUzRfaHduZkRWNFp0Q2o1cVp6YUhRZ1NCOE5WcUd6YlhDLXZhVFVTa3FGa29qcENJZ1pWVFFxWUd5LWl6SFp2S1JvUzVjbTFET0xpMVo4ZFJIMGVlNjhraHdEY1M3QmJ2Z2NkbWljXy1wRURCTXluSVhNUWhIMlAxZzdzbVpUMzdIVHBOaV9RX2wxcWZpUkFaSy1JTDVyUDRrUTBvcS1fZ0YxQ2s0ckM0NUF1YWZsLVZMNWhtd3NGTE1ncnhwZUtHNEIxWGRLcmpoSUttUW1wZUM4X3RGRXoxd1pmbmlhek5qc2cyUG9kSWxoRnMtWnFhZWgtOHRVS3k2ajE0c2ZwT2NBQkowaDR5UTNwMXNsbUNUSVc5MXNCWUhKMW12dFlZVTBCdWRvakRyRjRRTElpZk5aWmFtaUxWTWs5OHB2VFAyRUVjUXpkdk9OSjJlUWw4WVhHYnhlY2Q3U1JjVHNnZWJhTk5EZVROWndCYlVsREhOeFLSAaIEQVVfeXFMT2daZ3lXV0sxVkw5S0tXOGF0ai0tT3MxU0hpNlBraWRJb3QxemRWNm9LSWJHQnJQbGRja3dSSm02Y01rRlFoXzNGalZkem1hVGxoOC1heUpuUzBaT0JaZVItSzJYQ3BZZ0g5aHU3SThjMHdzTnZWcThsRzVMdVVHWTJUTVk5LUhFTlctNkpUX29PMmV2Si1qaGhtOVZldWpKaVJ1aHFGOTNuSnQ5R1A2Zk12UFJSX28ydE9QVWF1NjNiOUhxTXZyTEU0NDI5UVg5enE4aGpOd3ZVSGw3Z285Z05XS2FpQ0otYWNvY3QyQm52UGEyQms5aUtqZzdDblV4VElRNjFJajlDUXlIQkY1a1VsQjJkc2Y5SXRNaHVKUGpxazFMQUZnQ3NxaEUyOTNHSk1hV09mZ19tdzRUMkt5YmdhcXRNaGJTemZkMWFFbnFidXhYSGpyRWh6WUNJUV82TUJYTlg5UXA3dmYzOUFBSnlndXpVOU5aclZEQjB4b0g3RGVvd3hZUU5OaUdrWTZVYTdTUTlkb0EzaGxydm5Cb2dPR1pnc1JIWFF5U09KZWhMWmZMZFhPMndCNnlTOVpzQkNqQm9vT2hLV3M2MnBqTl9RMUpWa19DTlA5STV3WV9xcHl0RlRDZnE1b25leWpWbVpkTXhZOEtNY2hlNWoxSF9ZaFFuOGlYMkhGSkh6ZWRUT081TG05cUo3bi13a0JFUm1n?oc=5"
+    },
+    {
+     "at": 1796520720000,
+     "id": "a6c4f658369ff",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hTktCS01od19XZlZiX3NTWlF6d0xZRWI0UnRmaE5HeHRwcjR5cTdHQkNYMURIVVJVWVZ2cFY2QUVkS1puYTMzMEFyUTlyYVpUcmprOGliM3ZTQ0J1LVNj?oc=5"
+    },
+    {
+     "at": 1796535709000,
+     "id": "a0523d72305e8",
+     "outlet": "الوطن اليوم",
+     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZkdvbXlzTXBsVEF4Ym00aFFoc0hSalJacWE3WW5sbHFPV1dJMG40YkhKVjh1V1pEdkg4TmVkY1pUWjZmODlrX0czZEp0YXpHNS1TRE1GQ3dLMWFGZnREVWhtQkdkLU9jVTU3NGcyNnhUVVo5YVNMaXl3dkpvVzBTejFsWmh6Wnhub2VGMDhvWnFrdWNCdGdjOVhPZ0tSd2ZaQUlTMlRySHBOT1RWM19Dd3I2MGJjUjlKVWx3b1k2bndFUGxocXlQbUZuZlp3NkY3dVJydmdmdGhZbmZuZWlEekUzc2JzaHg1cC13ZXNOd3BIcWJCcXlESTlaRTdhZUZYMDUtWDRqalI0YVNJVWxNbmthN2ttNzc0cVJoeEhqckZieWtKR2hEb3N6NmFvR2VxakNGQ19TN0RIRmRYZTRNd01JT0tmVGxIZndBREcwd0lrdw?oc=5"
+    }
+   ],
+   "last_at": 1796535709000,
+   "outlets": [
+    "Masrawy",
+    "المصري اليوم",
+    "الوطن اليوم"
+   ],
+   "title": "التضامن تفتح باب التقديم لمبادرة الأم المثالية.. فما هي الشروط؟"
+  },
+  {
+   "first_at": 1796508000000,
+   "id": "s991e1a967c",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796508000000,
+     "id": "a49166ce61dcd",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNR3FwMFpEdlJfM1JIbVJleHhBTzRXWXJWMWFsN2FUc2xWUGtIOXptTVVsNlVQQ0RtYm9qZXRkU1dmcVFZeklhLXpxRU11eXZNMVlFeW9Wa2ljdEtGdUpEOEhGZk1sbnc5R1J4ZVlrN2pRVGg0NHVtUXFPUEp1VDJ4NW1kUndrTE9HdGp2bnVWblU3SmV1OUlOSVZNdGVsRVNVYmZMRjVtdk9FN09ibUFGS1VKdXFzQ0g2aDZwUHU2ejRSNGVFdm1DcUMwWkU5RXJXNG1GNzMzSDFWcE80dzNfMTU3YXlydk5pXzMwdXVBQ2x0TFg3eGNwUTlVYmN3OF9vT2RUY0NOd2ticlRqMFFEWUwyNlhjcW1FajBsMDlUOWlHX01PRkFOR0tNUXg2MHFnMTI4dXN2aVJveGJMUE1HRm10V3AtRnNZRU5TdXlEdFY0WURUR1d4aVdpUnExRURfam1CN0tWSlJ2dVJDOTlvakNPemhGc1JRc0pSZkRpTFJpWVNwVEFyamZKLTFPd3M0c0dPdlNyZTBrMmNZd0hOTC1VNE9aNFY2V1VqbC1SRmRCRXht?oc=5"
+    },
+    {
+     "at": 1796514219000,
+     "id": "aa62c63069c96",
+     "outlet": "www.dostor.org",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5RTlROSk1aMjZWYnR2eFJZUU5YM3U1Rm1BMWZBbHRQeEVTNVIzS1I2cHZ1NnQ1blp2Q2h4OTVhNnIyVUVl?oc=5"
+    },
+    {
+     "at": 1796534580000,
+     "id": "a72254aec31d4",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQUFdabnNvdUd0UzNqanc3cFVUU3NpRlpjSE9kOUxKanhsU005emZWdmxvR2dnUUExQWxzQ1VSSE1xTjhjRFNGaG9VaW1WTDZmdGdId1pZeU9tVnptdUtN?oc=5"
+    }
+   ],
+   "last_at": 1796534580000,
+   "outlets": [
+    "www.dostor.org",
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "title": "حالة الطقس اليوم الأحد 6 ديسمبر 2026.. أمطار غزيرة ورعدية وانخفاض بالحرارة"
+  },
+  {
+   "first_at": 1796466817000,
+   "id": "s6fe566af92",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796466817000,
+     "id": "a625204e1d1e6",
+     "outlet": "بوابة أخبار اليوم الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNSG82cnRYZERXNEg3VFMzTGhGbmNOWFBpaGhqcUNFMk5WMXFoNjRiV2FlUVF3NXhNdzBpekV6ZXBzcW9VNXF1ZUQtTHBMYjdiclh6Z0hxWW1sTW9ZQWhJbVhxLXBlT3RLUTZoTnBtdUtIRkMwLXg3MkY2VTFiT1MzVHdXRGJQTGZ6UG02dGllYkF3OEZ4eHE3S2Q4bFBNVU42ZUoxSTQ0SWZSRkpWX3l3QmxINm5EUnhqNkk4RmZqR1F2QzdPX3VObFNZSkZiTVF6ZTFJM3hYTHVPdW11dGQ3T0Qyb3ppWGpRc0NhUG5yVVhYdFAwcXpsUGxGRmhVLXRIYmxhMzNRRlJ5UVZRTm5FUHU5OGZjQ1VCX2NZWXdwcWdsUTJDUnF4WWZHZDQxVG82MUdMOU5NSE1hNnp1WEcwSjNFSEdrOHJtQjR2VTFxeTFPem1jVngwYmZPY0ZMZnRTZGJV?oc=5"
+    },
+    {
+     "at": 1796476463000,
+     "id": "a31e3677d1aa9",
+     "outlet": "جريدة إسكان مصر",
+     "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQODIyaWdkTWRiZWRneFd1RTc1T3d2NVhHZDhsTnk1aXAteldsdHFTcVlqS2RROGs0YU9JVW10MFc2UkszYzJkWk1FZmRMTTY4NE84WlRZUUQ2VUhQLXpNWXN1Y1N5RjhwT1JXYnlNVmQ0cllpdnRSVU5lUTBlbDlqUmg2LXlVcUpnWFNBS2EwdVJiS3hGWE5wWW1LZ0RER0RxTDh6SjhVbFg1ZW13X3k4Z2hMSlptaU5NSWJsQU9vNm1Wd3RhTktBNVZMMVNDcG5ORXhGb2tETTFncE4wN0c5SjFFbVZwQ2llTG5JVlNGX1RpYXczblZBcTZNckNBdm9ubHFWdXoxUURFRkdIX1VWYUd2ZnpKMXRSQndlcVhmcXhQRlB6cS1EV0dFRlpuOFRaOTdTV2dta0F4N21YSXU0OGR2RnY0b0MzSXczdU1rb0t5enJYNkdqd1BiUmY4TkYwRlo4SjZwZ0N1UzNzSGNJMmYwV0o5bEpWLUdHWjZjQUx1VWdXYm53N3gxR0hjNkxvTEIyWlYwQUNkbXhSNlkza0wtS2RFa3p6dXBuRE5oaXJpajBtZlFIOFhSeVBQQWlMNkJmclNiVXgyM3U5a21WdkpMYWMzSjI5aE9BdTBRQi1XYnlVOUJj?oc=5"
+    },
+    {
+     "at": 1796533200000,
+     "id": "ac570954a6b7c",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNWEh2MmF4aTZrSm43VXhLTk1ZcFJSbTI3b2ZMTlJOOW5TY0EtWF83RlVNRG5ZVW9XV2l3REdEeGtXOG5vZE5DUXItNF9zWk9keUxnTnVDbFh0d0dyaG5XRzVJUnp6VWhqSV9wel9XemRid3U3X2FLTmctVF8tazM2cy1VVnk1dTZMQk9aalhmRUctQlRVcFRjMm1aWjZZcTZLeE5qekVTbG8xTWlkelc5MTBNVTk0VXNzR09WcEZPb2s1R0dUUF82dWFJN25MZHVRb2k2MWZSVzJ6QWh4amxWbVZ3TEd4aE9hZlpVaGdBRnFvWWJCRVFFQjV3RXpuOWFRc0RUWktiUE9WcnpNYnhEZkNqZmFId0czUDZRRXBHaTlOU2RpSWhpa0xWamc3d1JocGZISG5vV2l4dGJEd3ZBeU9WS1VCY1BhM3RrcnQ5OGY5MVFCNE1wWmY5dTIyMGZsOHR0cVdDalF5dXVjRGNWVEY5WXdlaEo1WDhudGJQbWHSAfsCQVVfeXFMTUpBZ2hVNEFERUdySFFRUTNOTHNOeVBKOW55ZUlTbi1pZW5RNDBITzZiU2p6X0VXbHpWOEQtenN4VjhqN0NnWDVEQ2lEYkJ2TnB6R19QLTJHbTJMUTNieXNIMlBxeXM3dnhmNWdySUR4VGRaTndnUnpsNlhiQjBkRGxUelFPcVkxdmJPa3NTcGNBYmRGOG1FcjFtTW9LUkdtWUVDWDhPYnBMMWN2c1FiQWhyQXZBMkNRd2p3bkk2VGlqeEx3RXY2dEFmal9yeE5xYzFPR3RDb0RndEUycXE5cWUxamRoR3lWUFhRWTU2RzRPbFZSX1VpdGNzRXk5UThUVEo5WFlWRDBycUI0LWJTVmdsSkhETHNvWDNSVnV3a3V1a2JjTm4yZFJOelRMSWpjTzJGOHE2QnZIYktJbEl3T1B5V1hOTVNJSmVvXzVIQWhFN1dLMUNFMnNhbmZJZ21uRzNXWWtibEhWc01kcFJFZ3VCYkJzVEU2UVpCaw?oc=5"
+    }
+   ],
+   "last_at": 1796533200000,
+   "outlets": [
+    "اليوم السابع",
+    "بوابة أخبار اليوم الإلكترونية",
+    "جريدة إسكان مصر"
+   ],
+   "title": "أسعار الذهب تواصل الصعود.. وعيار 21 يلامس 5900 جنيه"
   },
   {
    "first_at": 1796377417000,
@@ -14874,6 +14976,43 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796508060000,
+   "id": "s1c3b8d445b",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796508060000,
+     "id": "a645499b8285b",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hdVNyNzBDWFNGdjhxaUxGQkxqTEU5alhKcXpjOWRvWFJCSkdwb0lEUkdENHRoaFpnYVA0LW5kYWlSZ08tdzg1SzcxNktxc2FRTkE1bXdYVzc4WkZQWkZB?oc=5"
+    },
+    {
+     "at": 1796518428000,
+     "id": "a05c554981447",
+     "outlet": "الجريدة العقارية",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNV2J1aFB5cGtBaDhhVENTdG5XMHI0aVlIX183ZGtxeHUybzlHU080WEt4OUdIQXNDYkJFOGU2ZVRsdG00VS1nN0gxZ2NYMmVRUE9GSVQ0R0R3U1lIYnlCTU5QZWZPbWlJUk9IQkI5ODRXU1U3MzdRVHplVlE3VTUxSGFtcG9hTlZwVDJxeDVfc1B5cGNfUE55N1pvZ2VSTjFZMU9YOElDVFdxMDBudTJqWUZpak9kei1PQi1qRFBueFNlZU5jU1pIb1Q1ZUpZXzZnTU1FM3NDTWNKMjZXSWh1ZTVIeDQ1LU5oQzh4Qzk2b2M1Rk1JSEpmVkhVaGtjOFVsSmozUlB1YUIzaE1fbzhxRV93MGp4ZFJ6aElaWDlKbXpaNXZyRUhUaUZlY3ZfenZ0OHI0Uk11WWZJc0htTEZQVFJxSVZJVEExV2pQS2ZhS0pOTVd2eF9nX1haMnRfcHFfNnEzREtLVE1Dck52MWhqYzdjSkFLbkZQS0RpZGxFRmF5aEFRTWY3Vnl4dWMzM3JNZkZYWDJRT1o2QzZreUJEMC1TYklRS3BlaFVTaEtjY0xhUXNIUGxRbG5JMUpEd2M?oc=5"
+    },
+    {
+     "at": 1796531880000,
+     "id": "a687ad709b6b7",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uMGRmZ3pKNTBKc0hqYUtkbWJPSGFteU5wVkVQWUxoRkwxMW1HWDZCd1YwbDVfcnRiMkpGcS01VHZJZUtKaUFFVmxEZWpobHJhUDZUcGF6NlN2eGpIRzd3?oc=5"
+    },
+    {
+     "at": 1796534820000,
+     "id": "a8705175fb43e",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wdG1EVW80NldXd0U4TDdoNzMyRWlDakdESEUtY1dNYzNiRHZBcWZuNGpOd1BiNHlYLUdBQlRyUnRSVnE4dm5pSTBrWTkzMzZHUXh3WkNqNWNxQU4xeFhr?oc=5"
+    }
+   ],
+   "last_at": 1796534820000,
+   "outlets": [
+    "الجريدة العقارية",
+    "المصري اليوم"
+   ],
+   "title": "بعد انخفاضه رسميًا في 8 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم الأحد 6 ديسمبر 2026"
+  },
+  {
    "first_at": 1796493426000,
    "id": "s4c84c0289f",
    "independent_outlets": 2,
@@ -14897,37 +15036,6 @@
     "فرانس 24"
    ],
    "title": "بيتكوين تهبط دون 42 ألف دولار.. والجزائر توسّع استثماراتها الكهربائية في إفريقيا"
-  },
-  {
-   "first_at": 1796508060000,
-   "id": "s1c3b8d445b",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796508060000,
-     "id": "a645499b8285b",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hdVNyNzBDWFNGdjhxaUxGQkxqTEU5alhKcXpjOWRvWFJCSkdwb0lEUkdENHRoaFpnYVA0LW5kYWlSZ08tdzg1SzcxNktxc2FRTkE1bXdYVzc4WkZQWkZB?oc=5"
-    },
-    {
-     "at": 1796518428000,
-     "id": "a05c554981447",
-     "outlet": "الجريدة العقارية",
-     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNV2J1aFB5cGtBaDhhVENTdG5XMHI0aVlIX183ZGtxeHUybzlHU080WEt4OUdIQXNDYkJFOGU2ZVRsdG00VS1nN0gxZ2NYMmVRUE9GSVQ0R0R3U1lIYnlCTU5QZWZPbWlJUk9IQkI5ODRXU1U3MzdRVHplVlE3VTUxSGFtcG9hTlZwVDJxeDVfc1B5cGNfUE55N1pvZ2VSTjFZMU9YOElDVFdxMDBudTJqWUZpak9kei1PQi1qRFBueFNlZU5jU1pIb1Q1ZUpZXzZnTU1FM3NDTWNKMjZXSWh1ZTVIeDQ1LU5oQzh4Qzk2b2M1Rk1JSEpmVkhVaGtjOFVsSmozUlB1YUIzaE1fbzhxRV93MGp4ZFJ6aElaWDlKbXpaNXZyRUhUaUZlY3ZfenZ0OHI0Uk11WWZJc0htTEZQVFJxSVZJVEExV2pQS2ZhS0pOTVd2eF9nX1haMnRfcHFfNnEzREtLVE1Dck52MWhqYzdjSkFLbkZQS0RpZGxFRmF5aEFRTWY3Vnl4dWMzM3JNZkZYWDJRT1o2QzZreUJEMC1TYklRS3BlaFVTaEtjY0xhUXNIUGxRbG5JMUpEd2M?oc=5"
-    },
-    {
-     "at": 1796531880000,
-     "id": "a687ad709b6b7",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uMGRmZ3pKNTBKc0hqYUtkbWJPSGFteU5wVkVQWUxoRkwxMW1HWDZCd1YwbDVfcnRiMkpGcS01VHZJZUtKaUFFVmxEZWpobHJhUDZUcGF6NlN2eGpIRzd3?oc=5"
-    }
-   ],
-   "last_at": 1796531880000,
-   "outlets": [
-    "الجريدة العقارية",
-    "المصري اليوم"
-   ],
-   "title": "بعد انخفاضه رسميًا في 8 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم الأحد 6 ديسمبر 2026"
   },
   {
    "first_at": 1796504797000,
@@ -15128,31 +15236,6 @@
     "جريدة المال"
    ],
    "title": "مواعيد قطارات الإسكندرية اليوم الأحد 6 ديسمبر 2026"
-  },
-  {
-   "first_at": 1796466540000,
-   "id": "s4e60a2615c",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796466540000,
-     "id": "a1ae43d15511b",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQREI3Q25RTWFDTGNENWJqa3RzM2dOZFI2MEVCdEY0VVJkWTkyMHJUVFJGV2Y1YmVERTZHS1puYzFiUWF4SnNOOGV6V0R1Y1FDWWl2STVZNzZLa0dhbHFCMURvcnNEc1RqbUVkdF9hRnlRVWx5S05Tc25kTUtRaDBOWVlhRG9XM2R0M3ZMZFJ3c0t2dU1TQjV1RnlLMFRDLUp5RmlkMFkxUEVYUzRfaHduZkRWNFp0Q2o1cVp6YUhRZ1NCOE5WcUd6YlhDLXZhVFVTa3FGa29qcENJZ1pWVFFxWUd5LWl6SFp2S1JvUzVjbTFET0xpMVo4ZFJIMGVlNjhraHdEY1M3QmJ2Z2NkbWljXy1wRURCTXluSVhNUWhIMlAxZzdzbVpUMzdIVHBOaV9RX2wxcWZpUkFaSy1JTDVyUDRrUTBvcS1fZ0YxQ2s0ckM0NUF1YWZsLVZMNWhtd3NGTE1ncnhwZUtHNEIxWGRLcmpoSUttUW1wZUM4X3RGRXoxd1pmbmlhek5qc2cyUG9kSWxoRnMtWnFhZWgtOHRVS3k2ajE0c2ZwT2NBQkowaDR5UTNwMXNsbUNUSVc5MXNCWUhKMW12dFlZVTBCdWRvakRyRjRRTElpZk5aWmFtaUxWTWs5OHB2VFAyRUVjUXpkdk9OSjJlUWw4WVhHYnhlY2Q3U1JjVHNnZWJhTk5EZVROWndCYlVsREhOeFLSAaIEQVVfeXFMT2daZ3lXV0sxVkw5S0tXOGF0ai0tT3MxU0hpNlBraWRJb3QxemRWNm9LSWJHQnJQbGRja3dSSm02Y01rRlFoXzNGalZkem1hVGxoOC1heUpuUzBaT0JaZVItSzJYQ3BZZ0g5aHU3SThjMHdzTnZWcThsRzVMdVVHWTJUTVk5LUhFTlctNkpUX29PMmV2Si1qaGhtOVZldWpKaVJ1aHFGOTNuSnQ5R1A2Zk12UFJSX28ydE9QVWF1NjNiOUhxTXZyTEU0NDI5UVg5enE4aGpOd3ZVSGw3Z285Z05XS2FpQ0otYWNvY3QyQm52UGEyQms5aUtqZzdDblV4VElRNjFJajlDUXlIQkY1a1VsQjJkc2Y5SXRNaHVKUGpxazFMQUZnQ3NxaEUyOTNHSk1hV09mZ19tdzRUMkt5YmdhcXRNaGJTemZkMWFFbnFidXhYSGpyRWh6WUNJUV82TUJYTlg5UXA3dmYzOUFBSnlndXpVOU5aclZEQjB4b0g3RGVvd3hZUU5OaUdrWTZVYTdTUTlkb0EzaGxydm5Cb2dPR1pnc1JIWFF5U09KZWhMWmZMZFhPMndCNnlTOVpzQkNqQm9vT2hLV3M2MnBqTl9RMUpWa19DTlA5STV3WV9xcHl0RlRDZnE1b25leWpWbVpkTXhZOEtNY2hlNWoxSF9ZaFFuOGlYMkhGSkh6ZWRUT081TG05cUo3bi13a0JFUm1n?oc=5"
-    },
-    {
-     "at": 1796520720000,
-     "id": "a6c4f658369ff",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hTktCS01od19XZlZiX3NTWlF6d0xZRWI0UnRmaE5HeHRwcjR5cTdHQkNYMURIVVJVWVZ2cFY2QUVkS1puYTMzMEFyUTlyYVpUcmprOGliM3ZTQ0J1LVNj?oc=5"
-    }
-   ],
-   "last_at": 1796520720000,
-   "outlets": [
-    "Masrawy",
-    "المصري اليوم"
-   ],
-   "title": "التضامن تفتح باب التقديم لمبادرة الأم المثالية.. فما هي الشروط؟"
   },
   {
    "first_at": 1796381220000,
@@ -15484,31 +15567,6 @@
     "شبكة تواصل الإخبارية"
    ],
    "title": "محافظات مصرية تعطل الدراسة بسبب الأمطار.. والقاهرة توضح موقفها"
-  },
-  {
-   "first_at": 1796508000000,
-   "id": "s991e1a967c",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796508000000,
-     "id": "a49166ce61dcd",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNR3FwMFpEdlJfM1JIbVJleHhBTzRXWXJWMWFsN2FUc2xWUGtIOXptTVVsNlVQQ0RtYm9qZXRkU1dmcVFZeklhLXpxRU11eXZNMVlFeW9Wa2ljdEtGdUpEOEhGZk1sbnc5R1J4ZVlrN2pRVGg0NHVtUXFPUEp1VDJ4NW1kUndrTE9HdGp2bnVWblU3SmV1OUlOSVZNdGVsRVNVYmZMRjVtdk9FN09ibUFGS1VKdXFzQ0g2aDZwUHU2ejRSNGVFdm1DcUMwWkU5RXJXNG1GNzMzSDFWcE80dzNfMTU3YXlydk5pXzMwdXVBQ2x0TFg3eGNwUTlVYmN3OF9vT2RUY0NOd2ticlRqMFFEWUwyNlhjcW1FajBsMDlUOWlHX01PRkFOR0tNUXg2MHFnMTI4dXN2aVJveGJMUE1HRm10V3AtRnNZRU5TdXlEdFY0WURUR1d4aVdpUnExRURfam1CN0tWSlJ2dVJDOTlvakNPemhGc1JRc0pSZkRpTFJpWVNwVEFyamZKLTFPd3M0c0dPdlNyZTBrMmNZd0hOTC1VNE9aNFY2V1VqbC1SRmRCRXht?oc=5"
-    },
-    {
-     "at": 1796514219000,
-     "id": "aa62c63069c96",
-     "outlet": "www.dostor.org",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5RTlROSk1aMjZWYnR2eFJZUU5YM3U1Rm1BMWZBbHRQeEVTNVIzS1I2cHZ1NnQ1blp2Q2h4OTVhNnIyVUVl?oc=5"
-    }
-   ],
-   "last_at": 1796514219000,
-   "outlets": [
-    "www.dostor.org",
-    "اليوم السابع"
-   ],
-   "title": "حالة الطقس اليوم الأحد 6 ديسمبر 2026.. أمطار غزيرة ورعدية وانخفاض بالحرارة"
   },
   {
    "first_at": 1796511623000,
@@ -18996,31 +19054,6 @@
     "جريدة المال"
    ],
    "title": "“العمل”: 60.4 مليون جنيه إجمالي مساهمات صندوق الخدمات الاجتماعية"
-  },
-  {
-   "first_at": 1796473801000,
-   "id": "s3a9dc7379e",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796473801000,
-     "id": "a4f4a37765a8f",
-     "outlet": "الجزيرة (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=VYk6Coaxa7I"
-    },
-    {
-     "at": 1796478060000,
-     "id": "aec71543c4a1b",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qZ3J0OG9KblJwLVA0WmVoODV1S3Q1TFFoVEJtMWpsTWVaTGg0QkVfQmpqel90TUJYZ3htbFVYX2dxUExpeGQ2ZmVISEQtbkNlVzBmcXBB?oc=5"
-    }
-   ],
-   "last_at": 1796478060000,
-   "outlets": [
-    "الجزيرة (يوتيوب)",
-    "بوابة الأهرام"
-   ],
-   "title": "اليمن.. غارات جوية تستهدف تجمعات للحوثيين في محافظة أبين"
   }
  ]
 }
