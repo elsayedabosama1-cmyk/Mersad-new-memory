@@ -1,5 +1,5 @@
 {
- "items_considered": 14369,
+ "items_considered": 14385,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -447,7 +447,7 @@
   {
    "first_at": 1796528587000,
    "id": "s1f403aec48",
-   "independent_outlets": 15,
+   "independent_outlets": 16,
    "items": [
     {
      "at": 1796528587000,
@@ -622,9 +622,15 @@
      "id": "a12d6c7bb436f",
      "outlet": "المصري اليوم",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQjlqYzR6c2JKbmp5aWN4SzVXcjdPZ1JjVDdybVVja2ZOV05rLXl2T1FkckpXUFFKdE5GNTdMVVdBYWxHajhKZlliZkZOS09fSmlacUQteDZKaVdSSDN3?oc=5"
+    },
+    {
+     "at": 1796583600000,
+     "id": "a2af0ddf5445c",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeTB4UUxyNnRPZ1NseV8xYmtiRHRYRlBSc29ObFBoeTBaQTVWX1A4X2daWVp3ZlVNOGdFamZiQXUzUUw3RWFZWGswS1JsNURxcy1nclQyTkFsZDBWSF9oYThzVVc3MnVjTTBQZVZmWVU4cUk2V3VUenFMbXFBUjlIWllVMEwwRFBxLWtVck9wVDhOUFZYNXQzWFpyNUh2a0RrR2djVF9PNW9tZVNCS24wYXd2cjA5Zm04ZmhNTTBuTHNqMTJxaVVXNEpfZnVrZXB3OWtJWEU3bWJrcnZBOFJuRnVDU2ttamNBR1JGdjY2Y1FIM2RaMXRyNW5xc1R0TkxnVHJva0txU0tTWFhIM2k0Yks4MUdZNDNHVGZjZXBHQjVfWXUyZ1JOYlZlTDI4SEsyX1ZsTHpnMjdoZEdKbXY2ejYxQVFjNWNVVkM2LW1RVGx4aEZ3Wnc5OXZsSUFLVUJ4S19JMlYweTkzS2FmdzRtQ1FGUGTSAe8CQVVfeXFMTXBvNm1pcXpGQW5JMVBWRURJd3VZQklxeWNTaFNLTEsxMEZQampEekVnSi1JVWhBUmlraEJyWGJjT21JUWFUb1prQk8wNDhDWnRVSmJCenpKTS0tYmtLaE0tZU85WUlpT2xGOGl5ZUVBampIZm9CSFJIM0JKVlVqUjdieG91eTU1Ykc3SlJMdWZZSi1jZ21mYndUTVFFeXdrY0ZybkpnazZacEdrVXU0NFh4RGJtSXVVb0lEdUM3YnRMb1ZjMXlyQkFNOHVXQWRZY0o4b0VlNGFZMk03UmF4RHV5V0Zza01Fd2wxbFA0TTJQdkNkdG92UFluUG9wblQ2dXhfcXlOd0JrUFBGVlYtWGY5dTNWWEwxa3hweGFOMkx1WTA1dFNQN29pVTJMeHVFZnpneG1LNHJObnRIN1FaejVLQWdwXy1uSjRoc0E2NW5FbEtkTW1zeDRqSGFQaE5oZmJNTlIzMktPYUY1eFZzVQ?oc=5"
     }
    ],
-   "last_at": 1796581140000,
+   "last_at": 1796583600000,
    "outlets": [
     "Masrawy",
     "https://www.youlyou.com/",
@@ -633,6 +639,7 @@
     "العين الإخبارية",
     "المصري اليوم",
     "الوطن",
+    "اليوم السابع",
     "بنكي",
     "بوابة الأهرام",
     "جريدة البورصة",
@@ -10320,6 +10327,44 @@
    "title": "افتتاح أسبوع البحث والابتكار المصري الأوروبي 2026 بمشاركة 3 وزراء وسفراء الاتحاد الأوروبي"
   },
   {
+   "first_at": 1796516177000,
+   "id": "se3401890ff",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1796516177000,
+     "id": "a7f970a3ef3d2",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5349546"
+    },
+    {
+     "at": 1796517780000,
+     "id": "adc9807ca092b",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdHB3aTNQUm01MXVpdEpRWkxrbkFlNUNCSXUwcURMeFlGdUh2dk9rcVIzNVV2Y1hzTmJCM3hWZklfdjBhLThycFRyQVNXbmFGYS1uSGRn?oc=5"
+    },
+    {
+     "at": 1796523038000,
+     "id": "a91dfe955e0de",
+     "outlet": "إكسترا نيوز (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=mfzJAqtZMrk"
+    },
+    {
+     "at": 1796576658000,
+     "id": "a0137f37c98ec",
+     "outlet": "الشرق الأوسط",
+     "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxOWDFQVExHU1lDaEFRcTg4SUNxNkRNdnZnR0YzczJ5aUsxMnRteEhDbFlVcWlQdkREaFJ1MGJWandvNFJiU1FLUE9aRjRLb0VROU5tYUhLaHVFaDJidVNFWi1mSmV2VTZLWWFkbk43UWRBZHlDOUNrbXRTQ1F2ejhZRU5vcF9YZEFQOEd6OGNia0NIYnRLcTlvQVFnUzR0QkhQX1ZrUmVjZzhBN0RRcG1tLVlUZUNWcElqakRnTWlzSi16QmlwYzZheFg2TnpNbkNqVkJxM2tEYktlSHBkc2xPdjRZTEVvUElqeDFmTzZCZjBaWnhQZWZCV3R5ZU9jNl9wNG04WXdqRThzUmN4bnFjT3RMWHZzZlJodFZFdm9mQ3ptak1BTHRkNzRsamphMDhUU1Myb1QwemdoTjUyU05mUzU2RXJuWTRZMUdFb1R0eGxkWG1Nc1RRXzB3N3A1MUduSzc5MlI2VjFhVzhBbkh2ZWFMNTVZTWdoMFpWbDBYN1JJbnoxOEFaYTlvNlNja0g3VHA2b1hnUTduZ051Z19ucUgtTXlhMVp2cnNBaEFmUXBHOUR0NHpYMEFuM1ZxMDYzcHR2c3d0b3F2TXZQbF9RQUN2NUtIek9UYTRrMUU4aHh0WFNhZWF1enkwYjVsbVc0TDdaUy13cVF1Y01BTm1xNjVGbW1pX0RzbERKQk52MTVabHFteEM2UFVxSUxPVzhkYVdkNzF3bFZwbUlxelhUUjZEVHBBM25rVDNzTHdETjNDdno2NS1hUE4taGVmMkl6b2Q5VnhfQ3RrVkJfY0NqMHF6djZKZVhuQ0YxMFN6bERUbzVmMHBEOVRnVTA3cW02UDVtRVZBMmFma09JV1lPQVBXaw?oc=5"
+    }
+   ],
+   "last_at": 1796576658000,
+   "outlets": [
+    "إكسترا نيوز (يوتيوب)",
+    "الشرق الأوسط",
+    "بوابة الأهرام"
+   ],
+   "title": "واشنطن تحقق في احتمال ضلوع «نيران صديقة» في سقوط مقاتلة «إف-16» قرب إيران"
+  },
+  {
    "first_at": 1796451868000,
    "id": "s953a1708fd",
    "independent_outlets": 3,
@@ -11147,6 +11192,12 @@
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%87%D9%84%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85"
     },
     {
+     "at": 1796553863000,
+     "id": "a50066b33dd36",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPYlZTSjRJZjN2WDFQOTNsb0IxLTJwM2hoWGJDdUl2NFN2a1FORzFKaVZVOTYtM0JxeWQ0T2RWaXdEVWpDSlpIbHQ4VllEQWw0eUZuYkZRaGFkdnBrdmRPSUI4eDFkRUtkb2RtVTBYRGRNdVNHbFAzcU1OUHhSOUJCNFlydFJvbVV0Uk5qYjU3VF9YZkl2NlhhbDEwMHRqb2pJckFJQUt0VURXOVBFOURWSjhGRlZTLVBDQXhTUmkwT0NHNW1KQUtGWjh0SDd5RV9MalhZNExpelpRc0tfZXc1UDVGUmNIektuOWJsSk9BYlR1RHNUcDBuTU9wYVJORXZ1SWUxTERjUURrelZXbkV3bkxVZFVIeVh6OW5GZVEwN1F1ek5vNmFGY1ZfUE01aVNXQUVsWk9Eal93NjFzanFRSXFHT1NtdXNLM2xLV2M3d09uWW9Zc0p2eTV0YW03dHo3aUFDUlJFUXk0RWlNVTZaMlBmMlY3Sm83MDV6RmFGUGJSamV5RXFFeENMeGhsS25iRVlHVDVobUh2aEpYVlI3a3haMHA2Y0dYMmxnLWtYONIBtANBVV95cUxPZWppZk84TjFobExxaTlwNWJvZy1RNXFxMG15WjhYY3lRbjJ1MXdLTXVUTTFDNHlFR2VORV9ITVlfNmVodG5jemdIZHF5ZXYyeV8xcEpiSnJ5VHppMnVfZXd5N1N0MlF1NklBc21ORjVRc3NrVmZDVU80czRseW9qR0MxbkVGZS1QX0ZoT3N3endoSEdVWDNldkJKY2tPRVVqbFZlaTZDNWVuODlIWTdEOXpUWE9iOXJWajBnVHItRXEwM2tlV2E0Q0JPR2t1QkhNQkhsTUpibk9KczhoMnpDcGdBQ0ZLakFxZ3VPZ1FuMHNoTkJqQ25zMGl1V0w2eUFQVExPZDIyZEdqUDJodGdNSVgySG81ay1MVVRzQ09NbThDcm9ocjlZRzNqZHhhM0h4MEtiQ0lvU3VwRUNIdmtpU2hGQ2xLOGRtbDh4dEdzUlE2bWljdU56Yk1GRUlORlpFRVpDM3pIM21rUUFZVFNmVGJpU002dkdqYjlfXzQyZFoxLVA1ekp5SW15Q3gtZXNIZ0pzS2NKZXYzR3dUWHhvXzZCM3M0NUpqYV9zRGZLZzFJNnNK?oc=5"
+    },
+    {
      "at": 1796555374000,
      "id": "a70565e943b51",
      "outlet": "سكاي نيوز عربية",
@@ -11740,38 +11791,6 @@
     "العربية"
    ],
    "title": "رويترز: الصين تختبر سلاحا فضائيا لاعتراض صاروخ أطلق من الأرض"
-  },
-  {
-   "first_at": 1796516177000,
-   "id": "se3401890ff",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796516177000,
-     "id": "a7f970a3ef3d2",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5349546"
-    },
-    {
-     "at": 1796517780000,
-     "id": "adc9807ca092b",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdHB3aTNQUm01MXVpdEpRWkxrbkFlNUNCSXUwcURMeFlGdUh2dk9rcVIzNVV2Y1hzTmJCM3hWZklfdjBhLThycFRyQVNXbmFGYS1uSGRn?oc=5"
-    },
-    {
-     "at": 1796523038000,
-     "id": "a91dfe955e0de",
-     "outlet": "إكسترا نيوز (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=mfzJAqtZMrk"
-    }
-   ],
-   "last_at": 1796523038000,
-   "outlets": [
-    "إكسترا نيوز (يوتيوب)",
-    "الشرق الأوسط",
-    "بوابة الأهرام"
-   ],
-   "title": "واشنطن تحقق في احتمال ضلوع «نيران صديقة» في سقوط مقاتلة «إف-16» قرب إيران"
   },
   {
    "first_at": 1796500583000,
@@ -18738,6 +18757,31 @@
    "title": "خلال لقائه الدورى بأعضاء البرلمان.. محافظ المنيا يؤكد على مواصلة الجهود وتذليل العقبات"
   },
   {
+   "first_at": 1796568859000,
+   "id": "s3810d74c57",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796568859000,
+     "id": "a3fb7e53a4954",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DRWxoRjlMQ3Vmd1IwbnZWU2RmUjZsQ1VYSzFweXdpMjgzdFhfVHJ2RmJVaGVjRU5KcHIyS01kRl95SUoyakRtaDhJTWtlMzBlWG1YWmRFa0JRdzFu?oc=5"
+    },
+    {
+     "at": 1796579880000,
+     "id": "ac7b72ed07d28",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ySWdVSmw1VGMwV2ZfMzRUbjg0SHNOZk44NWlFNlFGWWNHNU1sQW50akYxWkZKb3BuWnItZEJNdER0d2RrOXpuZlQtTUJMYjhFR2lEZWV4Q29MNnpoLTRj?oc=5"
+    }
+   ],
+   "last_at": 1796579880000,
+   "outlets": [
+    "المصري اليوم",
+    "الوطن"
+   ],
+   "title": "بالقوة الضاربة.. تشكيل بيراميدز أمام حوريا كوناكري في دوري أبطال إفريقيا"
+  },
+  {
    "first_at": 1796462885000,
    "id": "s5bb519570b",
    "independent_outlets": 2,
@@ -19084,6 +19128,12 @@
      "id": "a4283e8dfb330",
      "outlet": "FilGoal",
      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNRllJcU1MZXMxWVA5eXB0ekoycGJYQjJPOVYzblA2NzRWbVJUeFBvOWJxdmxLSDhSLTVJdXNDOVhmc0lkQVFGRy1SUkN2VGdjVkZseGdweTVJajRpOUVDdExNM29halplQUhRVzBreER1T2VMQW1EME1QLU5pRG9TcHJIdm5pSzVWQjM0Z2ZfVDQ4eVFaMXVoVjFkRGo5Umg5a1ZCMlZLZ3V1NW5DcXp1VjBPQjNUOS1nZFg1TFZQWFpNZWhxRHpLdWNEQmpwZHg0Mm1pX204ZnIyeG91Z3dCdFJQRFV4OU1rRTRKb0tWTW1MX0pOV1JkSWdMRXhRTmlfX3d3RXZNRmpBRk5qLThmdkZNTEQ4b21fLVEtSGt5dzBFcFFsbW14TFNJUkxxUVFDRFJQc2VvYzA2SE03WnpkekFnV2tfcGVIckFXakx6VWQ2blBWc09UcVc1SkFFN3JESlVMRl9BeGw5amkwMHNGVFg2cnVMZ9IB-wJBVV95cUxNcXNQQjhEUDlTX3pVdWh2bXdBbWdjVkVCcnQyZEZWUGNQdUkwYk9iQWYtWEtydFV3cGRvMktGOUNaSnlGbjk4VEd2dTg0eTI1QVpZTnk1Yi1Gb0s4RmVjemhzT2RzYkpZTlFpY29hdHlwcm9iOHNZYXhxRUxfUWJYNG11aFEtTUhBbVdnMFU0WTNEQ0pZOXI0REVCYTJibWoxRnVmaWpOOTJQdUdZd21WNGJVWElEQWVJckpoaGtHZTZTS3Q4eEU0Z1IyYVhCNTM5X1BDZ3Jrd3BPc19XVkU3QkNTaUhiVG9KUmV1RnRmN1RVNERGT3F0T2F0Q1VfN1BBQUYwUTZoOFpVM1JGOVVlcjJfY3lhVjNETHNPS3g5UFRRRXNWZGVKVkMzSmd2WVcxdV93bmx6LTRRNEVLbHozN0xNLVgtN1dXMFN4c3dHQVN4U1BWLVVoeGRSdjlXRm5HTTBEM25BcVJMdGJ1SHo5NkM1SklSOUprQkdJ?oc=5"
+    },
+    {
+     "at": 1796572740000,
+     "id": "a1057d7caa37b",
+     "outlet": "FilGoal",
+     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNRllJcU1MZXMxWVA5eXB0ekoycGJYQjJPOVYzblA2NzRWbVJUeFBvOWJxdmxLSDhSLTVJdXNDOVhmc0lkQVFGRy1SUkN2VGdjVkZseGdweTVJajRpOUVDdExNM29halplQUhRVzBreER1T2VMQW1EME1QLU5pRG9TcHJIdm5pSzVWQjM0Z2ZfVDQ4eVFaMXVoVjFkRGo5Umg5a1ZCMlZLZ3V1NW5DcXp1VjBPQjNUOS1nZFg1TFZQWFpNZWhxRHpLdWNEQmpwZHg0Mm1pX204ZnIyeG91Z3dCdFJQRFV4OU1rRTRKb0tWTW1MX0pOV1JkSWdMRXhRTmlfX3d3RXZNRmpBRk5qLThmdkZNTEQ4b21fLVEtSGt5dzBFcFFsbW14TFNJUkxxUVFDRFJQc2VvYzA2SE03WnpkekFnV2tfcGVIckFXakx6VWQ2blBWc09UcVc1SkFFN3JESlVMRl9BeGw5amkwMHNGVFg2cnVMZw?oc=5"
     }
    ],
    "last_at": 1796572740000,
@@ -20615,31 +20665,6 @@
     "BBC عربي"
    ],
    "title": "\"الولايات المتحدة ترى ما لا تراه بريطانيا: الاتحاد الأوروبي يحتضر\" - التليغراف"
-  },
-  {
-   "first_at": 1796554827000,
-   "id": "s4c5f854841",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796554827000,
-     "id": "a044f180281e4",
-     "outlet": "تليجراف مصر",
-     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNmVRVU1yQU9ZSm9YT3N2ZjNPbXBla1MtTmtpdS1XVm1VR1JtVUNsSXlZMUlTX1VmME1aUlZuQnR5djhMckM3dzB6M1h2dTA1RDNrUGRGeFZ6a1pPalRZdEhZRjA0UmliZ2dpRWV6Uzl0UkVzMmlOeUdFR3ZoaFBqc2FNblpQVm5CalBVczUwRW5ocGZ6YVNLRHo5WG5ka1NhUWpBeGE4QUZ6TnRfSC1DVU1kcnQ2R1dLY3pkdWppaWFpZHVORzJHNEdscDVCd0o2MGhrVEh4dGd6Q0JFSHAxS3N1bHRGMUdqSnAydVozbkdlTjA1SEZHbXNkTUVMOGhxelh6OXptVGJtZDJ5YTk5OUtOSVUxZEljckFMejFNazhOay1obXNUczJNeVViTEd0U3d5M2RncVpiRlBrSU5VVE5aUQ?oc=5"
-    },
-    {
-     "at": 1796559420000,
-     "id": "aec6c9a680e92",
-     "outlet": "نمبر1 نيوز",
-     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNRWZiU3hrOUhodU1VM3Zqa2hpZFpSYXpOWjBwR096SVROR0dnUlBwYW8tU2lNUTNqd2JtSGVCekZzVzQ0X2RjVHJWUF84N2FzUk4wMEFsWVdtUHZhLW1wTEUwNW9OQThjQ2c1RE5ScndONUNLU2ZTamZzbjF4U1QtX2UwWWxtOU5MZG8tanhBUkNyWGd5RFdGSE83SHU4b1ppMG1sT2lEQWRRcW5GUzBuTWJ4Y3pOZXRza2xVdFNIVnZ2X0JZaDBJNk9hbUE1YXZvNzlHbTN0X3FWNkRHQ192YzNtblBvUkRfaUdHa0RTczlPYmY3TU9Rd0tBQnh1RVVtR19CZGY3S0ljak9fQmltTUQ4MXNEOHlyS3B2WVJWUGRxWC0xRG9FOHBTMmFBNWREekVHekF4STN2ZGhmVGFNTmgwV0hvLVVhYUVHWWlxeklkLUFxaUN1WVFjaTBUS0luU1lxdVEzWlBDNThtM1pDbzkyVVpyS1E2alFPSm9jdkp2TjFPcGowVmtPZFVoa0hyZ2JrNUg2VDgzd2VDSVRtLXNkdzdRQk9iWkozVlRSbDFGdUU0Vmc?oc=5"
-    }
-   ],
-   "last_at": 1796559420000,
-   "outlets": [
-    "تليجراف مصر",
-    "نمبر1 نيوز"
-   ],
-   "title": "3 أفلام من مصر والعالم.. \"ميدفست\" يحتفي بالسينما في أسبوع الجونة للصورة"
   }
  ]
 }
