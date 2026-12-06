@@ -1,5 +1,5 @@
 {
- "items_considered": 14401,
+ "items_considered": 14419,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -18570,6 +18570,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1796567860000,
+   "id": "scc61d4d261",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1796567860000,
+     "id": "ae65cf408df63",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNZTAtcU5wT21UR3loa2NaTWlZWHZTNGVtcDBZMmU3MVBaZ2xqVWFRVWg0WEg5WGw5TjU5anQ2TFFnaV9Sd2oyM0tCbkRhbTQtOXdTS1lGLXFmSlRzcTNLM0FoQ1dFTERJLTBNNjJnc3hyVDUyeDRvTzhQU1ZQMzhhekRxZ2hsYWhmUkY5V083OTVjbWx5SC1lTDQzTVktcmZ2VzkyUWVTSXFxN281bWRnMzg3WTZMbWw2MWxVYnh2RXE4Z0NUc1ZjNTRrVDFJRTFJWUpRdkdwRHRzRE1mdm13a1ItVU5abFRpQmp6TE1GMUItb29tdFIwMGpNd2Fla2lFTkVSaHNnRlo5Rk01ckhFUkpVcWtjTHVvb04zYmpWU2hzQ1Uzc3dXbXItZG9RWWV3TmhZcW9nR0QydWRYUTdfVFd6TGlfZ2dieVY4c1RBQWJmUWpEUTA0d2hpeVNPUFBNbllsVmxCUGxNZGlwZVZDVm1Ia0M4NzhGSXhaUW5oRFAxTVUwd3FTSWI5NWxPUQ?oc=5"
+    },
+    {
+     "at": 1796588073000,
+     "id": "ae8d8356df776",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5349836"
+    }
+   ],
+   "last_at": 1796588073000,
+   "outlets": [
+    "الشرق الأوسط",
+    "جريدة المال"
+   ],
+   "title": "إيران تبدأ إصدار تراخيص قيادة الدراجات النارية للنساء بعد تأخر استمر سنوات"
+  },
+  {
    "first_at": 1796581800000,
    "id": "se3970784b6",
    "independent_outlets": 2,
@@ -20204,6 +20229,12 @@
      "url": "https://www.skynewsarabia.com/varieties/1909294-%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%84-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B2%D9%88%D8%AC%D8%A9-%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF"
     },
     {
+     "at": 1796551830000,
+     "id": "a08a4829d83f7",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPQUJkMHJ3QlZqNkFNZHo5YldETTh0OXRJMjFOcjM0WWFHeWozakp0aEd1Mi05aUxGTEV3V21zaklzb0JqN2hpeUZZQ1dlaWJGYWZaNG9jODQyMWlDRm9nVk5oWTJsZG9wRzE4Nm8wS2Ytb3BpRzV6S1VwMmI0TWxHQjRXODlRSDNOVG9uRWFUM2dKWTUtS3phNkRWdmhucE9XczRpLXR4OUx0OC1DeU4xT1dSMl9GLU1XcGdwdXNtQk9OVmxMNGg3TGpkYXhKVWJGT1RfelBNcVZYWjhINGtIbTJnT21YV1kyODJmNEVGdE1Odm51MW1BN1hZLUtUc2E5SEo1OVFMQW41Q2hIYW4xUGlyeTdUQ3hST2ExeG5wVzhWWVp1Nk9VMGJiSkMyeDZ3d3ZmX2w5UFMtOVpvSjZSVXlzX1pkWXktblpmWkU3V2UtaHRZV0s3MTlHU3NUMndNSy1EZjdrY0cyMUtaY2NjaHJmNTdzWXI0VmtqbWRsRjVFMDRYMUc1OG0wZ2FTelJKQldnbzFxZUtPWnRuRndaNW00bmp0X0hya05TYjln0gGzA0FVX3lxTFBPZ3BjV3RHeFEybGMtNGNWMFEyaWEyNV9fTTlSekVwMGp0eWZpZU54SzBPYTMtR1h3SVFaSndQUUl0ODdDUkZpRjY0bS0tTHR4Sk5TNzBnOTFHNEl5ZkFPNWc1dWJYdG04dE9yd1Z2QmdVYjNCLWRMTE9rSEhrUE1rb1FteFhvLTcwa2hGNF9YWE56SjZkME8wYlZWcFhablZJbk5mMC11Um1VTHUycXpRSDZPTGcxT3lQNXBpRUtIOUE4UjVNcHlTaDRuVXdtZlRXR000YkNDRU41cG9lU1E5UE80SGxMXzlHOWxkSWxWVW5ici1RTS1aTlI5UXBJZW9kbUs3MWF3SVJkVHdyeFdCTF9pbldlUURhWWZiaTdreHk1eWpUeXdQWE9ZZDV0LTRXQ1dpX2gwMElQSnE3UmdXaW05eEJ3aEllYlJtZ3pjdzlzckwzTjFjajZkb0FkZzRISm1fU2VvVzNIWjZMS2IzeDB4Z2laeFRxUjcwb3lYUmJLbUZIS0R6Nmd3RW5Od2FLRlhNSDZfWmZrRU9KRXVqZm5uTkwxU2RlVldONFB0RHpLUQ?oc=5"
+    },
+    {
      "at": 1796564724000,
      "id": "a0701190cf834",
      "outlet": "Masrawy",
@@ -20653,31 +20684,6 @@
     "بوابة الأهرام"
    ],
    "title": "اضطراب الملاحة.. سرعة الرياح 40 كم في الساعة وارتفاع الأمواج 3 أمتار - صوت الأمة"
-  },
-  {
-   "first_at": 1796551969000,
-   "id": "se9486a6f16",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796551969000,
-     "id": "a5b40d935ef4d",
-     "outlet": "بوابة أخبار اليوم الإلكترونية",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNV1cyY2dacFVMampJNGFFY2hmUWJOQnVzekw0dGF1azBoNl9LckozV1Q3Ml9mcHhyUms0Sk1KM2xFNVhycDNNdjBZbTh4NXEyNHg1cEVITzNScW1MTzJrWkVURTdlWTVQMjcxSHFtd2xQbHRsT2pmX2g5eVdDVWlrTU1PckM5LW1lV1lLX0t5Q3JVZTJiQWotY2dCWU1ZNFVjVXRfVmpDNk9DQXRTSlVvN19fSG5MZWd1amZrejZOcHgtUjV2UVN4YW5nV3Z6ZW00S3BUeVBHeDJDMnpnZVVyX2Z2bGJSQk9nZm9EMTdsdzc2OWZnR0oxc012MnRrM3daOG1wbkJPTE9yQThsZkxyUkdfUjVxblZUZlZuM1I0ZmppNmdCNHh3b1hGcHRwRmRQZGNpWkQ0S3h0blhnUHBBckZ3WU1lVVVtUjdkbUg2N3JBYUk0cDNfUVN1Q011aTNKSWgtRkh0WmNrR0VubzRLdE9zcnBPNms?oc=5"
-    },
-    {
-     "at": 1796560080000,
-     "id": "aba9b992bff1c",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MUpiSmo3b1hNeC02Y1diWjIzWjhkOUItcEtPZWpwU3ZIVmVERnFqbDJsQkQxLTdlRW9yTXRkcHdJM0tXX1paMGNHbzdCcmc2bjQzTWNB?oc=5"
-    }
-   ],
-   "last_at": 1796560080000,
-   "outlets": [
-    "بوابة أخبار اليوم الإلكترونية",
-    "بوابة الأهرام"
-   ],
-   "title": "الصين تدعم تعزيز التمثيل الأفريقي بمجلس الأمن وتدعو لبحث نظام المقاعد الإقليمية بالتناوب"
   }
  ]
 }
