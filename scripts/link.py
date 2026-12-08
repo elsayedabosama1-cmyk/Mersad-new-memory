@@ -29,6 +29,18 @@ def tokens(norm):
     return out
 
 
+def prepare(r):
+    """يحسب الحقول المشتقة اللي التجميع بيعتمد عليها: التطبيع والكلمات وعلامات التاريخ.
+
+    أي عنصر بيوصل لـ similar() لازم يعدي من هنا، سواء جه من الملفات أو من اختبار،
+    عشان مفيش عنصر يوصل من غير '_dm' (ده اللي كان بيوقف الاختبارات والتشغيل).
+    """
+    r['_norm'] = g.norm_title(r['title'])
+    r['_tok'] = tokens(r['_norm'])
+    r['_dm'] = date_marks(r['_norm'])
+    return r
+
+
 def load_items():
     items = []
     d = g.ITEMS
@@ -36,11 +48,7 @@ def load_items():
         if f.endswith('.jsonl'):
             for line in open(os.path.join(d, f), encoding='utf-8'):
                 if line.strip():
-                    r = json.loads(line)
-                    r['_norm'] = g.norm_title(r['title'])
-                    r['_tok'] = tokens(r['_norm'])
-                    r['_dm'] = date_marks(r['_norm'])
-                    items.append(r)
+                    items.append(prepare(json.loads(line)))
     items.sort(key=lambda x: x['published_at'])
     return items
 

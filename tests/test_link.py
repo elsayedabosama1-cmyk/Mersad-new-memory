@@ -6,8 +6,9 @@ NOW = int(time.time() * 1000)
 
 
 def it(i, title, outlet, at=NOW):
-    return {'id': f'i{i}', 'title': title, 'outlet': outlet, 'published_at': at, 'first_seen': NOW, 'schema': 1,
-            '_tok': link.tokens(g.norm_title(title))}
+    # بنجهّز العنصر بنفس دالة الإنتاج، مش بإيدينا، عشان الاختبار يختبر الكود الحقيقي
+    return link.prepare({'id': f'i{i}', 'title': title, 'outlet': outlet, 'published_at': at,
+                         'first_seen': NOW, 'schema': 1})
 
 
 class L(unittest.TestCase):
