@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """يسحب أخبار مرصد العامة (نسخة قراءة فقط) ويحفظها في الذاكرة عبر البوابة."""
-import json, os, sys, time, urllib.request, re
+import hashlib, json, os, sys, time, urllib.request, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gateway as g
 
@@ -18,6 +18,35 @@ def fetch(name):
             if i == 2:
                 raise SystemExit(f'fetch failed {name}: {e}')
             time.sleep(3 * (i + 1))
+
+
+def fetch_optional(name):
+    """ملف اختياري: لو مش موجود (404) نرجّع None بدل ما نفشل التشغيل.
+
+    mirsad شال data/sources.json و data/sources_status.json يوم 2026-12-09،
+    فالسكربت لازم يشتغل من غيرهم بدل ما يقع كل تشغيل.
+    """
+    try:
+        req = urllib.request.Request(BASE + name + '?t=' + str(int(time.time())), headers=UA)
+        with urllib.request.urlopen(req, timeout=45) as r:
+            return json.loads(r.read().decode('utf-8'))
+    except Exception:
+        return None
+
+
+def sources_from_items(items):
+    """سجل مصادر مشتق من أخبار مرصد نفسها (src/cat) لما sources.json مش منشور."""
+    out, seen = [], set()
+    for it in items:
+        name = (it.get('src') or '').strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        out.append({
+            'id': 'src-' + hashlib.sha1(name.encode('utf-8')).hexdigest()[:10],
+            'name': name, 'cat': it.get('cat') or '', 'mode': 'auto', 'active': True,
+        })
+    return out
 
 
 def has_summary(body):
@@ -43,11 +72,9 @@ def main():
     items = news.get('news', [])
     if not isinstance(items, list) or not items:
         raise SystemExit('news.json has no items, refusing to write')
-    srcs = fetch('sources.json').get('sources', [])
-    try:
-        status = fetch('sources_status.json')
-    except SystemExit:
-        status = {}
+    srcs_doc = fetch_optional('sources.json')
+    srcs = (srcs_doc or {}).get('sources') or sources_from_items(items)
+    status = fetch_optional('sources_status.json') or {}
     recs = [to_record(i, now_ms) for i in items]
     before = len(g.known_ids())
     added, dups, rejects = g.write_items(recs)
