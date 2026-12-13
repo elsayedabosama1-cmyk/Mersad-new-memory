@@ -29,9 +29,19 @@ jobs:
           attempt=1
           while [ "$attempt" -le 3 ]; do
             echo "push attempt $attempt"
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || echo "pull --rebase reported an issue (attempt $attempt)"
-            if git push; then echo "pushed on attempt $attempt"; exit 0; fi
-            echo "push rejected on attempt $attempt"
+            if git push origin HEAD:main; then echo "pushed on attempt $attempt"; exit 0; fi
+            echo "push rejected on attempt $attempt - taking this run's memory content on top of origin/main"
+            git rebase --abort >/dev/null 2>&1 || true
+            if ! git fetch origin main; then
+              echo "fetch of origin/main failed on attempt $attempt"
+              sleep 10
+              attempt=$((attempt + 1))
+              continue
+            fi
+            git reset origin/main
+            git add memory
+            if git diff --cached --quiet; then echo "origin/main already has this memory state"; exit 0; fi
+            git commit -m "Memory update [skip ci]"
             sleep 10
             attempt=$((attempt + 1))
           done
