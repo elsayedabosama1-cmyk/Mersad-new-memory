@@ -1,5 +1,5 @@
 {
- "items_considered": 17675,
+ "items_considered": 17704,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20426,6 +20426,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797346091000,
+   "id": "s5b934aecc9",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797346091000,
+     "id": "a599f86ada3fb",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261215-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AC%D8%A7%D8%B9%D8%A9-%D8%AD%D8%B1%D8%A8-%D9%82%D9%8A%D9%88%D8%AF-%D8%B3%D9%81%D8%B1-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B1%D8%AA%D9%83%D8%A7%D8%A8-%D9%81%D8%B8%D8%A7%D8%A6%D8%B9"
+    },
+    {
+     "at": 1797372935000,
+     "id": "ac2a41d345545",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/15/south-sudan-britain-sanctions-johnson-olony-salva-kiir-elections-atrocities"
+    }
+   ],
+   "last_at": 1797372935000,
+   "outlets": [
+    "فرانس 24",
+    "يورونيوز عربي"
+   ],
+   "title": "بريطانيا تفرض عقوبات على أربعة أشخاص يشتبه في تورطهم بارتكاب فظائع جنوب السودان"
+  },
+  {
    "first_at": 1797366300000,
    "id": "s2e8ce01692",
    "independent_outlets": 2,
@@ -20449,6 +20474,56 @@
     "بوابة الشروق"
    ],
    "title": "البابا تواضروس الثاني يستقبل وفد «كايسيد» للحوار بين الأديان"
+  },
+  {
+   "first_at": 1797371340000,
+   "id": "s8fe6d3e41d",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797371340000,
+     "id": "a6c70c0662ea7",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxNNzViRVNzN0Z2dzNXYmw2c0QyZVVMeXI0SkQ4MVlkeEpEWmt1TXhSbWVLeFdyQld4NVpTTUhJRUtGOEh3Q0liMXM2T3hKZl9vcmgwbGx0QWFncjItQTZOeDJvdFVDNjQzUnNiR2xsM1VnLWNkS2VBWU9zTElRcU9zbU5DN3JVZDMzMWE3cnNNVUZqS01uT1VWS3MtTnZqWWdRLXYzMHZrQzdVZlRSc0c0Z0V5ZV8zbnVBaHlxLVJacHAtX2xMVkZndE5NLVJxczQ5Ty01Q3dGT1VNb2RTLVFGc1pKTmRTYTdEOHpMQUxSYnRwOEVqbFFnWkF5R1VZQmlnNk9TRTRNNmkzMGZFRzlfeUlzSFpoTy1vaTNhb3N1OGF4aUN5YWsyMllwVmE0QnJyNjkxaC1ENHhZRDhPQVZTd012aGFZWUtRdEVZLU0tel81a01LT0tBWGF1UUxFSHNhcUJHazdVZFhGMTl6Tk5mSGRGdGlXZUNoYUlSWDZfWXBRVU5DRUpYLU5ickswVmJpVE1ha29fLTVYcGFiczBKWkd0eGJPaVZmblRIekk3Y0lMRjMzLW1pOHZIVXN5QVJqeTlQdEhDUFdtbUZmREw3dzhOcXBESWtadHR5X1lveHU2LV9heGpVd0F3ejlrVDRsUGE1bFlKbmstV2staERHUHJXVzlPS2o0YlREZWF4bU00MXpQdzducUh0VnN5M1XSAZoEQVVfeXFMTk5sdl9yaGJLdFdHVGNLM3VMV2EtVnd5T0V3cFY0YVBZczNYUEdFeWZ2S2hoZThwYkpqNnhBMVpKcUVPME95ZkRVWHZxQld0V0hUN1BsMDRDNjBDcFpZd1N4V3FoZkxoSTdnRUR0RXhva0tyWHVzWEpKVDhIQ1RkMjJSdFhFR2VqZG5XdVJ0NWMyNGhBN2M0emVCRjFvUW5uZG1Zd2k4ZjA4dTVhUWNaYm5WRzBvY0p6VlFPalJ2OFpBTS1YQ0ZSOVI2ZEtiamstSDcwUEladUJhTWhYR1pSUEJRVTZ1amxzVmVVbmF1SlI3bVQ0ZDF6amJNUTNabmpkcUtyVzc2dmM5SlFFWDZoWWZ0TV82WDQ2eVBUdFk5TVJLMGlRZ3lpUDQ5MnZSdUVpOWtOTzVaZmFvMW9YcHVqMEg3YW92b2tDZUF2ejBET0Uya1l4bU52cXBBV1BEWmZGQnRPWkNvbEpJS0RWNnJxZlV3Q25iX3pZSjVmZW9LZExuWVlzWHY3bVhJaW1kOC1RQ1dLd3JGeG1oMjVUbUxWZFRLQWx2R1JINGZhUGNZNm1LcDVsVUJPaDh0UDNxVUVyTkRqTGVoU1VIcTJBdDRBMVl0bG92RkdfSzhyRlE0OGNBb3dwS1lRM1RqN3lWTnZmUGJkZFRhRTBKM0FybmVxNW9YdHJnQmcwRnlqRV9JdnBQT1BxbjNsSGY0QQ?oc=5"
+    },
+    {
+     "at": 1797371468000,
+     "id": "a3b777a5237e7",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnJZWnRqSjFILW8xX2VYdFhHQjZFM1BQd043dDJnT1JPSF9Zd1BUOFZPNXJwSXU3a0pQbG44dGIzVzRrSXVkWjd4SkZsWVBtQlFN?oc=5"
+    }
+   ],
+   "last_at": 1797371468000,
+   "outlets": [
+    "اليوم السابع",
+    "شبكة تواصل الإخبارية"
+   ],
+   "title": "ياسر ريان: قمصان أعاد الأهلي للمسار الصحيح.. وتتويج الزمالك بالدوري صعب"
+  },
+  {
+   "first_at": 1797286988000,
+   "id": "seafb938fe6",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797286988000,
+     "id": "ad82d190cb006",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOYkdTemNwSWpBeXBxQ2tySFJGaWhqd1liTm1EelYzMDhkdktST3E5cUFVdWdSdWpKRDFJQ1RYRXdldWJFZ1FfWXVTcGJwQUtPaXdBOURKRnl0LXlMeGhFc3ZRSTlrSEx0YjhkV2VKNzI2Y3R4NEJZY1NTRktFVE9MZzJ3eHQ1ZGhtaWh1OEdkTTRJM0VaaHVjTmtuYnlqR0paMXhUbzJ6UmQ0ZnJTTFhXc2FNNmNDSTFYU3dxeDlrYkxXOWI4d00xY3puZDF1SDh4VV9FLXF5WHU1bDgtYm0yWExqZEVHWFcwWUw2Rmh6cFBfWlgzZHBicVYzMjdnQWwtNUZYWGtTSzlUSVBhQ19tenh4NEtIR2ZxZmp5VWhocXFqeWtpbGdaVHBWZml6bE94OTFVbHp6ZlYydGl3RlVMU0xiX3VhTkNOaEhkUDhWWlVhWlNxaVNoaHlKanV2X2dES21iUzJReHRiQlJPM1B6OWIxSEk3TmgzSDRtbWVtdTVJejhpMG9iejdlU3gzSXBUVnlXbVdKQ0pEVURsSHZoNFc0QndfT29YUlZRVjZUWUxSU1JCRl9WNks4ZUw3UzZnWGRmazRvRWYzTkNZbTI0TDVEaUZBV3o0?oc=5"
+    },
+    {
+     "at": 1797370580000,
+     "id": "ae91793703db6",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5353145"
+    }
+   ],
+   "last_at": 1797370580000,
+   "outlets": [
+    "الشرق الأوسط",
+    "الشرق بلومبرغ"
+   ],
+   "title": "\"بلومبرغ\": السعودية مرشحة لاستضافة قمة مجموعة العشرين في 2030"
   },
   {
    "first_at": 1797355620000,
@@ -20499,6 +20574,31 @@
     "الشرق بلومبرغ"
    ],
    "title": "صندوق النقد يتوقع استمرار ودائع الخليج بـ18.3 مليار دولار في مصر بعد انتهاء برنامجه"
+  },
+  {
+   "first_at": 1797361800000,
+   "id": "se1a059b9d8",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797361800000,
+     "id": "acbb33d81fbfa",
+     "outlet": "يلاكورة",
+     "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxOZTA0Q1dJZnBwQng4VWJEWDV0NmRyWkduQ2lzM3N5TU5kNDJ3RzZWU1hxQTJPUXNGNjNhRjZWbG83bk9Uajg4V1JKUTQzVHdTUWZGYjJCWURNb29CVU5Wd1ZmX3NCYXVFaEtnelRmeFBnQmE3MHg3TGFsN25BWVQyN3VydldHM1h3d3QzbWhnbW9EUkdNMzI0SmJzYXN0b1B2MW5xVVZDRzIyeWh6VkpVM28yVUFQNDhRREprcjg2dlJtWGpmZDdWY1VFdC1VN29HNVhHYjdtYWNtakF4VUdMSS1YZVZqalNmSFBwa1ZEQ2dpM20wSHpkQlhOMkJYWXFzMVY3dGZUMDFzTTBHTUVzMGhIV1M1aGN1Nm5leEdmcGdtY0EwMGhqYy0ybGV4Snlma2JBS0ZGWGVEMnVtbzVUZWFGZFVtdnliN09rTDhMeFVlcm1OZE00S3VybXhubzJoMjVwUmZIRGEtM2hjMWxXSUJXUGFCVGxYVGp0cEVtOV9yaUNfMHdtVl9HRW1OVDV3VkFzV1ZjbUF2R2s2VTBCNllZS29VcWdDX2k1aXFVNjJnUXM5YklsV3FaenFqczItSm5ZYXhRZzJrYVN5TWZpSzRRT3dweXl5Z2oySnhKV1lreV8tR2lBRC1XN2s2RmF3SnVIV2lGY2FoSXFESW9jc0FzeXJzOFp0NUxWbjBnNGVtUVd1akxkMFhVbkozSTdBemxxR2hHSjFQOFZTRnR2YjRsd3lfU3RXUTdwaGFnNlcxSEdDY3dDTmhrTHJFRXJqV1NEZ0ptWk5lNVNnUVY5RFlNZ24tTjBHWG5zbjdPbUY0SzNYMkdkVVRqdk9VR0dSYjJVcVdXYmRLS2N3dlZiMUxILWExNVpnUkhTRTV6VlE1ZlZfT0tzcTU1LXZJR0dG0gG2BUFVX3lxTE5QQ19FWG5STElkUDFTRnVhUnJOOG5Xb3MzU0JkVFFyVTY0ZzBrS0ltaGgyMlFwOFlNd1ZzdjNuS3BfS1cwcEwtcWRGb2dNWHozVkRQMEJ0SmwxRUlhMHpEMk9VcXhwNENudVhtUEJkRndxNFZEck5kblRaRllEZF9RYzA4aW1rNzhKZU5STTllZDRRYlpLZ3JpMXdCTWMtWjk0SThqcUYtaTBiekxCTmhhV3pVOG9tLWFfb3hPaUtoNlc0TkUwenJTa0dRbDh1UXBoUlZleHltYXlWaUg5Z0M4TzI5Slo4OGRjQ3hVcnRWZ2FfUDdIQXZZVHJMb2Y2V2VHUHZvYXY0S21wTF9ra0tudllNeUEzT0xqcmVoSkhRSVFZaGRzNmJ6ZzdYTnRJUVpVMjdiSWpZQ2hzUjZhMTJDdUMwWEhMVnZZalZaRW1uWXJiVm1Xd3lrUGdwTl8xQTVMVDBVdlBZTFp0ZUFLa3lQQmNneno3NVVLRWRUS2RKQ0g3MHlGbjZlZW9QeXlXWmRaaXAxaEdRSlBWLUw2b1lxMnhEajFxM2h5UlVwUzg2bXVNeU5IYUlkM0tYZ2F3Z1E1bGs4d2hPSVoxeTdTU1I3dEthalo5SlNzQlkwUFkwelFYRHRYMzBkbTh1NXlrWmwtWktwTkpXWnNMN05hbTg1bnV6Qm9TZFM2c3RZYkRGS1VMakgxVzRRckh4c2pVQlF5LTV2NGZCQXNHU2luRGtWUFNsVW5KWjB0Skxfbm9WLTFpSERKTENqYmdCWVdLSHU5Q2RIVnpaVUE2b18xdEtXcl9oaVg1UlVWcFN1SXhZbi1rdlFjR2lFaG1xUHBHXzlCLXlkbmJMeEV0Zk84cW9nTjVlRV9PQW52dkRORFZqVVNSOTI3SmxjMDA4U3pmeW9Tb0toSGc?oc=5"
+    },
+    {
+     "at": 1797362100000,
+     "id": "a94b873c9ac97",
+     "outlet": "FilGoal",
+     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOVFFWUDZRUzBEeEZtQTR1X3BxMTJoSDluaERCLVhjSG1CekZpOW44RXhyQnJJdXFyUzItTGRJSEo1Q3ZldzFRTUtMNzlOSXgzWXRZckZ2d29FbTAzU3h3Mml4UDBOSXZHS3BjVG12SjJja0EtbHV5aG5JYzMxZ0laU0dDXzJUMU5oUURjWHNpT25MSmtsV0lGcWdmMWRXRmg3eG1YbWFjRlcxN1lRREc4SGpQMllwUWxGcXZZSzB5WjRmVHVNSHl1TVJTM1N6S2NJUUgtZEtjamtYY054MDI5OUhNTXl4VXJza3JXU1VKdGZmSEhpb2FKQVUtcmNPMmRxNE1PR1h3WC1aYWg2a1J4RkhCQ1RKYXd1YVZNYlRybUduLTRWTmpBbnEyU3pPYnFrZzV4N1RMME9wODRseXJfWU9ZZTV2anhRamJOWDYzNzNuTnQyM0pRbjRGd0xFa0h5UGY5alU5T0x6QXFCNmFTOHduQkRrVjVoZmJHWUNxVjhweHNwVzI2U1VxRHlQb2FPcC13bjNmYURidzRLQUNRdmEwZW1CUXNsQVJNSnJDazhqVm4tazlCQ05SaHRndENnSzFwb0pOSkJvempJZnRiaUtiRjRlZHZVV2pGWDA0SGJvcjZNUWhjR0M0d2R4dERPWUFwdE1lY3VMN0hPU3E4UTh3NWFMeGE4dFdoM0g3VTZCYjdvX0E00gGcBEFVX3lxTE1YOWpLRlNnaTFuZ3FLYUxhZ1FkaUNua0pUSjRNRG45aVRtNHUwTElfYmpSWVF2M2REVF9qZ3JkUU9WQmVFcFJLbWdsVXpjSjA4aFBtVWhOOVdjLUNyZzRnOHFRR1RmUF9rczNkMkFRRnAtWS14TUZUbGtSR25abDFLb0ZWSUU2THhQNWpwX3NXNWlWVDhTODFWZDBsRUlYU2pLbVJXQ1lhZ1JPMm5USXlaTzNKY05oM0tKb3BTZURnSTdlV0o2UmVYSldrdzlmMzFNWmdaUGFmQ2p0X1VoMWJmMGZ3QmJBSENrN3VNSGRjdWZsa1g5bVpuVjVqS25CLWZWbEdZdDQ0UnpkeExGWTFmRlhtQkp0SUhXbzMtTlBMcDZCTE1UTUdSanNMaXdTcDEzRXVaY2ZtRTZ3Yl93dWlnREZHUkhOdXRfNnh0MWJ4QlNGelg3cFhqN1JPNjNOb2QtOEFiOVdkcDliU2lFa1dmdjRnYUoxMTIzY2dnM2VNb1EwV2NHNVNxTnA2Rk9lZlpGdW1ZTVFNNkZ3eGRjQ3R6Q2p5eEo5eWkxTk9HUkZnWEdlclBlRTNIOHNvNm0zVWRQdlRqdVVadUlxNm9DTWZLYmhDekUxQWVYR3hlZVpDeUhWM3RxR1ZVMVFSekx5SUdSUFNoX21rQnAyQjk1Wm9PT1QyT3RVN3dFbFVCNkpYVHVBd1hieU40TjVqOQ?oc=5"
+    }
+   ],
+   "last_at": 1797362100000,
+   "outlets": [
+    "FilGoal",
+    "يلاكورة"
+   ],
+   "title": "تغييرات بالجملة وثنائي يقود الهجوم.. تشكيل برشلونة أمام ريال سرقسطة في كأس ملك إسبانيا"
   },
   {
    "first_at": 1797360759000,
@@ -20662,6 +20762,12 @@
      "url": "https://www.skynewsarabia.com/world/1911465-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%A3%D9%85%D8%B1-%D8%A8%D8%AD%D9%84-3-%D8%A3%D9%84%D9%88%D9%8A%D8%A9-%D9%84%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
     },
     {
+     "at": 1797355740000,
+     "id": "a5bcf451f12fd",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPQ2JkWWpBYWRmeEx5QVAzZkNiQUdpekRTcHhPMUp3LXpoWlBhaG5xWkFmVWZrUFdzM05QMHh3UWJhNWsxS011TDhLUjN4c3B0RGhmZkhqVFFFMjdBTDlIT0pWVWoyTU54cHo5VjR6UmZ6VW9qLUlTOFJZcTBwSGlZaExkbUdzZzNSLTcyM21NX1h6QmlQd1dEeUpOYjZlemtOMEN4azZBdUJ0REVXd0VFdG9mTEh6ZnlFZXZZMEhmSi13MUZIakNYblNoaVBKM0w5cVcyVUt1LXJkcHd0TTZwdHp6emxrZ2xSeDlyRVE0dkJHSkNRSUtmTDVNVl9YWERKRGhoZlVJUzBmeTNiQVFrMGUzQllBYm1vbVBzNTQwV25lSkRzOG9kcVdhSDEtV0dURTN2Nmh2VU5YX1Q1RlNJY1k4Um9obllWMjNTaGpiZ3otbUR4cW5MYUJGY2lVS1N5NHlySlFnVjdhZVRKNTR6bzVTejdFSjR6QW0xTTFsQ1ktNjZPc1NwLVJJQdIBkANBVV95cUxNMFJhZ0hHaHlqV1M3VDJ0aUJNY29lSXMyMUJDLU9MWGxSTl9yRWc5Q0s3dV9aejUyLUFndTBRYktSak9wM1pRNzRTYjFQcjRNSXN5dzhxMlIwemNnYzVBc05ORzhvdlJNQTJ3Z04tWnF3bFJsVzR5NENwYnNoNmpPMVZ5azlXUFBIOWZJNTBDd1hQano5ZkE2cGUzX0Z5UXkyYXF1S1hXS2RoQVRVYjVUcmQxdjh1NE9CaTBXSTRFanZ3a05YckFQeXktV3piUXkwTDkzMUo0UW5JR0RTWXBETXdzXzRUY2FOYTdaX1JvRnZLSFAyNkRpdmRzM29CbnBUSzNIakcwdzhGaGstczhWQWRtSWVPWUtkQzYtRzVKSlRDT05vTUwzV05zZzN3WUZvXzh0b3VaUGVDanNabGZxLU5kQ0RoNVdRTmV4enNwQTNWdmlNNnpkX3ZNRlBpQkxOdmtOS3JaSVVsdklGMVFMQjFCcGtObHhzZXBweUctLVhReWMxSXZ2TTlGQ3ZKeWhD?oc=5"
+    },
+    {
      "at": 1797358380000,
      "id": "a13de40302199",
      "outlet": "DW عربية",
@@ -20674,6 +20780,31 @@
     "سكاي نيوز عربية"
    ],
    "title": "العراق.. الزيدي يأمر بحل 3 ألوية لكتائب حزب الله"
+  },
+  {
+   "first_at": 1797354240000,
+   "id": "s258b2f5737",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797354240000,
+     "id": "a514610281e12",
+     "outlet": "FilGoal",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4NkdqT1ZyZFU1dDhiQmNSNkFPVHhaNThna0dRYVpuMG5LVnZpaThfT0loU3VTYnFjaGlDdFo4eTF2cXhNdTFhd0xpTkxEeUMt0gGzBEFVX3lxTE8tTVlHRmtwUkphRmVubFlMQVdpMWNKWm00T2tYei1ZTXRyS1NwRUV3MEVJMzRZUTg0QlZfX3VfOEJ2U3Z6ZXRRUVpJOFpQMl9xY2djUE1CQWZPSWJqZnJDWDJvdkFTQmdXNEY3N2VtTmk5RGRpX1RNQWNyeWFzLWdZR1E5TDRsTzFqQXVhRWItdXh6RGxUem1jeFpwTmNLTnpWYTJEVTdYV2UyQjM0VGxKV2xUcTlhTi0zSnJZMU90TUNEOERXM3ZKdk5zY3BldExxTnFvMXF5QU0zNlU2bGQ1QTR3LXAxUzlJZWhhMXBlNnVQTEszcWUwZGQwbWFGOXo3OFZGUHh1WUp6RTlacGt0YlJVUVQtMFFGQXVYNUVIem9JR1FIY1VlUkNyQXYtZEgxSGpVUDk3VGRlbllNMlBGV1lZQXpDTFBmcFZIRmViUFhMbGxCbDdhcW5laHBjLVRzT1JrbTQyQ2FGanlGNzg5V2dlZDJKaHg0Tm1IUUJycHZYRXNrcnNLcHB5ZFN3M1g3R0Q1bExra2Q5Vk5mVExkQlMwbE1vazJuS2EzcGNaV1BzMTE0aXV1VVp6bW1HMDJwYVV3ZjBJUkl0b0cxY20xWkY0d2NlSnNlSWxfYkRQblRjOXktdFRPdFdZY2RyOThhUTVLOVBUMDdKbjVwWVkzNTFXc1dRTk1rV1FpYlJaSV9mcGl0amt1U3pOdkc3RS1CTExwVVM4TVZvOHYyLUJuVkkw?oc=5"
+    },
+    {
+     "at": 1797357900000,
+     "id": "abf95ade7158f",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/sport/2026/12/16/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d8%a9-%d9%83%d9%8a%d9%86%d9%8a%d9%88%d9%86%d9%8a%d8%b3-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d8%b3%d9%8a%d8%a9-%d9%8a%d9%83%d8%aa%d8%b3%d8%ad?traffic_source=rss"
+    }
+   ],
+   "last_at": 1797357900000,
+   "outlets": [
+    "FilGoal",
+    "الجزيرة نت"
+   ],
+   "title": "القادسية يزاحم الهلال في صدارة الدوري السعودي باكتساح الحزم بسداسية"
   },
   {
    "first_at": 1797350280000,
@@ -21367,131 +21498,6 @@
     "بوابة الشروق"
    ],
    "title": "إصابة 3 أشخاص في تصادم طائرتين بمطار «جون إف كينيدي» في نيويورك"
-  },
-  {
-   "first_at": 1797310184000,
-   "id": "s245696847c",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797310184000,
-     "id": "a7e924583ec45",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxObkJNVHZzSVRTOW8xUlU5Q1NXTzJTYU9SaUJ1QlA2X0Vnc1JnRDJ5ODJGOF9RbTk1MHpuVmoybDhaY2FSNTlBdFJBQW9NSnp4QzYwY1BrOW1NRWM3cmNxVnl5M0hlMVh3THJocEtwX1R0c0tEaUc0YUFwbFZyNVlEeVNPZWNjQW51UkF1cVlybzZDaVFFNjJaY2lKeTRHUDNqaDJ3QU84WERFcjFJQVctaWtRZkFubDQtZC1tNEd0djJKVTA1SjhZdVZDa2t1cmFjdXVqNkpKYlB1SEFLOHA4dHlfVmVydlZXRmk4bkxMY2FGWEpMeldXcmhmQzhpTzlrRVRGejlFNDVtR01UQ0phX3h2NEU0TFh5cHZCMmtOUWRScV9lR3hGQnE1OUJtenJYUmFnV2U1aDNLSmdrS3pOQjI2Z00yLTVxUkw5REx4a2h2Smp0ay1hQnpKYjRRZkFHdU5lRXJnb0FxZHJUUTIzeTVUb3pwd254VVVwNmVCdWxfQnVMdkV2VlZsUENLSnI3N0FxR2JfN29mdUVTRGZPVWItb1BSN19oTWtJSnhIM2lWSnZ4QzduN1c1NC1mUlpQQ1JxUFJpM2xiaXRFWHgyaDRvVDFFRkMtR1NIaEt6Ql9RRWx5QVUyekRleTRrdXBMa1l2NWh3?oc=5"
-    },
-    {
-     "at": 1797327058000,
-     "id": "a749a6683cd8d",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/business/1911383-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%AA%D8%AC%D9%87-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%84%D8%B6%D8%A8%D8%B7-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7"
-    }
-   ],
-   "last_at": 1797327058000,
-   "outlets": [
-    "الشرق بلومبرغ",
-    "سكاي نيوز عربية"
-   ],
-   "title": "مخاوف الذكاء الاصطناعي تدفع أوروبا نحو الصين في قمة العشرين"
-  },
-  {
-   "first_at": 1797324900000,
-   "id": "sff831a2f5d",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797324900000,
-     "id": "af144191a1ec6",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQN3Z0amJaY3ppbmNEckM1dDRSclNmQWctU3d4cXl1VklFTkg3dnVyUkZvY1otWW92N0dQcTROYWlFbG9ENm42blhXNWg2VWtlMmRnbjh6OUlhUk9VNXhrNzRxQzludUdiamcwV2NOM0FYVVdVLUR4WDljWWhJTWFtazVXQmFBTGhSSTBiVHBYVUxYdTY2YjZBeUJSOHZGbmJzODBBVUY0WUtDc3Znc2pzeFN1SldyOURVT1hnZ0FxcHQxbDdURUdjMnVXMVJ6UncyZFhSVjJYUElDTlFsbGE2Sm1iTkY4TGRNV3ZiVEkzU3BzaTNQMDZsakpoQW1zMmZ5TGh4LU56RURJVVFFZHdJRzNraFFKZWU3dEN4RzJoSVJFMHVkRWhBZkotUzJlQk5wM1R2eXozX1JyczRRamNSLTZqV1FISDVLTFkzSXpuVS1NdDRBTnBoblZ6aHRUb1NabGROa01FRFdPZ1prQkNoM1lSYjlsWXMxZUlLV2d6dGpOdkU3cGhhNEsxb2hSOF9KcEhkZVpMczcwc1M4N1Z2dWFDd2RlLUhYcE9QZjYwRldxbzVlTGtLemlac0NVUk5RZjNaX1ZHY2Z5bzFXT0HSAcgDQVVfeXFMT2pYWmNrNWY0OG0ta0hLMkNMTGhTeXh3U0N5OTVsT1RGQ1NDRlpOOHVGZ1pqcjNrYW1NSnNYa2xHbEpNY1JEYnNqVE56VUZjY1pWQzlwdFppVW15MmQ5a0gteWtYZ1J5TVFOVkR6eHRUc0xKRG5RTHBQeDlhamlBdWhvd3prV3EyNWZrOWNxVHMybW81ZExtcVo2clNnbFd6Y1ZUWHoydlBFbjVQTl9vbldTa21VRldDZ3o1VlU5NU1EYTVzRUNvLWxzMXBNbFhXdkRiakU5cUxZSzVpelczNm9MWXVWa2JyWDZfMnpQR1ZVOF9Vd2VGQXVFOGVzOURZRUd5THpiNnZibDhIWUVteHZ0cWZ1bXVmYmR4cFdhUUNhVC1kUXJZdllfUXBjU0wtOXF3Z191UFFxaENuSkYyb3N5czYxXy1xNkw1VjhGR0VERjJIQkxObVBZMEdRVDRGTDdIbHVJdEJaSHpJcVMzdjZBSHl0cnlwWkVKODN2TExsUmVwQlVxVHk0R2F5d3lySEZLWG9YR19TejdUS2J3QWVzQnpLaFExNVpGWUpaM1NXRi01ZkVOVjhNNFR4ZlVONUhfUGdqNUY0?oc=5"
-    },
-    {
-     "at": 1797326623000,
-     "id": "a303e383ef28d",
-     "outlet": "موقع الموقع",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNbkxGSHBrYVU4VlNNYWxvTTNsZWpsM1JJSkN0OUxKZ0gwaHBXQ2luZWpUY1ZYaEZRanFTeDhYUXh1Wjl4QmFxemQ1dGxLZWRKa3BIN2JaZktuY1FMY3VheWJQQkZZUnl3NktQWEZRTm5DbUtaMnZQb041YlFhNUszV05ZemVfeUFtaEp2Si04V1dobHh4bmtmblRkc2ZUczJ6ZWlCZ0V0NHpJbThFX1loS2dQeUJsd2ZPX1dna0FON3lWV1BSU1ZaSml3ZGpMdEFXeW1mUXZQOEcwbGlBZExpYmZxelBndE11U3ZTTFUxZnB3X0tHeEk1c3F3MVg3czMzRTd0d3Y1ZjNvQTdpSFlKakx4VklVSU85QkN6dWEwMDdXN0RWT09mN29pYXhIekZHOUh1WjZ6aUlIOWJlTTFZ?oc=5"
-    }
-   ],
-   "last_at": 1797326623000,
-   "outlets": [
-    "اليوم السابع",
-    "موقع الموقع"
-   ],
-   "title": "الرئيسي يتراجع و70 و100 يصعدان.. بورصة الثلاثاء تنقسم في أول 45 دقيقة"
-  },
-  {
-   "first_at": 1797310142000,
-   "id": "sa63b0ea24a",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797310142000,
-     "id": "ae5946fcdd31a",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxQSGY1Qjg4Q3hXd0lSSU1PeUswYlNiUi1fRWREMzlfMHltVHNteFp2S3VBaHB5N0RqeTdkMUFUaXJZZmJKTkNlcXhfdW5aekw5Y0YyaUF2bEdrVG9jWEx4ck9yZE9NcHJIRnlJUWhYcUQ1ajBwc2F6cWJEa0ZzVUpmdE1BTnVJeHVjdTZqYVBjX0NwXzdPcUJ4NjFsaEI5T0lwMUFFdE9ZLUw1dFNhbFZLcFdGU01rd3FDNlY1NzhFaWJjd0YtRWRjTW5uVGZKMWhFWDhjT2FycXd4WmQ1cHJnSDVyemZKaFpmcnQwYXdNLWNTR1lmSTd4ZDQ2aUNRcWd1eDFNNF9BeWJoVXR4TW9OWnl5bWhzNXBSOGlqdTU5eXRqT2tOWmNJWXdiaHdKeEFqNUd4MFF1akFMbWJGV2J4ME56Sko2MVlsTFBmNkVlblNFU3JEWGdwOXU1VDNoSlo4SjNqT0N5QllHSXItdHJ4SndSTV9HN1E1dzlfd2FRdGozS2V2WFNHcG1ILTV3VWY5eGdPWVkyQy0zRUZheU9QZjlWX1J0Z3g4Ri1pbzdjN2hLenp0dzJ1M29lWXA?oc=5"
-    },
-    {
-     "at": 1797323014000,
-     "id": "a68de97eb80d9",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/15/2013612"
-    }
-   ],
-   "last_at": 1797323014000,
-   "outlets": [
-    "البورصة نيوز",
-    "الشرق بلومبرغ"
-   ],
-   "title": "المركزي الأسترالي يبيع قرابة نصف حيازاته من الذهب بنحو 36 طناً"
-  },
-  {
-   "first_at": 1797282420000,
-   "id": "s13b3076f9d",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797282420000,
-     "id": "a767f4115ff3c",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOeEdVR2pUMVk1OHcxeDl3UUR4MThGV1V6a21TamhWT1pYdnZGOTdqb2xUcElJLXFUS2FCOTNac0w5bTUxWmhBVzZNbWx1UGZUQ0JmTVhEODdhSXJMbjg4ZTJ6RXdsdEIzRFl4SGhzMEhsRHZFZlo5X0hMeEhLWnVTcXRVUlRJeUZPQk84c1BCOWRIZzR5LW1nZmQzZkFUaDZZeDJ2a1AxZ19iQzFTUzd5S05wczJMVlQyOUpEV1h1YVR6R1BWZnViQTU3dW5zLTlXQndReXF0TEVLRzFWOTQ1cklxSDdyWk9yQVk0eTNKb1NPQjRaekIzWGQwRUw3ZXQ4bV92eWRTTXQzd0dPbzZDY1FfbDh3aDFtRmhjN0NRcElFZld1MnkzMU00OGgtSWwwR1gxZG9GRWJ0dG1QdUdxSllhMlB3QkRmZVVfRXRGbm03VWRJZjI2WTB5Wk91dklCQ0Jhd1ZPSFhWSXZ2V0VGcFBmZnFHdjdIQU5kaDdQRktSV3dZM0VDUmt4UGdSMW5tdUl6WURKTmM5Q1F5MXgxYlJUWGVreFpGZDZfblRqNXR4S1ZOVDA5bnptYXBqUXJaa1ZENmJiZmFFdEFSMkF5blBidVVwamlGV0ZKZmZhR29vbE1Fd0JRX1VRTlhTa0NQZGVjRG55NTVEa2IwMGU4S18zTjFwRFdSR1E1ckVhUC1IVGZpS0ZEODY4MFoydDVLWm83aGZuN0phRGc1aFRmZHlUZ1p0d9IBuwRBVV95cUxOZDdNWXZxTmF6aDJPWGVoWUZKT3pJZlpHUFNRSG1DMUZRN21xMm9MMWFzNHRSdFhaZkU3SkdtdFJ3ZG9Yd005SGt3d3ZMRnhMdVIxaE1fdkYyek1xLXE3akRHdlc2RWxmWTBhWmNQakxySGxxc1gyQUpld2VxLVVJYkxVRE4wSzFkSk5tZ3NnRXhTQVZqNWdqSU5BY2VOUUp6YkRiWVo0aDF0T09fQ0MxU2JmeHl3eUxQWjRFSVhneGowNEJfXzE5TjFiV1ZtdFgxS2JpVzE4ZHVKeHl0cUFHUWFuaFJZeUE2eTRRcVFNcmV3Ykd5ckpCQ0VhaW9Pa3dFNUlOemFZZDlNdzAxNlhoTHZzWE9wSm05TVBBWjZjaUszdnY1RmxMM1BiSHIxV3ZhbGRrYTFxZWtneWZHcGlYcGZ5MTcyeUlRMHJDSTVIaFlkRnVoc282UXJJQUtmM2cxelhfbFdEQ1ZGeE9IZDdfNm4wRng2ZWdqR1NEblBVOXl6ZHpWMXNXRFItempibGN6VG5MeDg4R0dYQUtnRWJ5bHI4QVNZdndUYXJpXzMzNU9ia0tzeGUzNDhUQnBfempTdkF2OTUyRHJaSFpfQy1qQUZZUUtzS1VxZ1AzRUVfTER4SUhrd0Zpd3FKV3FPcnkteW9CRnFXdWI4eDJaTFEyX1hEbGc4bnV1cG1WcjJrOVpacjZlUWVza09GT2pvc3dhLTg3MDd0YkloUTQwaExERTIzUm5ObktpRzJ3?oc=5"
-    },
-    {
-     "at": 1797320220000,
-     "id": "a69ebffd8e433",
-     "outlet": "صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HdkxBay13RGVBRkhtN3Z6aldHd0RiLXBLa3EzTklvQmdVWjFLWUdNVmVCdTI2akpNVk9fTS1KeFppMGtYUVpz?oc=5"
-    }
-   ],
-   "last_at": 1797320220000,
-   "outlets": [
-    "صدى البلد",
-    "يلاكورة"
-   ],
-   "title": "صدام أفريقي.. موعد مباراة الأهلي المقبلة بعد الفوز على بترول أسيوط"
-  },
-  {
-   "first_at": 1797310980000,
-   "id": "s8e34043e0b",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797310980000,
-     "id": "ace0d82dffc64",
-     "outlet": "Argaam",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92TzhYcmNsU3AwaVFoRHBfRmthZmdjWDM4UXRZTVZ5VnNvZFlWSXN1eWJNaHZmcVF1QzIzZENrSm41UjR3aVotRHhnOXJWVExEcElLR0JHb2JzQWNNS09vSUxhTmEzeG1SUHc?oc=5"
-    },
-    {
-     "at": 1797320147000,
-     "id": "a2840d9025f7d",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOVDRrZkNLZkFWWlk1OGRvZFFGYVQ3dmx0UWFmTU5YZU4tR3FRbFB3cWxUVEYzcE95TGZGc01oZzlpNUE2cFlHT29MWHJqYXNxd2FJT2wtb2V1ZnhEdTB2TjVqSDVwZGtDZFNRc1BsZHY4NkItQmZ2QU0zM2Rtc29oSWRjMk1qYVNMaVRxYXItQW9BNE1ZYzViaG5XUnAySnVCbG92dUQxOFVtNkNLNDVBeWhFcllMb3BDM3dpbTJ2WEpxN3h3MDVwS2tYbjdka3ZkTnctMnJicFFxbHM4b0tpaDh4Y29zc2ZMdHFpTk5TT0FoQm9JbW5FNEV2d3JlRTJNUVgxMTBQbjBOZHRUWGoyblM2dmNGOU95UGhUZnZrY2tuWWFOb1JDMFcxd2hEUjRpZVBteVd2MVAxRGdXZXl3MG1jaVJPRUJfSk9Qdk5yRGx5ZXVEUUJHcGxLZzZFUTlLMkp3MFZhZHNHc0RjbGIzbHlhdXFodlR4T3JmVmlBNzlCSTQycDUzRnczSi1nM2ZSWXVMMUxfYWhTQjRPVEwzOFVyVkZvalFCNG1CQjBVdmZQUU5sVFdjbFpTb2FYOHJD?oc=5"
-    }
-   ],
-   "last_at": 1797320147000,
-   "outlets": [
-    "Argaam",
-    "الشرق بلومبرغ"
-   ],
-   "title": "إم آي إس تعلن ترسية 3 مشاريع مع سدايا بقيمة 941.3 مليون ريال"
   }
  ]
 }
