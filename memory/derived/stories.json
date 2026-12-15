@@ -1,5 +1,5 @@
 {
- "items_considered": 17212,
+ "items_considered": 17248,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20152,6 +20152,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797328475000,
+   "id": "s001e4b5e46",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797328475000,
+     "id": "ae8eb9de3d2f5",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/news/2026/12/15/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84-%d8%b3%d9%84%d9%8a%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d9%83%d8%a7%d9%84-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9%d9%86%d9%8a-%d9%84%d9%85%d9%84%d9%81?traffic_source=rss"
+    },
+    {
+     "at": 1797343544000,
+     "id": "ab232dbaccdcb",
+     "outlet": "BBC عربي",
+     "url": "https://www.bbc.com/arabic/articles/c6g7lx0ke77eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "last_at": 1797343544000,
+   "outlets": [
+    "BBC عربي",
+    "الجزيرة نت"
+   ],
+   "title": "سليمان العكال.. ماذا نعرف عن قيادي تنظيم الدولة المرتبط اسمه بقضية الكساسبة؟"
+  },
+  {
    "first_at": 1797337800000,
    "id": "s87962394bf",
    "independent_outlets": 2,
@@ -20225,6 +20250,31 @@
     "جريدة المال"
    ],
    "title": "أسعار الذهب اليوم في مصر تنخفض ببداية تعاملات 15-12-2026 | مصراوي"
+  },
+  {
+   "first_at": 1797322500000,
+   "id": "s291e1f4984",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797322500000,
+     "id": "a7c293af665d5",
+     "outlet": "يلاكورة",
+     "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPRENxNjQ1RWtRSDl1UDdUNTBkOFdMa1h5ZzFlM0NLbTNNLUI3MU5hUk8tNW5YZjl3MXRkVTFEaXkyWXZGX3BSU1pXejNhNzFtaVRHdlFheXZac1haTDVxMTJQQl9xSThYRjk1UG9ZVG9KdThoRWtaZ25GUWNjOVFRVzNUS3NrMmJ2RlpONzREaTdOT3hsLXREeno4eFhVYVBoaUFjZnNtMEY2R3phWHQ3eHJ3RDBBdDJpejZiMVNTbFNUME92MzFya3BPVU50LVBuWG1jdFBOb0RPaGNrTENXUXdfZzhBZ0pQT1JlY2k4R3dDemNJYjlJOU04Mng2U3BFVjB3aWUwMEhYbTRFaWU2eHJSbC1aX1JvRldqY3VyOU9YYmpBMEVNUnFZek53RmtRUzlab0RCakVTNDJYblhEbUVWX0lwNW5ZRXdTTUNzR3IwQ0hEVHdQQWw0WGJsWlYwdm9mOHpReUg0Y0pGd29NYVNsOEZtTVp5dG9wUW1RUEFZNlI0d1hiVkZSUjV6U1pWWnFoWFVPLVFwc0JGck9sVlJVZmVDbW9pcEVpOGF0WmhZTXNaaTNIalQycHQ4eXplVFlIYm92c3pnLTdkaWl4OWtqQ0hWN0R5eXNaQ2Q1ZzRZVmg2aUZkUXlaWi1RdEc2YlpQMk9PbXBZbVN6b3FrT1h1eUJlTHVLblZkc0NuZUxFV1NoNzVzZzJ4Q1ZkaXpHaF9WWnE3Tk1aWUlXcFpKcGNR0gG3BEFVX3lxTE91N3RKZFZrWGk2U2lWQVB6RnVGZk8zd1BEek8xSHVoeWd1LWFub0xaRjdTMTVURzVpT3ZvTWF5MWJqbmxNV2JWRjZIek1XVVJ6OEgwWEtPUVA2UDJnQjU3RTBCNUNzS0pTWFprdkRBUE5NS2xnRnBEWWxGb3EwUkZ6OGdUYVFPR2Jfa1Z0cHlyUFJTZW5uMDNFaUw4bm9OaFNLWGNDaXZHeTBPdlJXc3J2YWVSMjlsYlRINHRVaTFNU2hhY21hcThqVVZRZFdmOU5FZmJ1WnBZWHFidHg3SzlBdTVhZFRRRVNYTENGd1I4Zk04UWJpa3JtWGVHbVNmLWFubkFQMUVXTEtfWWNfTkg2V3IybUV4SU11cENNMDRzU3hlbzdGa0VTa3ltTjd5SlY5WWM4akFwaTRTTmRRdEVDQnNyX2FmbTZrSjJxbnNvcDlEaEQyLTg4eVREUjVxaUdJdVctNFQ5WWRiY2FUSFRGeG4wUkNWVE1rVFFBdVEyeFYwek5KeGJpQ2laV2VmX3NuSjRQTWp5Zm5yeW1xZXBULUZPNmY2SkhsS21TMXlqdEtJejR4Y2hKUGRjWDUzaEJRblJyRk9sNFZXQktiRTJydTZFWjN6NldoOEpVSHJNUWVtendNaTBLSVpSNVNUWTdnbFhMbW8tYXkzSjhNNFJIY3Uya1NPVXRpWkZUV19FRWJYVHFTQjVjenB0Szl0ZzJPYUxGN2t1VTJVU1BNNi1VUVpST29kSQ?oc=5"
+    },
+    {
+     "at": 1797336120000,
+     "id": "a353b1b4be5b8",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Dd2R5UlBFdkZyRVBEcXFZUTRGalc3aWdKRE96NWNJUURCUFlzNGpfRWFtaXBjOEdya0xZVGhNNWFUTjk0Zl9ITHl1dEotdVZwTGZiclFR?oc=5"
+    }
+   ],
+   "last_at": 1797336120000,
+   "outlets": [
+    "بوابة الأهرام",
+    "يلاكورة"
+   ],
+   "title": "مباريات اليوم.. 3 مواجهات في الدوري المصري.. وبرشلونة يبدأ مشوار الكأس"
   },
   {
    "first_at": 1797331185000,
@@ -20381,6 +20431,31 @@
     "الشرق الأوسط"
    ],
    "title": "الأسهم الأوروبية تتراجع بضغط من شركات التكنولوجيا والبنوك"
+  },
+  {
+   "first_at": 1797327799000,
+   "id": "scfc3e5a8a0",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797327799000,
+     "id": "ae9008b8cfa4e",
+     "outlet": "BBC عربي",
+     "url": "https://www.bbc.com/arabic/articles/cm9w9zld72xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "at": 1797328035000,
+     "id": "a9b9211cdf3d2",
+     "outlet": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HZWMwcDRIc1o5WnhtYkF4dUVBSUwweEdaM1ZRbU1ycGN6eEtPWS0zekpnMVVidXh4UWQzcWo1SzR4U3ZRSm1vWFVuUDhzZUNxQnM2alc3M0VGSzF5ZEHSAWNBVV95cUxNeEpqRXRmOUFfZVBtclVMV1g5SkY1MHM0Wkp4Ymw4dlRGSGN3LXJ2UnFpeldVLTZRYzlWQmU5SFc4bl9hT1RQTVA0OGpRQy1tMDhlSFhremxLWXB1QUNIczNuYzQ?oc=5"
+    }
+   ],
+   "last_at": 1797328035000,
+   "outlets": [
+    "BBC",
+    "BBC عربي"
+   ],
+   "title": "إصابة ناقلة غاز قطرية في هرمز، والحرس الثوري يعلن احتراق ناقلتين بألغام بحرية"
   },
   {
    "first_at": 1797322551000,
@@ -21336,81 +21411,6 @@
     "يلاكورة"
    ],
    "title": "موعد مباراة برشلونة ضد مانشستر سيتي والتشكيلة المتوقعة والقنوات الناقلة"
-  },
-  {
-   "first_at": 1796716740000,
-   "id": "s246f27606e",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796716740000,
-     "id": "aacb7886af91f",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOZ2NYajd3UlRxNUNHcVQwbjg4c0hJSmk4Wnp6Zm5nZ2ZxNmY1TEp1WkpaSDZ0NFRkTHVTOGVYVHJyM3JjcmxFNWxYUU1sNTU2R2sxWW1vSDRyS2VTVVJvVHJCVWg2LVF3aXBxSXdFM1Y3RGNndXJPTkM5a2pTb0lfeTUzQWlGVkw4TWkyZUp0N0dqbHhmdnAxQnl4cmpmdldNZmtKVlFYMTRVTjdFaHFoOXBWUmIwb1RNRS1fckFQUFJTQU5HZ1RfT3FYQXpLVWhETnVvbUJ2Vy1rTGlVV282WUtEQ1MyN3ZIeEhFTUQzb3NYREMzbk9CU3dHRmwxNTE3YXdlWXlKcGRObWw5MzdCdWJZVGUySjFUdDRnUWpQZnRSTHB2T1FOUXl5Nm5udUE2ZnBBT1JScUwxRFpaODZiTU1Wc21wLTM0R0ZtZW5PVF9sdTNhUGR3V0lOX1VVUDJZTTBkMklRd1pkcTFxS2tlUDk4MC11WTlQTElhdDkwZGNIX2FJUXRTRjRyUFRkcC1IdzA1d24tQkNpTmRzNnpvWDdIUkJMOURvWUVaeW9mYXRxT2FGLWd6MzdQV0dHWFE2V19aaExSRmVuYnNnSk5WeVJ0bFVNdFhHLVhVcF9kVVRaaktyYjhyUNIB7gNBVV95cUxPaXlRT1FWdk96RVZLWmZoZXRFLWlUMUlEV210dDVCWGY0aVhxVmdtbXhia0RTeGhJcWlIUVFkT2FoRzdUVFVvV2lFT3lIVDVpb25JTElMQ3dmeTRGN0ZIWUJOdEtYYmpuTEFSTnN6ZGV2R0lNamo2NEFxYVpvczg4a0hFMGpnTEg3ZG90LUtLZUFFVXJqcXlmT3ZvcmlWcktFOGxZVHBmbkc5YU5QclhFT3RvZUs1bnR2OS1xRDRSd0RDVDFCX0RzYzlNVTRHeUk3Vk5VYVhsVVBsNm1oWUdmZUlTek1ZVHJKMjVxUlhDNXltZUNSLXNYRzdBV09rNnh1eTZodW1ycXZmalhrTlEwbGQwN2RPTXhlLXV1M09SSnIyUmN6OFJyLVhLdlV6c3l3WG1YdjV0ME5TcF9sMzFYTzNVNUtMRmQzSHFBcmVoM1VWbUNsX1VvNEdIOE1aenA0QjNZNmdjUENWNUp4MVFLNWRqR3dGT254b2N4aGxkOERLUGFsTEhKellub2lEb0plbl9HcmtyRkstSHA3Ujk0Mk84Ulc5SWZ4YlQ0T0ZkcFBXRVo1V2xXQlY4YTUxM3cyVkNEUVhKejBDNkFNbjhESHY5dDdvZ19MV0lLcGFjTEk4R0VMQlBxbDBrMWRwZw?oc=5"
-    },
-    {
-     "at": 1796719923000,
-     "id": "a60fa5917fc59",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5350372"
-    }
-   ],
-   "last_at": 1796719923000,
-   "outlets": [
-    "الشرق الأوسط",
-    "يلاكورة"
-   ],
-   "title": "ميسي: أفكر في مستقبلي \"عاما بعد عام\" حتى أستعيد متعة اللعب"
-  },
-  {
-   "first_at": 1796714723000,
-   "id": "s78b98b40a1",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796714723000,
-     "id": "a9f209026d1ce",
-     "outlet": "www.youlyou.com",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CcXRrd0pMVl83OGptWTBhb3Z6eXF3Zm5weGpiNnYtUVdpeWwxY3FVNW40eFl5dDVjSFhNT08zcXZsTExW?oc=5"
-    },
-    {
-     "at": 1796715600000,
-     "id": "a3855ced3641a",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxOdFlsNVZnUHk4cXlSX2hLNGd2Zm9iVEJaRWZiQy1jamNTUzY1Wl9ZT0MwSmF5dWF4REttRGFwTFFLQ0tkMFE2cHdkaUV5R2ZsTzFQU2J2YS1pM0JnVUhFZjU3eDJKc1ozeWdtbDJsRjVMaW1YMnd6MTBjWVkzQzBjaEJJZUxRUzJUY1hDVHhsbGs5ZVEzTzFrTjNHT3FHX0NJQm1Va2dvQVJydGIyMEREeFVpSEsxUFR3YWRXOW1YOTNVX1A0WndabDRCZERUVjJfOXBIYTRPUUJHdFFoVFBkQmlSSnI5Y2JHN2Z4YjE1RGNUdnA2RjlKQmFoVW92Y1U0TWoyemJlZENxY1I1b0pfamE4NnNsajZiN19zTGRDQXMyMmpsRmdGU0RkLTI0NjdGR3pVaUxYQjRZaHYyaWduTm5EQjdHWGxISGV5SHRJZERQbWFkSkhaUjZ2UEV6ekJLMURCTHRqVzRXbXFMakhwQjRSc0kwSXF6QVBvN0tJWG05VXAwekhUSHZNMnBWV2JCcm5YSmlVRFlrMlU0cEdNaFRtUjRNdFhBcEk1Mmt2eHVKOWFNMGtRZ2Jjd0ZGX0hGbHp0Uk5TMi1BbWQ4OUF6Wi12LWwwdUlUMVdXWm01UlJUcFY4bjl2cElLUDBiUHhIeFlsRnlTSHBsREllbC1DbFVVOFNCVm5GSlZvT28ybEUxQkNDZ1FTU2x4U0gtYkJIWjYxUko1dlJVZ0FySmR4MUNhREdvaDB0SE9Lam9ZMVRLRm1GYjJLSVVOQURlMVRnQlBLS0EwNURyX0ViRFJRVTlHRDE1X0JGbUtQdjkxLWVObGtZV3VSUFNRUnE4Nk1YRjNqNlQxLThyTWNMbEVGSjFBcmk4aDRLdXZUZGFxaE1KNFpJQ1NvM0FmUXZRd0RncTRPaU05ZUxkQmPSAcAFQVVfeXFMT29nV2U2T3FoUGJFa0pvUzNFNHowZmlwUVJpNEwyTUs5d1JjRUZoWFQ3RzRIaWlVS0c2cUtZMEhHZlJiRl9IdnNmbDJUUktuWE45aUdMRnN0aHlIZkVaTlFGWHE1LTFsNDhNa2tyQm8ya2U3OTEwTWRpVy11clhWekxiTkpyajh3QUNTTlFlTlppR1lwS3hBdTBKeWoxNW13LVhJZWF0WDdUYnEyTXh6MjNVVkM4cy0wZk5va3d1aXhyQXUtdk5KR3QwNFljd1dJWnBKbThfWVlFSFFURjJZRVViOVI2MnBJYkdlT0RST1p0czBMT0NKSnBsU2pzdHVtLVZKYmZCYnI3alh0NVN5bm1aQ1Rfa2w3eGlGWldTZDkxWUxuVHBGMU8zdWYzblBsU09jX0I5bTlwSWJnQmluVTNJUHVsVldla184Q3JIcWtZdlN6eWN4YzFiYk52ek5SUXdnaFVOTHZ5QzFuTmdMMjNSdXdrV0w1SkVpcENHLVNvMVZMaFNVZVpDcl9lWnFwLUt2cDlmY18tekY5dzhmc0gyX1JMY2ZWelNvNW02RTQ5YnFMY2hWYlo1eUE2S0MtV0FxazdqZUlVQ1htNjNLcjdpbGpOMzFSTmE4Zzh3cW5kYUlFTFhDSGo2OTgxTGsxQUJXdXVtRzE3V2N0aFljX0RscFdNZ3FVblE2amREMGI1ZndGTGFPYlFSYWFUMXVIMFI1MXMwdUZwWDRjTm1KdkNlNG5LZW82ODlSc1BnOXItN1c1eHhGMFhYNE1yOFU1ZjZnMGpKWW9CaUxxX2QzWU15MGRpREJ6RkxwdXE0Nll2a0VuY0hxNXAtYkR4MmIxdG8tZjB6U3k3UUc0QkFuaFFzUHZ4TEVLVW9FMWZ0Wl9XYzlXTFNjRGRzTHJqOVJvUlhWOEd2TFpUalhwVzVJLTg?oc=5"
-    }
-   ],
-   "last_at": 1796715600000,
-   "outlets": [
-    "www.youlyou.com",
-    "يلاكورة"
-   ],
-   "title": "مواعيد مباريات الدوري المصري اليوم الثلاثاء والقنوات الناقلة"
-  },
-  {
-   "first_at": 1796669701000,
-   "id": "sb22d4644e4",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796669701000,
-     "id": "a37b6e82cf081",
-     "outlet": "الجزيرة نت",
-     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQVVp5dzhpbG1ZUGl0SkxNU1hVbWZzWnEzX0pieWFfbEFyMi1oX1d2V083R0JyWU9fUWFjRnloN3JMNzFLSlcwYUJ3UUFoZHoxVGJYR1Z5UzlFTGZaTXdCT1I1ZEo5WEV5VGt2eWxSWjlMQmxyQ18xNFN3bVZwV3pLZThiQnRPSHZpWm5LcG9VS1p1UmxJREZwNUt2eHlVZ0tUQkttVU9yUU4tVVM5Q0tSQUpoUTBMR2x1SXloeFVMMXdjUFlRQ2NfTTFYdzZ0Z3Q1eXJudW5MSDVrT3o4cHIzNl9YNDE5VjRNWGZNYUYweWNqVzVUTDg2NGdwVF9KeFRaQ1Bpa3RZNDJ4N2xvTGJIaVFLNEVQZkVWUVNvbW5SWGNDdER6WVNMOWtCdC1XWWp2UV82U2ZFOTZDaWxRR2Z3Y0xyMA?oc=5"
-    },
-    {
-     "at": 1796714967000,
-     "id": "afe99197a1f2b",
-     "outlet": "صحيفة اخبارنا",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pdlppVkFzYUVxRTctQlFEelo2d2RhUW85T3RET1ozOXhuWHVaa0p0SVJZWU5WbENYdl8xMzZSMlA0eVRsUUV6UlFfaVpnaFNtQTBPVTB0UnVuY0k2NUpfdkZGLXc5WjBoZVFiNkVR?oc=5"
-    }
-   ],
-   "last_at": 1796714967000,
-   "outlets": [
-    "الجزيرة نت",
-    "صحيفة اخبارنا"
-   ],
-   "title": "اختبارات صعبة للأهلي والزمالك وبيراميدز في الجولة العاشرة من الدوري المصري"
   }
  ]
 }
