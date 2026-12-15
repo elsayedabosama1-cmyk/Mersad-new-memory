@@ -1,5 +1,5 @@
 {
- "items_considered": 17570,
+ "items_considered": 17596,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2762,9 +2762,15 @@
      "id": "a9f089b3516e1",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2MlMtYVcyWEtxVUV2VjlkQ21acndxU3gwUG9sR1BFNl9HczN3WGtraTlGUUpsb0MwZzZVUTVXSW1oOGEzbDdQeGhQM3ZlNVY1M3o4LTZ3?oc=5"
+    },
+    {
+     "at": 1797363180000,
+     "id": "a0137ab650f9e",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtVFN5b0lEQ3ppaEJraHN2Y2Q0ZmxBQVhIX0NVYVdpaDdEYWtoWUF1NXl1b082dktJZnhqS1VVRW5mdF9vdjhlOEwtUEFWRC1yRmp0Sjhn?oc=5"
     }
    ],
-   "last_at": 1797359760000,
+   "last_at": 1797363180000,
    "outlets": [
     "CNN الاقتصادية",
     "العين الإخبارية",
@@ -20350,6 +20356,81 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797355620000,
+   "id": "s6bbe6d7f87",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797355620000,
+     "id": "a487dc311b953",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJU2thVHNZT3ZqeVIzUW5CWmgyQjViTkNEN3FRbVNrZElFdDU5cC1iN1VDWDV5WGhIM1NvQnNsN1VhRDBUdENqS3g4Vms0TFZpMlBsRXRXeDkweGhXN05v?oc=5"
+    },
+    {
+     "at": 1797365118000,
+     "id": "ab40da6864720",
+     "outlet": "بوابة الشروق",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3QydVhZay1DRmtTaGNDc2s0QloxWk1OYmw0NnhYUHlKVjZuaEFSandQZVBsX1J4REEyd2lOQVJrQ0lXTE8xa1VvU2pvOHlDWEFJaHFSa1J3UlR5UVc2Mlp3aGZnM3dwVWJ2Qkhrek9qc1EtS3hxcm1admhNc2JGMGQ2RHFMZmNvZ0JFVndvSHJuZllsY0FQMjh5bC1MNGJrYVdCQ21MWQ?oc=5"
+    }
+   ],
+   "last_at": 1797365118000,
+   "outlets": [
+    "المصري اليوم",
+    "بوابة الشروق"
+   ],
+   "title": "تشكيل الاتحاد السكندري لمواجهة القناة في الدوري"
+  },
+  {
+   "first_at": 1797359080000,
+   "id": "sb0cf4d98f7",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797359080000,
+     "id": "ac9e6728fd1f2",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQOTYtZzhNRFlXMEJsZVFCVVNZNmVpR2c4NU1tbGE2cFQ2cXpMcjlwYVFweXNFZ2RBcjJJbTh3cG5UanczbDRuNTdHbHduX2tlMmUxY0dCV0VjMkxYbjRpQmhOMmRuY2dOV1JfejJNOGI5TGRLY29pXzNyMFlnYjhyYWxHN1dzVXJMU1V2NFkwMzNTdnJnOUJaVWpxMDNLN3VTN1FKaGlEOEVtLUJvNDRZSVpJNzFGenBwbFMzZGloNjVmamhzclV1T0tCZG5wRU1uejY0U0Z2OHI4bkRvTUljU2kzLUhyR2ROTFFrY2MtSVBGQ2J2MmoxMEFFTUFFRmJ0Y1huQ1R1NFlPX0VqWXZ3eTFMTlZZZU1wN240Y2JFQlFseVk3ekR4Tk4tdDBPd1drcTdBOFZTTl91d1M2QU8xc2w0cUFMMUNKOElnT2l0RjQyeW9fZGhwSnRFcUxCOHRudHBZVWh6elN2bmQxQUVJbGd1WHFyaXlTOGNWdnRCLVZ0V0ExUnNjTnZHR1dKY0dCX0JyU1FiUEJqNmFVNVRzZmdJS1RSUnJ4MDFIWkxuWEFtSUxLbWNpOXdlWThzbU5GWjdN?oc=5"
+    },
+    {
+     "at": 1797364528000,
+     "id": "a39845eba9649",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxPUjBjV3ZTX2hYOVc0STNHYmhLRUZqbDJpQ0x0RzgzSFBDS21mTzhXcllYblVkaWJyN2dyeFl6LVdaUDQtNWkzaUNYdjJ5TXYyNWdON19xMnY0RjJzeGZHMEhuX0lBWUdBU3BLQzRQd21wblFSZDZSak5QMHhHdHJ6clp6ZEltZG9vck1pcUJyWktiR0hpMThhWUtfQ1FOYzktX2l0YTVLZ1R3cTZqXzJZNjA2TXpsZm1Ca1JESUtTcUV2bUxWUWt6SEhOZEkwbEgxa3daQWU5MHNRYlpfcm9XcWo2ODFyZUg1aFRtM1VwbDFINmEyVmZ4Zjd6TXV0ZDdxRjhIS1F1bWNVUmNBYmQ4cC1WbFRzc3lfWklOUlVHb0pFbUN0SzJkMFp3QkNmQkVGb2RaREhQQVpaYmlmeDVDZ2JyMmg1OXZETG9UbXBVa0l1bWh1RXJpX2pfS0F4SXZzRXV4MUZfcmhuQ0VMREZmbkYtT3NHbUFNOURpNlV5amxQYkt0OTBIVW1MclBucVpPNS12azRMZXRJU2lmcERWOEdvZE9VdmlEbVFUSEZScG5KOVVUZ29sWGM3bW45Yzlha1Jrd3Vfdk1mRnZNc2JRc0VrMUFzVzUxNTJCUlZhLUFZck92ZDFtWlljNFdpWGpOdkJqMFZJTEFiU0RVT0NRc1RWY1BiQnJxT3J2ZWFzblpCemM0NGpYVDZ1TTF3SVJ0YUR1NExuRFVkSWc5MDA1TnpJY0NyMnJUUXFnNnVLaGlwbkI5ZUd3SS1ha0ZEVmVhazhjRjRpY0lrbXVEemhqQ2RhNmxQMXFEeTN6aHlTMl9zdmY2cm1fSVpHY2fSAecFQVVfeXFMTWM3MkJ4b3lEaS1rdTMtTm8zY0haMTVTanl0SjRrYlh2b3FORXFjNU5EMnpVaHVvUVNMNlU0SkRJRFF1eEpMUVRzVEZ2ODFRc0VvdFlmd01Ja0RDbGFMREU5ejlOcUZJQVlpRmREMmpOcHpNVzVaU2pQVUR6Q1dLOXA2TjF3WVc3bklRUVEtWG5OQUdlRG1UZ3VvV0Y3Y0s1T0lCZnZHX19XOThqVk1Va2xJS3J3Q3luMGdaZ1A1ZUNKQXc4OWxGNmttZFduTlNXT25Ka3JNMkhoeXN4cVVZd0Y3TUVsRlY2OEY2TzVWRENXZjR6V25DdURoZGpkN0N2ZW5TcDlIbVRVX0hTaHBndWltS0dXSDdVSXNzY1BJYUk0b3NTSWtxdzh4RVFFc2xVdFpHU2NfZEhxdTdoMFhMUnZsVFhkZjhNSHJvLTYtcl92ZmJxQWpIZlRiWlhhNng5QlJZNmtocVMwazNsX296TW4zQ0ZNV2laVXk0OGlXN1R1Y0QzbmlBUVp1b3RCYTdwendQcVFpTnU5VjlzcG1HYlZqc2VOa3RpSWdtSTlWNjQtZU9BNG1jMkdrSm1XOGFOSXVVOWJKOUtfZUhQZVFkclVlME1iYzlHY3BsWWptbGM2MnhtOVA3ODNDMy1MWFNQTWRYeTgwZjhBZ2VqeFNVV0RfSTlaTUZ5a29wSGFUX0d5V2dZWjh4QUZSZ2xvTkZkd1BvZEZzSzBFXzVoN0ZPcC13d2p0dWlkcFJUVmVJYzJuWFI5OWVhRkdrQkZ0TWdybzd4STJHc29DTGpLTEhxSDFKbFZZOVFMa0tVVTVsVHNsWVprNzdWS1pCYTJIYldVS2dDN0RseF96LVV1c0E2ZmhSU01maDRjU3Vub3R3bVpoa1diTUlRTjJMU0FhRmVxWm12dVk2Nzg4ZzNvVUxucnZYN202N0xqQWN1UkVUaWN4d24xcHN5RHAya2k5SWRhd1ZTcGJYTkU?oc=5"
+    }
+   ],
+   "last_at": 1797364528000,
+   "outlets": [
+    "Masrawy",
+    "الشرق بلومبرغ"
+   ],
+   "title": "صندوق النقد يتوقع استمرار ودائع الخليج بـ18.3 مليار دولار في مصر بعد انتهاء برنامجه"
+  },
+  {
+   "first_at": 1797360759000,
+   "id": "safc019f703",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797360759000,
+     "id": "a4df09f740060",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5353109"
+    },
+    {
+     "at": 1797362040000,
+     "id": "a47bc1256e4ca",
+     "outlet": "العربية",
+     "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOTk9QQjlpaDlWN2s0eWItZWFLRXZQUUFtOTFZZkJiSmFia2NjTy1Edy02TVlQcWVWUktzeGVYNGFScFBxUXRWN2lVV1lYaDZNYUxWdl94T0RGMUc4VkhPWkMzOF9adHM5Nlh0cExjTEJFdlZySC1sTTZzb2haMktnRUhBX1RUcjhCVkg5eW8ya2JEbkZPb2szejhFdG9XZzcxSW9NSzBrY01JWmRXbWlNbFFaTC1SSEJfRHd6QVR2NkZwMndXVzNxLUwweHdDR2FqY28yNndVcVBjNHlnQWs0YzkzS0tyYXQ3MFNQVUlCSDJiSTZCT0ZEMVRmNFBtNl94T2tXeHZQT2FiUTE2WnJMLXZEMzhHX1dlWVNsOWwxaGlIa3dhVHB0MUtKZ0RWNkY2T1kwMFNnZ0hsMVQ1MzctZmdhOG1XYmhCRm9LZ3FibnNYUWJDTEhONWRRWXdGMi1Wd0lST1ZBX0tteDNOaHp6SGdNX0x2aUFaNjA2V2xtZkNCMzNjTE5HQnlRcTU2eE9sVnlaazd4QWc1WkJldHZHZDRfdkFlRW15Qk5kYlhCRldlSnJNOUJLVzJ1OTHSAcIDQVVfeXFMTVpHTy1RQjh0dTdEVnNLVDdWd1hsXy1wM1FxM2cxX3liTW5iX1RYRHdnUDZDTjZQanhlQVVSb00tZ0dTcVBkd29jdDBabkNNU192MEtfcVJFeGl2ZF9xUllPeDdnaG1RcFpRZTd4YmxwMmhYVExWSmotR2tXU3l1MVRBVEFQak1BRzVwcTlZTTQyYlhWQ3JrdkF4WHFPWUJqSnZhM2pkVTVXbEFBdU44cmZWamZ2Z3dMOGkyalROZWZPRjNKelZzVF9SUUc4X3JfQ2VwRTdYcEc1bVlaalhTNVVtamFNQlMwdlVKdnhJdXpCa2dldVAxamxzNVpBWl81TEVNczJyXzNwNGtwaE1XVHpLbXY0VlNEdWU1OUVXZWtIT2QwYTdtZzlyaVByZHc0Y04wOTd0aFlyeDVjWXdRZmp1YmZJV00wMGFLTHVEUjVSWnA5UlMzRnRzSTNmNXhiMl9YbDFtLXlDYlZBMk1aRVdSbGM3TjJEa0otMmNQRDVkUHM3RmMyb05DQXMzenVZRTNlWFVDVWctRl9pS2JFNjRUNVMzZVo2ckx6M2pDQ3pkLW5oNER2VjlCUlZubzRNWldB?oc=5"
+    }
+   ],
+   "last_at": 1797362040000,
+   "outlets": [
+    "الشرق الأوسط",
+    "العربية"
+   ],
+   "title": "ولي العهد السعودي يتسلَّم رسالة من ملك البحرين"
+  },
+  {
    "first_at": 1797361152000,
    "id": "s532691f32d",
    "independent_outlets": 2,
@@ -20498,6 +20579,56 @@
     "سكاي نيوز عربية"
    ],
    "title": "العراق.. الزيدي يأمر بحل 3 ألوية لكتائب حزب الله"
+  },
+  {
+   "first_at": 1797350280000,
+   "id": "s4edbca326b",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797350280000,
+     "id": "a1f477216824a",
+     "outlet": "العربية",
+     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQcExuekJTZlRFTVEzWl9LLXJlVGh1Qm1UQ3ZWem05dWVOZ2JLRUt1QzM2a0lSWk9XWnMtZ25WSW9tMjNJLVVqUDZWQTFTMEtZek13b1pjWVJsN05rb3JHazNCbGtjNTVwVnk4dnMwSjNPR0VkUXJSaURQLUZiY2g0YVVtcERxUHJfZ1U2UzQxM3JxbnF5NVRjMFREZm1WNWtCNTk1aWUtS3hnQTVOZXNJWl9sbVJHc2xvX2VTNmw5cTJSNDkzOUR0cmpibE1MZkFwbTdEdGctMTVlcFl5eHVqLUpLanJMUm13OFV6MmhvOVJqMUR6clZIb29feVhYTkZKd24zZFBQLVJtZ3JOZmdNVFhsc2N4R2RvUzkwTGd3VU1YRXB4OTZnV3JJQW9tVExvM2ZpMVBjQ0RrR1VQSUY3b1JFVHBuNkNRcHB5OVZrdHI3cjd3bzdBUmwyeGVNNHRVb0Yza2JWeUlVYWZqNl9fOGUyb0xKdEg2REcwTGNucUwxWWJnWWh4aHdMa0VKZlBiUEViTXdJWnVhWWxLOXNmZXlYdEFIRzBTNU00NDU0RFdzN2tNMGpnX1BXTWhkdktqM0JNQkZ0RFBNUWN6OUxFZk9QUkpBVE5JaWdhMGd2WGkyMjllXzNWSjltbks0RVBnSHM1dVNKVDV4VzdXOEJ5d0FxRUEwWno1djhHMThKQVbSAZYEQVVfeXFMTlh5MWZUeDhQZ0lzN25UZW1FeDdyMnczWkp0dWlsTXJTRkFpb2otLVNfeXpCSXpLbnpjV3VDV0pDX0hSRVdkUlJLbW1ObXRJdVFPZ2ZOWFczVWlSWGZ0UXZWZGN4ZFhaVWR3eFgwWm1jNVJOM2x3SUp4NUo2T3F1UkFrOVJYRUN1SXpGN0VGcy1nN3BsbGdtd1RIOS1LZVdMTnV6b1VJeFRCYkNqUGdWLVFDTVBuZklsZWxkeGlERjB0VTVTYVBmNzJrbkl0cEFlbEhVamVQaDdNQThWSUNOaHdRcTUtZkxqeEkyWjdSUS1oUE9pemRTcF9UVzdTejV3bVlBTHBTcjBHOUpTeXgxeVktWkpkdXBEWkF3eDduUlNXazQteTJFSFlnLVFLRF83ek12TElkd21jRVl6eVhycVdkYWpMUDZiZFhtSU5ONmktc21jTUp1U3hYY19JSTczcDFsN2VwemJGOVFZclVUUV9US09QcW1nSnhlbE42RFNmYVBkYWk5dVhoenBEZVJwSjNQdl83a09WUXVFVHlxQkhheDVEc21Vci1OQVVfVUx5ZDBNZ1JENGE1YU1ZbFdoaUp0bHhJbmxBX1N2VV9JODZvbVpxWGxMSVRhZ0JEYlc2VmNKWFlBa0QwTHBhc0dQeVpHbnM1TGItNzFXTzY0aVdGVUZoNDFjeHY3UjZfVzFRVmFtVm9n?oc=5"
+    },
+    {
+     "at": 1797356681000,
+     "id": "ac89f6a2e50d7",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/world/1911462-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8"
+    }
+   ],
+   "last_at": 1797356681000,
+   "outlets": [
+    "العربية",
+    "سكاي نيوز عربية"
+   ],
+   "title": "ترامب يدعو بوتين وزيلينسكي إلى لقاء مباشر ويعد تركيا بـ\"إف-35\""
+  },
+  {
+   "first_at": 1797353460000,
+   "id": "s50c05b0bfd",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797353460000,
+     "id": "acd0a78f12adc",
+     "outlet": "العربية",
+     "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQWDlCMHZXYmF6NW5NaU90alpZdzdzTXpnNlRqZ3lpMUtKMHNQcnFmMFFRc2d0ZnUzZUNRZGZqZjhDdkdnZjNrRXNfck9CTGdrTDNRaGRMT1NLd3lfRVJOc2RFdEJEN21yU1liQlgxenY2V0hrMlpKYW5BS19QNGp2Qkl5TmpuN3ZYSWNieDRHRDk2RTQ1U3BnODNBSVdwSjY5VUw0bTBpdjFzTHFMY2h5S1Y5Nk5qQ2s0ckFOSDU2T2VZX2gtdTZtS2VKcXpLMXljX0IyQkFlUzlnWGNyM2syZU1aYTFBS1BDdUkwcFBzRFREazRIWjRlaFM1NnEybDJ4Njhxa1RRTkhELXVyQnhXbnpIQzBzRmZlbUNLMU5zWk5KSUdKanJ4QWlndWg1YXdQd090cU9kV05sT1ROcExoVU16dm5DelQ4bl9MeXFCb1RRRDBqN1RVTzV3UU9rbU1qcUVlMEJ1Z2IxRzF5MFZ0eDlDbzdGbFpFdmpyUmR1UnoxSmR1dlVGWDRGQnpidEQzQ3hWdmxYRzZ3VndLWVdfV2lXUExsZU9UUzBQOGdzTTRqMG83NkRxbUk5TUNfSjUtOFJ6X29pUUQ2TzJNZnhKa0M1eGpwZHBmUWZLeGNqaUdXVHRsOG9uNVRFNTJFLUYxXzJTUGtsMFJwbFJIcGk1ajQ2OXZBNTF2TGVjOVB3eVNTWWpXSDlNcXdyNnFhNHo0WENETDM0OU91OE1oNmV2OG80QlBaLWJVX0FUY0VrQkZ2clowaElMYU9Kc28wTUlLNERhMXduUF9yUG9GaENfYzBZZk1jZHpLeFZQczVNU3MwTE5wRGk1d2hKVEZxaG4yTkxQNS1pTDcyT3g0OW9r0gGUBUFVX3lxTFAtYS1mbTl2RDAzWUNhRFg0RmtyRkxaaEg1alNBRDdXNVhyZUpCN3NFUGZRNWJvWk0yLWpYdFE5SW1PN3VxbmtCQmpycC1GT1ZvWjRNaElzMGlPZ0lMajROLWZyaGVlenpDTVQ2TDBfMXU4d19LUkdiamVYQU5QQUQ1b1Jub1JmZkJIbzdSMTRXTjNUX0JOZW5BZzAyZGtrVGFfSW14Q0xjYng5RW5WWlBPcWtrWnNWVktkQTYtNUxKSEM4S2t4cFdoWEFvM3lPcHE1ODVTOHA2b3F6UmhHaVh3dGI0TXZXNnpYNGtfVlI1R3R3QnRPdDJHRzU1YlRNQVl4QlRpNkpzbHV5bDA0eWFxMnBaS2o2RGJNMVZxU0hMSkZ4eEQ2dS1JZlBQVlhzNmRZei10OVJaYmtVOExJZkdOX2tnQ3JNZkgybkJHa3p5ejI3eTl2MlpHVXFhcnBfMTNDcGROSzBrd1pLd0ppVzQ0ajhiT2lqUGhEVVpLNnhlOGlDaTl6VWlrWFh4dDZJVlpqOVRGTDA5WjEwZ3BqTkN2aFRZQV9HVzM2Q1dsLWFpRk5oWFJkVndtbmtBN05NR3VtZVNORmRHejJwaG5VS0xyZlN1ZndvWHB3VHo4dzk2N2VZejQyTm9PckdTdDdEcVZ4bUk3WVBhd2N2ajFRRmE3eHA4X01zSmpGQjhOUmFBNE1KWWtSTV9HNWhqVGdYYnNMZjUxSEN5bFBwLVhrbTRESUxEaGJfMTdfemdMVkFiODl3T2hEU21YSWtkemJUbHo3Q3B3ZDFpdzBwbDhVeVFNdzRGMTJOaUlGTWo2c3BHenR4WnJPbXRScW8wRk9fVzBpRE1yQ21KRlBlRTFEanFpcVZrUQ?oc=5"
+    },
+    {
+     "at": 1797355294000,
+     "id": "ab2599f751217",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/news/2026/12/15/%d9%83%d8%a7%d9%84%d8%a7%d8%b3-%d8%aa%d8%ad%d8%b0%d8%b1-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d8%a9-%d9%85%d9%86-%d8%aa%d8%a3%d8%ac%d9%8a%d9%84?traffic_source=rss"
+    }
+   ],
+   "last_at": 1797355294000,
+   "outlets": [
+    "الجزيرة نت",
+    "العربية"
+   ],
+   "title": "كالاس تحذر السلطة الفلسطينية من تأثير تأجيل الانتخابات على المساعدات الأوروبية"
   },
   {
    "first_at": 1797352558000,
@@ -21335,137 +21466,6 @@
     "Masrawy"
    ],
    "title": "الأهلي يعلن خضوع الخطيب لجراحة دقيقة خلال ساعات"
-  },
-  {
-   "first_at": 1797281340000,
-   "id": "sbcdfa7282e",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797281340000,
-     "id": "a99f6db0ddefc",
-     "outlet": "FilGoal",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zdnVVWF91SUpBSmJqZE5wbnJ2QnBuaGpMOEdIVG5WVlM2OGlOOXc4azV0VXpibndrVTllZzRKckZFZVdKUmtVaGxWR1E?oc=5"
-    },
-    {
-     "at": 1797281640000,
-     "id": "a050d161a5664",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bDdHQmFQREVNVHV6RWtHdEUtMWU0X1dBWVduRTM2Nks5b0F4U0VjdzNSczRMVWtXQlRPbUIzUmVMQVpHM3V6M3p1U3JzMThVcWw0dHlB?oc=5"
-    }
-   ],
-   "last_at": 1797281640000,
-   "outlets": [
-    "FilGoal",
-    "بوابة الأهرام"
-   ],
-   "title": "فيديوهات | هدفا فوز بيراميدز على البنك الأهلي 2-0 (الدوري المصري)"
-  },
-  {
-   "first_at": 1797280260000,
-   "id": "s8ec15fa97b",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797280260000,
-     "id": "aee86d77c028e",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOYXlWZkJTc0pwQXVIMnNzdDNuNUVBX3J0U3ZreWlvdFJqcGhJQ0MzZEJNUnNtTXhaOTREYVY4WGN3aHdVRmRjbFpLZGFFLTJwbDloa2ZuRzcyREpraV9PZEZxak5SWFhHUGV4ekpPOU13c0hwd0VsR2NKNU40RG9jZEJRTkpqb0trLTFLWW5zZ3ZnNnV2bC03REdvZjJHcERjc09rZmxjVHlURzA1bW1NRWVDc2ZWaHNPZFdfNnBuRl9pZGVtZkllYkhsd2xJSTJlQV9XVmtHaGFRODhSbTA0S09pWHBESTZ6dmNtMUdLUnBIUE85SjFEeXlFMWEtMTZTcXpiNXMwcG1meVZrbktrY2hNejEzUDF5bmFGRFpqYlpvUHZJcU0tWTRTWVpUd0JQNjY0RXVSTURTRjJJZTlhMGMxbFJodFJjWktSZU0tX2cxOHZLNGluRzI1N0JYMk9feU9PUGY3cWtYdlR3cWxVak9MSm1EZnRERHY4OUNsYURpdUNx0gGKA0FVX3lxTFBVcEowQTY1eTlWdnRkclNzX3dzbUp6UmJhd0pxWlVpUzhlREcyZ3BKZDY1ckVuMkNZQnRNSzF4c0EzMHo1Q0lCV1NtMnk3U1lVbDB4NEdpQkpfbVY2RjZjbkNkUlR1b3FBZko4UldCd0hYTTI2RHJKdkFCWTkzNEhVMVJYaHZTMzBOMnRRWUQ5ZzNyT1BUQzlWYjRiTFhnNDN3NmE5a3YtQmFORHdXeXEtU0kxa3NuRmZMaXo4RUhhU2dtNDMwNXJaOHhseWxkc1dsalZiUVQ3RHpVdTlkSW1NUTRaRjNBSFJ5eDl1SGpxcTZaMnRYX1ZlZHdqR1paQXpUaGRNekxMcWNraGVxdmhEaC1seTlfbUFBX2xza3doRDFlYV8xQk1yVDBwLXgySzIxODRjZUFadGZiUGFoaUFyWFpjeklRUlJLcGV5MHVVcGV1UnFXbXdlZUxaenRKaG5kNEtRa00xMjl3VWR1X3JhTVhZTXkyMTZhenpSbVNaX2cyMEZUeDFiUHc?oc=5"
-    },
-    {
-     "at": 1797280560000,
-     "id": "aa134ae2670b3",
-     "outlet": "FilGoal",
-     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPa0pxdXhmSDBXck4zV1YwWGVPb1VhQkMwcEx2bnRKQ2dvTlJ1YjdtVHU2TDUzZU5IczV4WFoyLVZSYnlCajZWOXhBTUNIMWl1enRtXzZ4N1F0OE9zTVF3dDZYNmM2a1VYdGFOeHBlZmQ4bnR2TDR2bkFmaEc1a1ZqMmx4azVydnVBNGFFbU0zazJRanF5Qm9paEk2SEZvcHBkOWVIbUhBcy1mS2E5MU52WUJjMkhQeF92Z2xLVU94TXVtRFpsSmVyazhXdERBU0UyYnA2Y1hhWFFtdnBESW5xMzVLWWZlZzl3d2ZvMGdrdFNFZWgxRFp2QWU0N0hfOHZyYVlRNFJDaGMwTUZQZHhJclVPM3pObGw1RDluYVVXUC1DUFRpR2RyLXZVaVJSTjFM0gG2AkFVX3lxTFBlaEFqRm9CdUthbFpvX0p5dFdKQ0RBX3Rqd1JCUG85QkpQVmZMNUhwS08ySFZvUTdnQUtxU19uTEl3MEpLejJBaXE2NEI1MGVqZ0pIbzdIMnFWWEp1OVdIN0xzM19idUtVQzhmWnRlZkw4c0ZRSEVGaERldGp4OTRCb3dYQzBUN3BTT3JqYm42czdCel9VeEg2cjBsVC02S3NGZzROQnE5a091ZENBa1hnbnFPQWZROTZSU19JUEtvYjllUHJHUWpqSEZLN3VwQTVNV2poZDAwZ2FmM2NCT2I5ZmZnb2F5RmU4dnlmSVlyS1NCeVVtbFBvV2ZXVXBqZkhqdXZ5cXkxaWthZ3BuVkpLNWRYYUdkN0RqQWNTTkozYTdEcUJXczZETklmdE1RZnlBQmlwVFE?oc=5"
-    }
-   ],
-   "last_at": 1797280560000,
-   "outlets": [
-    "FilGoal",
-    "يلاكورة"
-   ],
-   "title": "أشرف بنشرقي: شعرنا أن روح الأهلي بدأت تعود"
-  },
-  {
-   "first_at": 1796759433000,
-   "id": "s5247240de5",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796759433000,
-     "id": "a42ffe1a695f1",
-     "outlet": "فرانس 24",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261208-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%85%D8%A7-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D9%85%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9"
-    },
-    {
-     "at": 1796774568000,
-     "id": "a5aa0655a8bb5",
-     "outlet": "الهيئة العامة للاستعلامات",
-     "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxNX0tQaW9MZnkwZG5nRzNtWE5rTTZIS1pxUzliTm90U3lfT2VadVpXZjRwNE9TTnI3RkZ2RFYtejZpS0FEYUlhekE2Z19VWUNnWFJIWFljMEh6TExkOWVYQmEyWVNLdHotWXNjbUVwcTF2YkZKQ0p0SklPTWplaW53enMySjE0YmVDWERuMkZtZTNETGZkWDdZeXRDQklJZ3NmN3diQjdBUFY0ejFSQ0g1V3VaaDc1aU9vamEwM1F0eFNxZE9BdDI2TkZDMmY5VEJsRXMwYnhZbFBua0U5YzlXX291SzVUdDE0b0p0SHBYdUJ0MTdXcFFMRThKWDAzamZialI2b3pwcTlHQURJQjlBU09GT0phRV9jNVBrSUhTek04TTRCUGRfUjN3dHpFVmcyRTBnQXNaTG9lT3diLWU5VE02NFhfYTRfbmZjUDBqc0tjcVg4Z29fYXdiSm5yUUJFMmJUZExIV1JXZFNhajZHaVQ0ZFBCNEdzb2lKeGhxVkQ2MW55VnpkSmx6U0QtU0dMNDM5MGNDYjUtYlhlZzFhdTNyelNjYTI4WVo2YzRYR0JZNS1oSkJUTm1TaldEQ3dSMjJSUWo4cXZEdEkzMWp0Y3FoV05MRE1NM1o3LVdGX1IzLXhhc2NsX2VGNVQ4VTJjUUdDWERoRXdUcW92QXNZaWdtb0lTbm9LVlItdUE1VThWT0JUVzZSQzRxUGtxbnI2OGR2N3hTVzhSWnQ3TFUyZw?oc=5"
-    }
-   ],
-   "last_at": 1796774568000,
-   "outlets": [
-    "الهيئة العامة للاستعلامات",
-    "فرانس 24"
-   ],
-   "title": "مؤتمر الأمم المتحدة للمياه: ما العمل لتوفير مصدر الحياة؟"
-  },
-  {
-   "first_at": 1796770080000,
-   "id": "sc161956ceb",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796770080000,
-     "id": "a53704290c31a",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxPSFJOaDNmWmZrV2ZxbTJlX1hpcndlcnZCR0I3MWNCTjQyQjBtMVgzQ0x2TjU0blQ4dS1TWEY4UFFtd1l6UWpiZ01tbXBveDJNLVpDcWprZzViNm9KWm9ZYXZnSHY4ejJ3aGVnWHFhQUxnT1JqNWpkR0F6M2ZSVkxKOWhSQUlBSV81ZkRpaTFJdHJsM1ppOXpDUjk5YU14c05vdk1PV1duSlZ5c2pkOE92LTdoV2g2eERDVFZDMTZ6dkw3amVoaHRmU1ZlRTFpbDduZnRGVk5DVEZ5Q0t5MlQ5LUtYU2Fueko1clF4U0NmdVphNEc5M3JJYVZLZkdiWVhVZGZxbWxva1hkclgzazVybUhXem9COGVPV1NDemtVMkMxMzhaLVltZENVZ19kdW9Cd3lIQW02cmhsbkJEQ0liUjlVN3NzY1c0RnpxelVHaDBTaVQ2RURuc1hSLWlDWkZTYWpnWHQ1dzFGRkJMSmJlZVhTYVdDTHBDX196MkxzWU1YOG5KYml1dU9GNlhmUmFodGlZSlRSNDFjWlBvMGV4MDFRVzlTT204YzVKQURiMjhZeGhuYmtvOXFCaURVeG1ZZllnZnEzLWhSb0hmU3VXZW5rY2VRd3k4VF93YTl2aHBYb3N0R1VPOUpHMGMtM0RmaDNhcmlzdS1FWHZqUGFJZkpQZTJJSjBBczFZbjZhVU1EaWd0SEljMnlWb3JnTk5JZElpc1JPWmVLUThNRExyQzVIQm9vX0l6YXU4WtIBwgRBVV95cUxPbjB2Q0ttYklZdjRfaU40R01GdUVRXzJXRDRyOThNVmpEdEpBM2FkYk5aUmRGNktfUThhTzZpQnE5LVIzc0pEeTBXV0FaYi00NVRpR2YzQ3R2VFdSUW56QnBrWk81UWdkQy1LRzlsdHpCRDhrM2ViendIRlJBSkFkS0RlekZFc2s0TnkyS19rRVo2VHZfdFU0RE1hNWlfSDNpQjBoSGJDeDdfdkhXdVlkU3ZfSHdmSV94Sk1FSFpiVXROV08yb3E3S05kR3ZxTGZQUEJaWlkyVDduRjBnRndWRGtqNWtwVDZsYTJyUU5fcWtzRVhyanIxeWdUZFhKUzVOMGFVQmoxOHN3QmRGTmFGS21WQ3I2OEN4ZXpDbTNxM2VZQlBLUG03Y1o3bDZoYmRBVmlBaGZQSWxFUy1SRmU1OEhRMFdRZHRQZVd1a1lYV1Q1ZTBRQTZ2MmFEaUF1VWVLSWRJcklGaXh3NHJqcHloeXJsOERocUZEcFZtZ1hoREJjUXJ0YUxPbWplNFZtc2wwWlNjSWZlSVc4UlhrdG12eDBGMlFFU2tZekJ6alJxQzFheXliZlN4MUtQY2Zqd01oNy1EODV5Y1lNMVVfYmNPejA2SXhKNUNkNEs5d0Y3LXVVOHNTc09tUnhIRUFoZ05nWkFBUXRlVHFKZUJWcHNVM3h0VVZwbWhKSU1HT1UxRVctaVFWNFh6NnRGeEQ1WU50dnBtZFVXMUl4RVNvT2RWSi1xQjhFVThqRWswZE5oTlhVdw?oc=5"
-    },
-    {
-     "at": 1796773380000,
-     "id": "ae0ad9b5d1ba0",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FazlURW81Ql9IdzRhX2lRQnk4dkVxc01Ka2tBbmNSTnNDMWlPdmN5MHd4VVlBaEpnNWVQOFRrazFlSXB0WFpnY2IzR3hIaGdiTWF5R0xGLWl6T0JtRkJB?oc=5"
-    }
-   ],
-   "last_at": 1796773380000,
-   "outlets": [
-    "Masrawy",
-    "المصري اليوم"
-   ],
-   "title": "أبو ريدة يكشف الدولة الأقرب لاستضافة السوبر المصري وموعد البطولة"
-  },
-  {
-   "first_at": 1796687040000,
-   "id": "s9779baabc6",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796687040000,
-     "id": "a0b18c81dc529",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZS2wwbk9BYS1BWURxU2dCZ2EwWTlNVnJRbl9DSGdZTUZ0RHlSX21EZXZLaTZqS2VEb3lnZldLRlA2QTRpWENTZGpyRHk1SG1CR0hoYXdDUmtrNDJMRDF3?oc=5"
-    },
-    {
-     "at": 1796695200000,
-     "id": "a92ba7a81bf1d",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VWlhRM1JJSjBaeTZncjladU1RQWlWazBNYzBEeWFPb2pwclF4a3VwV2JPN2RzMzNRaXBrOGpEZWs1NF91dWNwLXVEWlcxTjBEaHlMZFN0Q0hGU0diNUJJ?oc=5"
-    },
-    {
-     "at": 1796763780000,
-     "id": "a50adbfbb1448",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GUzR0YlFLY2xIWnlvdWVGUUpad1NFNmNtYXMzbnljTnBudVRTbjNPOGhrOGNON0lMdFhOUFRucEgtNGNVbURyamxWV1pNdmcxc3p5bjFR?oc=5"
-    }
-   ],
-   "last_at": 1796763780000,
-   "outlets": [
-    "المصري اليوم",
-    "بوابة الأهرام"
-   ],
-   "title": "عيار 21 يواصل الآن ارتفاعه الكبير.. سعر الذهب اليوم الثلاثاء 8-12-2026 بالصاغة محليًا وعالميًا"
   }
  ]
 }
