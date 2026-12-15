@@ -1,5 +1,5 @@
 {
- "items_considered": 17145,
+ "items_considered": 17180,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20152,6 +20152,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797337800000,
+   "id": "s87962394bf",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797337800000,
+     "id": "ad3803211bfea",
+     "outlet": "الهيئة الوطنية للإعلام",
+     "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOUHJ1QU11NncwUmwzTmhFcHhKcXpHUklQSEluOFBXOWVsRklhXzJIQXNwWGROaHFTcTZpd2UxZzlDTnl5V19McnFuZi01dHk0dXJaZzg0OV91eGtXTU80a3FRNTFFT0tSNnUwX3llVVJBMXIxUkltZmdReWNBbUhIRnJrWHR2TzhLYnR4VUlob3NnU3ZDb1VBaHNtV3FQQmVYbldhRkFVNWFNZDAtTk9ydEk4X1luc0VkMVRKNmtIdEpJQkJxdGpveEJkWjVGRkU5MV9pdFlrdWJwaTlmdlIyS2JxZGFxREM0bnUwODc5cXM4LWhfbTRUQWNHTEtnc29Pa044ODdZMXV5T0VxUnRubjZ3X1hIS0RlQ01WUUdUcWR1a3BGNGxEQkk4Vk1vd1RVbFRybTlKLTNwMFZfOTJ4Nk5ISDc3YWhzZG96MzdCTkRpQzg2dk96cVJDLVdyTnFQbWRadWdVY0Nxb2NsRDZJMk9oOUhUa3Yxc0dzSDZBZWIwRFdVamhzM2RpWUZVakEydzZKUlZtR0pUeC1sTzQ3a2ZUM1Z5bkpUdk1jcFoxR09Ld1UyY29TTWJRVXFrNmE4cUY2cU9FLVBJeU8wdkxoMGxqN0daVTltRXpja1lOcll0bnFUVGZpZU9ITkxJa2h5NEhSdDZyTUVxcnVqMlE3Ml9oOHJwbV9IaEVjZ0NZaHpjRm9YZ2VVYUc1eGZGWWVYM1NScUlReFFBRGFPcms2UHJjdVRwVE1HajF4c2ZYbUY4aWRpeWxuZEdn?oc=5"
+    },
+    {
+     "at": 1797340322000,
+     "id": "a1cde1de4e8c4",
+     "outlet": "جريدة البورصة",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocHNJeGM3WW1zR0pYR1hFV3lvbDB1S1pLOTB0TURoMUdTQjBwLVkzbXZwQmloa1c3N3hrUWI4ZW1qOTM2MjNzUEU5dlpwczNvUDhmbHFR?oc=5"
+    }
+   ],
+   "last_at": 1797340322000,
+   "outlets": [
+    "الهيئة الوطنية للإعلام",
+    "جريدة البورصة"
+   ],
+   "title": "\"النواب\" يوافق نهائيا على اتفاقية بين مصر والبنك الأوروبي لإعادة الإعمار"
+  },
+  {
    "first_at": 1797318860000,
    "id": "s467117ea43",
    "independent_outlets": 2,
@@ -20200,6 +20225,31 @@
     "جريدة المال"
    ],
    "title": "أسعار الذهب اليوم في مصر تنخفض ببداية تعاملات 15-12-2026 | مصراوي"
+  },
+  {
+   "first_at": 1797331185000,
+   "id": "s8fb5f512bd",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797331185000,
+     "id": "ac24f89eb98cf",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5352895"
+    },
+    {
+     "at": 1797336116000,
+     "id": "a3ad1d94587c7",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/15/2013673"
+    }
+   ],
+   "last_at": 1797336116000,
+   "outlets": [
+    "البورصة نيوز",
+    "الشرق الأوسط"
+   ],
+   "title": "«بنك أوف أميركا»: تفاؤل المستثمرين يصمد أمام مخاوف فقاعة الذكاء الاصطناعي"
   },
   {
    "first_at": 1797331320000,
@@ -21361,56 +21411,6 @@
     "صحيفة اخبارنا"
    ],
    "title": "اختبارات صعبة للأهلي والزمالك وبيراميدز في الجولة العاشرة من الدوري المصري"
-  },
-  {
-   "first_at": 1796688000000,
-   "id": "s8534f29bff",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796688000000,
-     "id": "a0ad34c6ae2be",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQeHRRZmNrQUFDM0hiVnA0aE9QOFplQmI5bGZZMTdoVUNQMHJaSDFoOXZzSmJTMEJrMnhjaXdwajk5YnhXN3pMeFl3WF9kYzI5LWU4X3gyU19zd3ViYWE3U3daV09XUmpWUFRkTDhVbVllX3cwZm1EdXp1SzJLbGVsUzJIdk9YUW9qNkVKYnJhNEFVVzd4am01X3h1VjRaNHIxUjY4aWl4bW42bGJPMjJsU3J2RTZEX09sOF9GYld3MS1aSDB5b3VldExOV291WFZhVnZKZDU2SFlxSnhtejlFRTNNb0VBRnRDZ0RoT3dpMER0VzFCRFVTMFh2UzJmWW0wNjBBUm1yU1gzUXQzNGJrRzdPbVQxWG1hbkdsdEZNOGh5amxYYTZkMTRvOUowdTc2UmIzYVNFSmY3SVJzTUd6VjRmYWkzUnFSdzhXOGFnVFFtM1FHcm9kTnlRQlBlclFMNmRrdDJxOVlfOTdzb3NBRnNpLW1tM2hWb3VQTkhyRlpjdWY2MDB5cWl1Z1hkWERDdy10N1VLdmZGSDTSAZYDQVVfeXFMTi1zOWpXengyeUZ1VGw5Y2IzaTkwX0hXakE1azRVaWs3OGF2empqUnBPX3NpbTBhY2t1dDRSOHUwbTFWRjV3YXFrQ25HUkozdE1iSEdMRUVqN1RsMU1RRGd3ekZWT29ZZmI4Z2ZZSmZPaWhtekdkUEFxR19CX2h4aGRLZkNjdkk1cjFhTl9IVmFtRTJmLVh4enpoN1hETVpWOFZKVE9YVzVGQzVKcFhUOS1HSXM2c1dtRTZuU2hRSU1VazZaOHpmNHlBWDdYYk5nNEo4M0tBRFZYYmFrSHB3Y1ItNjJlYXQ1bkI1MzdIRHJESVVBbUhPbWozVGc0S210alN0eDQxalZybm5jeGRyRXFzMWNvbm5nRm1vWVBQN0lqcmZwekFHcklzazVzcExjM0dhOTU2NUl2U2M0WGxYNnhHcmhsQ1gyRXlMdUhMeFJfN0dnQjFNNXMtZl9WdkZYM2w2ZGc3MmdtLW9UbnZ5emZmaFBGWlZ2Y25XVXBfcENnVmdhQkpYcTV4b0FObk1GZTdWaDgwQQ?oc=5"
-    },
-    {
-     "at": 1796714032000,
-     "id": "a3010cf69e443",
-     "outlet": "مجلة البوصلة الاقتصادية",
-     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOZ0dqRThtNmpGMkgyOEp6dDBSUUFBZnhNTHdURWNPMkkteWRZTW56OUxfNkFiTW5ibmhKaFU3OXlSbDhibXdHS0gzX1JfSkJFTkFKdEE3dlVLS2E3YWFQSUt3Qm5IRFhJZUhQVFFITzZvTkhOa3BvbkRmSW02YnFYX1BSRTgtUG50TXRqUEdoTVpaMFM5STJOYVpydWUyUS1QOGhSY09WMGQ2U184ak1sZi1aZkh4YnVTVFhhVGZaTzFpYUNiaUJOZHFjeGw3bmtWN1ZXUTNTa0VSSVd6el9CRGU2VFltNDFOUFM3dk8zZXRPaTZzZnNtYlZfRm81Q1A5aTQ4XzM0V2hQVE45YnRDMF9yb0tZTlRoTElRSHRVNmFkc3NWdTJPT1VhdW5YajBFajNOLXpMbjlzMVBVenhDODlUTlNvUXdYMUowV1lMUXIyRDJzU3Z4RDQ3cFpGX3ZCTDNwLXplS01jN0hPS2VycnZIWS1URmtfa1lzOHpRUDRqQllETHViLVA5bkVCVTEtRHppOEpER3BmS2VrUTZmZFhCLTlZUS1TUFJUNF9fanFTV041MzdmbjhMWFY3SUlUU1FqWk5zdmNpdWs4ZDFreVJWWXY4V2l0OWx4MXJUb2s2SGtad01nMWNub3gxUWdIMEVreFIxSE9fUXB6blVybzVsZk9VSE1hMGRxR2N1Tmo0ZGxJclRlX01KYm5LLTlfOTlzWkRfNk5YQTRyYmxaVXpfOFhpaXVrTFFzVndRdjdyeW5LNDI0?oc=5"
-    }
-   ],
-   "last_at": 1796714032000,
-   "outlets": [
-    "اليوم السابع",
-    "مجلة البوصلة الاقتصادية"
-   ],
-   "title": "الجنيه الذهب اليوم الثلاثاء فى مصر عند 47320 جنيهًا"
-  },
-  {
-   "first_at": 1796634571000,
-   "id": "s1a7e67f4c0",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796634571000,
-     "id": "adc9c8b105534",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/07/2011778"
-    },
-    {
-     "at": 1796710806000,
-     "id": "ab76b28b15d66",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPRURQWENFRUI5MmlMRU9tM0o3dHo4RENfelRIRWFLY044QXJBNGJaTlY2ZS1YTnlIejdpbzRZNEt6dHJWNGpZcjZfZHk4cDhTZzJ2cUp2YmptWXN1NzVZQzg0WlAzM24xUjZaRnQzNG1EYkd4dDAxOHJfLWFIU05mNHFqMGVkd2JtT2JjRWZGcmhrejlXbEduMk9wODg4RU16dHRjVFoyNktiS1dvYjctYXQ3MklIdVdoSHVXM3gxRi1DQmJLVUQ3QUJIQ2R3elpGNEN1VW5XRnVTUGRtZWlWS19LdGFDTUFXWHRJbWl1Tk82NUU5YVl4YklPTWZqUks5OWtCNlQyY0hrSjIxYjlSNllzOWlDZjFWa00yamNSQXUzbFg5Rms1N3E2NDhJdTlhTk1kbndHSXhmcXFkVUEwM283MkJ1RjYtc0RJaDY1em1QT2tDRlNYZUxxWTMzNW1URTRqWjh2UTZRUGVKS2F5a3NkVkRzaExoTzdJNDNnSGF2QjlRaGRRRnFhSGZRSG43em43cDhRSWxyQVVOMlZDTmdySndienZ1SVpQYUhTVWxza3lLeUpCdUpsQkpULXJhSXE5eWF0TzBtMGJVRVdqa0QzZXAtZ0c4WU9LQnBrX3A3cXdjSU5oNEFxbmpDR1REVnZodnFtWDN5RmtyakV2U25peFpPbDRLdW8tbUc3eHBONklDcDZNWUItVkpuOUJ4YW1LYUluX29HbHVUc0JQVUl0d0VXNUltclV6UWxuZXc2b2FlOTdoQ2U5dUxYUmM?oc=5"
-    }
-   ],
-   "last_at": 1796710806000,
-   "outlets": [
-    "البورصة نيوز",
-    "الشرق بلومبرغ"
-   ],
-   "title": "الصين تواصل شراء الذهب للشهر الخامس والعشرين على التوالي"
   }
  ]
 }
