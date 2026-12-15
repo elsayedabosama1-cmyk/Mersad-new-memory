@@ -1,5 +1,5 @@
 {
- "items_considered": 17086,
+ "items_considered": 17113,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20146,6 +20146,81 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797318860000,
+   "id": "s467117ea43",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797318860000,
+     "id": "afbb71fcf7119",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/sport/2026/12/15/%d9%85%d9%88%d8%b1%d9%8a%d9%86%d9%8a%d9%88-%d9%83%d8%a3%d8%b3-%d9%85%d9%84%d9%83-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d9%85%d8%af%d8%b1%d9%8a%d8%af?traffic_source=rss"
+    },
+    {
+     "at": 1797337398000,
+     "id": "ac95e825548c1",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5352952"
+    }
+   ],
+   "last_at": 1797337398000,
+   "outlets": [
+    "الجزيرة نت",
+    "الشرق الأوسط"
+   ],
+   "title": "رسميا.. جوزيه مورينيو يفلت من عقوبة عمرها 13 عاما"
+  },
+  {
+   "first_at": 1797321381000,
+   "id": "s4ddc4768e3",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797321381000,
+     "id": "aea44c074846a",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPc1hOSkl1UmlJaFlpbkFQd0FlQU1FcEdjUFBULVN4NE81UmozMjBGamNuS1dSRm5nank4YjU3d1ZmU3ZBejYwNU5rSlFwRjQ3ejE2M1FXTVpUd2RmUFlYNVVKQUJUSnVscEJWa0lNV3F3N2VBN3FSS2RfS0luWWRaN19lX28yYjJ2NVB6dzhmTmpQQU8ybGN6N3NtaVV5QmNfLU1BVUlYVFo1QUljY0ZqQUdpd0N1WlR1OXY2SDlscEVNNzctdU9hWWZBNGlEanYwUkdQVTVUYTJBLU1rOUdEUGpiOUhnTDVhWjNHck9QSkhpYjJzNS1EVEw2RmdxcGJyZlJNbmhrWmZlRzBiN01oc1FrcTdIemVTcDE2LVloQXhiNDlKbmNtUkFTbUh5b21KOFU2TWZ0bUhVQ2gweXg4NWt2Y0kzUDJfQ0tHTmNmaWtHa2k3eElYLUtlQnR0TFZWMUM2bklTNlhadGVWMmV0ODdrWmlqOFlCT3VGR01FcGVPSUxXSVJxaElENVpnNDc0ZVltNXA0ZEtBR1FXMFVXQXhOWlh4SE5ldjIySXV6OEYwRnFHN0Q3eFBLNFh0Mi1tMjJ2UUc4ZXN5Y0V6b0ZOLWJxel9CRzlTNTNyQ3ZCT3Q1dVRVZ2tJN25yb2MtUQ?oc=5"
+    },
+    {
+     "at": 1797336932000,
+     "id": "a563413094a12",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdHR2Uk5ER0MzZWZZOGprTmFrbG5SeHRTdC1aLXRZQ003M3MzVlJaeklaemRueGlfS251UDBqMXo0MEx3S3BGQWphZ0YyQTNyb3NPYWdLQW1Ncm92eF9wazMzSTg2REU0eWxFZ1RuTzB4QzdnQ3RDQ1J5WkZGR1g0ZWd5UUczSGN3eEx5QmZBa3Q4MVdNUW53WHFmbEQwVlVJSmdFdUhYTXF2LUJQYmg1SEthQXhuRGdoUHkwelVDejlnMXZQQjU0ckxUalZmMTNpWEtZM3dKbktyZGFlM3FKLTZ5WDlxUHMtQWVGQXlvQnMtS095cGw5QmhwaEZTWTVPOFFsSjZVNTF0WWZYY1ZWTw?oc=5"
+    }
+   ],
+   "last_at": 1797336932000,
+   "outlets": [
+    "Masrawy",
+    "جريدة المال"
+   ],
+   "title": "أسعار الذهب اليوم في مصر تنخفض ببداية تعاملات 15-12-2026 | مصراوي"
+  },
+  {
+   "first_at": 1797331320000,
+   "id": "s04f0198cbd",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797331320000,
+     "id": "ac2a652a61b5b",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpSzgteXRhdy1aUVdwMTVtQzZqNG5SeE51dkE4UzlWdGhLTVFELWZzWUQzektCZGpjSEtJZ2lFZkpCVmpSeDd0SUNieHNhSl9wUjZNX3V3?oc=5"
+    },
+    {
+     "at": 1797336024000,
+     "id": "a2d1bd6a71d70",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/15/tunisia-judiciary-upholds-life-sentence-30-years-laarayedh-47"
+    }
+   ],
+   "last_at": 1797336024000,
+   "outlets": [
+    "بوابة الأهرام",
+    "يورونيوز عربي"
+   ],
+   "title": "القضاء التونسي يحكم بالمؤبد والسجن 30 عامًا بحق راشد الغنوشي في قضية الجهاز السري"
+  },
+  {
    "first_at": 1797325200000,
    "id": "s960ba06aa7",
    "independent_outlets": 2,
@@ -21330,81 +21405,6 @@
     "بوابة الشروق"
    ],
    "title": "هشام حنفي: سامي قمصان فرض شخصيته كمدير فني وليس مؤقت"
-  },
-  {
-   "first_at": 1796693863000,
-   "id": "sd4055a0d0e",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796693863000,
-     "id": "ad8b6da1d0d04",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/world/1909659-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AD%D8%AF%D8%AF-%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AD%D8%B8%D8%B1-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84"
-    },
-    {
-     "at": 1796697949000,
-     "id": "aae25f568835f",
-     "outlet": "العربية",
-     "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQT0xWU2FuS1Y0VFN0aWlrT2V6NUJ2VmZQUTF4MmRTQkFfUVVpU2YzTy1vcGFScWp2Yzk3R00xcU5JTW5kZ00tdldRTFRNZUdYSS16SGxUR3BSVm5XbzRQX1hGcUxzdmlQNFpBYm5ZTjRmemxUUnoxdW9nOXBrbGFfaHlQaWdVY1JBcWZCTHBSR3BEMDVZUnpZSlZOYlVKS3dZWEdVcU0zVjAyX0tBN0tPMUhMbVA4amZ6TmJuTGZzQURZUzBBVTJFbjBVeF9vdGotVU05TF93SWMtLTZxWGVubGltZ3JYUXlDaDRlWVJ4ZU9weXZRVW5aOXRJazNUd2F2ZDVuLWR5RGpnTE1IOGo0VW5Jb3phd3dZcXU0UU9WOUZnbkRGVmhwMEFBZzR0d1R4YXZYaFVMaUdnWTA3Wk5ITjRWZzRKX3pzcTNjOTQ0MUlHczVBWDZQVDJMLTRsSWwzNHFuelVHcXNFUXZwX1pEX0RRVE1PVE1CUWR0M1d2N2lud2poc21DMDdRMUFkV29Oc0RsUk5aMHpQWnJabUNQOE44ZWRFNTdBcWY2NHBkSWFxVGJ6RzdNZV80VHplUHVGdUo5SGRUdUxsY3VoNm1QVHhsdkM3ektmbG5INnVybXV4MTZvY2hfemJMaUNfQVNwUlVIUVoxOHAxU1dBMUZadDQtUUFpa2IxcmhBU3kwR0cyQdIBlwRBVV95cUxPOUYwMWdfQ1BFOE9lcGRfWDA4b185bzNyc0Uwb2tsazdwRkJKSXMtZ25nc2tUcjBlaXVGTkJUaXM0QTdDNU5za1lDZ0sxendaYzNzTGwzTkRHTmEzRUFzYXJtNGpJb2t2aFZzVDA3OUhzU2M1NHZScS1JcWRNQ1VQWWllOXdTTjEtaEhubjdKMHRxLVdJekxzdWJYT2RCcDVQUEFzYUwxbVBRNHJ4aTZ0cm1jQ1B5Zk1HVnFtd2ZZQm9GYzNmN2pIZjRNLTZRQkp1bVZ4ZldfQTFudF9ubDBZQmV4WURkQnNtLXl0a3RlWnB1ekNfaEkyMUdKR2NJbDVNMFJlUEJEZW16N19HZE9zMU5FMHE0R04wZFU1U1JUMXh0X0ZHamp3X1BJQWxaeFlGMmpxazJmeEtTTjAyb3lRUXJkMnM0SG5xZU5xZi1RLTZ1cWN5a3o1S1VWOTN3TnNySC1lUjJnQk9WYmxuZDNIWmlUMTM0V25YS2pBeTMwS01IeUtieWJqb0toUDlKQVRzaU1iRmdUQXRfTnJzY29BLU1XcGp0M2ktcjRrOXp1MXRXbXZzaHJOZ01BRFp4dURVTjNQME56WHQ3RDExa1d3bTN4YmI1UzZIVllIREwxam1JSnJqdV9RWVpkZ0FXQ2tuaXhWeHFIQWhOc3hxQlBhTjdfanVBeG9DeDJvQkEzaU1DQWZISXRR?oc=5"
-    }
-   ],
-   "last_at": 1796697949000,
-   "outlets": [
-    "العربية",
-    "سكاي نيوز عربية"
-   ],
-   "title": "بريطانيا تحدد موعد تنفيذ حظر استخدام الأطفال لمنصات التواصل"
-  },
-  {
-   "first_at": 1796671219000,
-   "id": "s078feb8957",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796671219000,
-     "id": "a6c5ffddacac7",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/varieties/1909603-%D8%A89-%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD%D8%A7%D8%AA-%D8%B0%D9%8A-%D8%A3%D9%88%D8%AF%D9%8A%D8%B3%D9%8A-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%B3%D8%A8%D8%A7%D9%82-%D8%BA%D9%88%D9%84%D8%AF%D9%86-%D8%BA%D9%84%D9%88%D8%A8"
-    },
-    {
-     "at": 1796695743000,
-     "id": "a2272f29ed7d5",
-     "outlet": "فرانس 24",
-     "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261208-%D8%BA%D9%88%D9%84%D8%AF%D9%86-%D8%BA%D9%84%D9%88%D8%A8-2027-%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD%D8%A7%D8%AA-%D8%B0%D9%8A-%D8%A7%D9%88%D8%AF%D9%8A%D8%B3%D9%8A-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%88%D9%81%D8%B1-%D9%86%D9%88%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%81%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AD%D8%A9"
-    }
-   ],
-   "last_at": 1796695743000,
-   "outlets": [
-    "سكاي نيوز عربية",
-    "فرانس 24"
-   ],
-   "title": "بـ9 ترشيحات.. \"ذي أوديسي\" يتصدر سباق \"غولدن غلوب\""
-  },
-  {
-   "first_at": 1796684700000,
-   "id": "s5fa917a374",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796684700000,
-     "id": "a8717eafcb871",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPak9HOHN6MERBSUNZRzhPU1doQ05uOTlwNjd4eWhROTgyYVNkZHQ5YWFpWDBVWDFMWEc1ZzRTOVBqR3BxV3hfUE43eVRsS1hUR01nTmdtZFY4Y2JRQzh1UGJYMV9nT280WTBaYUlaME9MZFRjS2I1b1hSeDNvZU1Rbk1felc3OFNPTnlEZ3RkMDdVZmNRaDlGU1doTThUME5CbjNTemZmZVlxUmZ5LVA2eGhMcE1Fa19CTnd0ZlotaWo3blQ4VWROejdGOGVjU3VOSXFqYXBfZXhvb0xWMTBjSkl3VmhIZm5EMzVtT1YzdVF6TldxM1ROOW9vU3plVEhBR0pKQ0hSZTk4YXlfVUZOb2JwN3p6WmdVRXczYURTelotUHVzdGJ5czB2ZENPbC1GbWtZSGJpVndtZU9DU21JUEZzLV9nNmxBLS11eFV6UEJjTzhJSDBnZXJWbmllenY3SzdmcFVubTlKdDF4bGthM1RtU3Z0blpTYXZBMGdKczRwblhwOEtkYzJMQm5lV29QRndXaXhMbXlTUDIwRklVWmVwanM2OEl1dXVnVURmNFRrUWZmZHJJNnMyQUY0UUo1aF9Fbk5zWWpST2ktTFpEZGVrUEFsVHBoX3ZPd3lRa0xkWlhFc3hNWTFrNE5OdkJxSm9FSkI5QjJqMU5NSGZSYmFTbHd0eDJoOS1tb29KNnl1aGhhUXhiMEg3TEZheG5WUS1hMi1Dd19KTXRvVTBja2t2Nm1pMldmQ3ZKYkVZcGpldXdKeUR4bTVxQ192UlY3V0l5dzBmRDN6LU56UUZsbkZaLUNwMGZjT2FHaElhck80dzIydGRZaDhQaFB1Z1lVSVh3UUU3LWdYcVNaOXFSLWpKZG11c1k00gGeBUFVX3lxTE5pMUZuT3lWYjI4QlZQWFhMQzdMQkx2S05PdHg3OHZqc3JIdmhqRWFESGp4bzBWNU9tUVBOUHN6WjZLZ0hPY3NVelNBc2RXQzNjaUkwOTdKRTFMekhlcmJxZm5ZcmhKRVhBaXhOaEg5YXVtdkQtMDY5MUplOU1kYTIxZG5PeDVXaldxYVVBT0xJY2Q3X2RsTWxhN3ZMQWVFWnFHYXJ2Skw3bV9pRFNVamFhWTdTYjZHUkUxaENuNXFJcV9vRXhnenVIekltQXUyV1I0MWQ3bXA3d2JRXzNsR0FoeEJIcWtRbzRvT2tBZ3psY3kwVzVFYjZPZWJ5QTVmV3lZVzdqdzhQbWMwOV8yRkJyckFacHFVa3o3SnIwM3lram5qWjRKS3BjbWdEcjQ5UlZqcm91TXppVS1kdkNSMHhIWlIzbGtwYzdzLWVGT2xWZWFHSlJYWHZSZmVYTm9HV3NNbHY2aGFRQ2hVX3E4dFFqakl3M2lEMmU3NnZYSmludTVpM2hsRDRjT1VJaGdXSmRROURrV0JHNXl2Rm43UzFaR2d4WFh5bjg1YXhlNncyOFk3djFUSDhwZWtRMllPdk5JQ0hOb2RyeHVRLTRGWEw2b29xTC1LX1c3TGVNR3c4RGEzd3JhcW8xSXJpMGY1ZEg4TzBOMHg0eFpLVVExN013d2ZicFA4cWh5SWVQaFI1TXhKNXZ0YnRtQ3liUjBlSVdlSkFpYzJTcHZkbmktOHZvYkpNRFgzVFkzbDIwQVQ5a1NMLXRFOEYzZjhWT1dESDhNOGtERGF4MDR3YkxqT3hMV3QxRXA5Sm1JUnRUS0p3eGl1aXpjQS00eTlONlJBcnNDd0F2a2pMSnhFRGNEc0d1MTdxSDBVOFgwN3oxTEE?oc=5"
-    },
-    {
-     "at": 1796690640000,
-     "id": "a5458a20aaeb5",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DNG55ZnNiUkJrSTJxS3djV0ZrM251Mms3cnRhZVM3a0xoU1psV3NXTFhWNjZiWVp5YXJZTTQ4MVBZRjJQY1VpLU9aQ0phV1VRcmJ6MThXeUF1VDN2aTh3?oc=5"
-    }
-   ],
-   "last_at": 1796690640000,
-   "outlets": [
-    "المصري اليوم",
-    "يلاكورة"
-   ],
-   "title": "مصدر يكشف ليلا كورة.. حقيقة عدم صرف بدل السفر للاعبي الزمالك في الرحلات الأفريقية"
   }
  ]
 }
