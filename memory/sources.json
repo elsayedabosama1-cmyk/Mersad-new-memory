@@ -3,6 +3,14 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-3141b06f11",
    "mode": "auto",
@@ -11,10 +19,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-4be9085694",
+   "mode": "auto",
+   "name": "elcaptain.dostor.org",
    "ok_last_run": null
   },
   {
@@ -36,6 +52,14 @@
   {
    "active": true,
    "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
    "id": "src-a925b25855",
    "mode": "auto",
    "name": "الكابتن",
@@ -47,6 +71,14 @@
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -75,6 +107,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-213a906160",
+   "mode": "auto",
+   "name": "BBC",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "رياضة",
    "id": "src-53b1ee4d99",
    "mode": "auto",
@@ -95,14 +135,6 @@
    "id": "src-d6a87359f5",
    "mode": "auto",
    "name": "الشرق بلومبرغ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-4be9085694",
-   "mode": "auto",
-   "name": "elcaptain.dostor.org",
    "ok_last_run": null
   },
   {
@@ -140,25 +172,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
-   "mode": "auto",
-   "name": "Masrawy",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-097f7f47a1",
    "mode": "auto",
    "name": "الهيئة الوطنية للإعلام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
-   "mode": "auto",
-   "name": "يورونيوز عربي",
    "ok_last_run": null
   },
   {
@@ -180,9 +196,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "id": "src-fd23f61ef5",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "الشرق",
    "ok_last_run": null
   },
   {
@@ -195,18 +211,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-f4364ca3cf",
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
    "mode": "auto",
-   "name": "وزارة التضامن الاجتماعي",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-243e3cb37e",
+   "id": "src-f4364ca3cf",
    "mode": "auto",
-   "name": "الجزيرة نت",
+   "name": "وزارة التضامن الاجتماعي",
    "ok_last_run": null
   },
   {
@@ -383,30 +399,6 @@
    "id": "src-4dc76f04c4",
    "mode": "auto",
    "name": "إرم بزنس",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-213a906160",
-   "mode": "auto",
-   "name": "BBC",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-1bc8e3f88a",
-   "mode": "auto",
-   "name": "موقع الموقع",
    "ok_last_run": null
   },
   {
