@@ -4,9 +4,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
+   "id": "src-eb3dadc736",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -20,9 +20,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "id": "src-3141b06f11",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -35,10 +35,34 @@
   },
   {
    "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-f2e516bd41",
+   "mode": "auto",
+   "name": "جريدة المال",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-5bfb1e6aa7",
    "mode": "auto",
    "name": "DW عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-a82a93d0a0",
+   "mode": "auto",
+   "name": "شبكة تواصل الإخبارية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-a278a603c8",
+   "mode": "auto",
+   "name": "البورصة نيوز",
    "ok_last_run": null
   },
   {
@@ -143,14 +167,6 @@
    "id": "src-2280e092aa",
    "mode": "auto",
    "name": "studio.dostor.org",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-f2e516bd41",
-   "mode": "auto",
-   "name": "جريدة المال",
    "ok_last_run": null
   },
   {
@@ -283,14 +299,6 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-a278a603c8",
-   "mode": "auto",
-   "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ريل",
    "id": "src-4253cec3f2",
    "mode": "auto",
@@ -303,14 +311,6 @@
    "id": "src-206ba2cfe0",
    "mode": "auto",
    "name": "صدى البلد",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-156501fe47",
-   "mode": "auto",
-   "name": "جريدة البورصة",
    "ok_last_run": null
   },
   {
@@ -351,14 +351,6 @@
    "id": "src-71b130baea",
    "mode": "auto",
    "name": "Kooora",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-a82a93d0a0",
-   "mode": "auto",
-   "name": "شبكة تواصل الإخبارية",
    "ok_last_run": null
   },
   {

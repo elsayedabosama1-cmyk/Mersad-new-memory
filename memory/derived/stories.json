@@ -1,5 +1,5 @@
 {
- "items_considered": 17399,
+ "items_considered": 17429,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2432,9 +2432,15 @@
      "id": "a3c079893b913",
      "outlet": "المصري اليوم",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YNFJXanVFcHdwYkROWjJ6MTc0Nmhwby1JOXlZY3RDbnROZHFwMmltM0ViWFlLT1M0emJ4Y0dxMWFpU0dLT3FjS0hWR214LUpncXpzaHVQeEpyNkptVkZr?oc=5"
+    },
+    {
+     "at": 1797352934000,
+     "id": "aa2477489467d",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWEhnbTJHZDRKam5OVVJaRE1HeWYtdzJ1djBQNXlXeGdQdVRBOHZrMjFHelQ1WUd2VUx5ZVJITnZTOXVRY1NHVmJTRmhMMlBlY2hj?oc=5"
     }
    ],
-   "last_at": 1797327480000,
+   "last_at": 1797352934000,
    "outlets": [
     "Masrawy",
     "annahar.com",
@@ -20467,6 +20473,31 @@
    "title": "سليمان العكال.. ماذا نعرف عن قيادي تنظيم الدولة المرتبط اسمه بقضية الكساسبة؟"
   },
   {
+   "first_at": 1797331867000,
+   "id": "s90f12da5d2",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797331867000,
+     "id": "a69ab3fd87062",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/15/2013662"
+    },
+    {
+     "at": 1797343012000,
+     "id": "ad1adb21ac48a",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOeVJxQVJOeHN0VVU2Z25iTVNfdjlwak5wOXozQ2R0Wm8tc0JpcHJfYlBTZU9HRUZQRmRmQVd5WlVkelpmajJISDZ4RXQ4NFA1RnRkR0RhbEVXWG9GMndJemYwNDlxckJ5anp0TFlpVHZJTnBza1dmTU1hNEgwTUhBNmZMTV9yVUR2TmF5ZnREZE03Ukw3VFRaRlVJLXFrYzBzVnlMRU5pQ09fdHRSd2t3MXhzc01BVTRDUXdVaERlSjRabm1aS1BObjhIek1ob0JiSEFJV2Zma0psUXNnSTNfZWhvNmRLcjNpMHA0Z0RDWDRnb2JjVzVHQkkyeHZHUlZTMDdnanBLLUlIZTB1bDZ1ZEo0cms1aFhTLUhDbUstUnNBZUFVcW5ORVlHLWgxNlJwSjI0OXhwUGItLUZnSV9OUVFicmcteElUSVZzYlVlLXV5cFNRc0JsaFdaUlQ2TjB5Vl94V3gwUUREMnYxbEk1Uk02LTRNdWt0TzhEa2V4Z2xYSExLUGFXMmEzbVpKeGp5bFMzYjBn?oc=5"
+    }
+   ],
+   "last_at": 1797343012000,
+   "outlets": [
+    "البورصة نيوز",
+    "جريدة المال"
+   ],
+   "title": "إطلاق حملة إعلانية للترويج للسياحة المصرية في 7 أسواق رئيسية"
+  },
+  {
    "first_at": 1797337800000,
    "id": "s87962394bf",
    "independent_outlets": 2,
@@ -21426,31 +21457,6 @@
     "يلاكورة"
    ],
    "title": "الجونة ضيفًا على البنك الأهلي في الجولة العاشرة من الدوري المصري"
-  },
-  {
-   "first_at": 1796727080000,
-   "id": "s03e10165f5",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796727080000,
-     "id": "ad33c90eea2df",
-     "outlet": "الجزيرة نت",
-     "url": "https://www.aljazeera.net/sport/liveblog/2026/12/8/%d8%a7%d9%84%d8%ba%d8%b1%d8%a7%d9%81%d8%a9-%d8%b6%d8%af-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a2%d8%b3%d9%8a%d8%a7-%d9%84%d9%84%d9%86%d8%ae%d8%a8%d8%a9?traffic_source=rss"
-    },
-    {
-     "at": 1796742120000,
-     "id": "a2782d1d99c73",
-     "outlet": "365Scores",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPUmtXbmdTQ3FmR29RVWNiUXN6VGV2NVk3NkJTZE9VeGhyaVFJR1VBQXNseXBiQVpqeGtDamh0ZlN0WjMyektLdGd3LVpyUU5XbGM1VEVLZlN3TVRaOTgzMVpkOVFEUXg5N1dLd1hLeFpuWjgtT1dFQlNVNG5iUHQyT21GV1BfQ24zd3d1b2RNM21WZ2FkUFZfNHFhandxTUVxQzN2OHpUaXhIS2hnNXhWNUhoOS1HSFRaTWwzb1RMRUdBdEdZbTRVUlRyVERneVFBbzZXNXZjcHpGRlZVOWx3VzBtUk1TbVNaYV9OUTBIM2hOQi1GTElJelJVYjh2Zi1XZGdoWHVZdG9CLTFQQjNwM0FBWDA2ZVFob0ZnTnR1MVh1cENDYUVWSUtqTFQ?oc=5"
-    }
-   ],
-   "last_at": 1796742120000,
-   "outlets": [
-    "365Scores",
-    "الجزيرة نت"
-   ],
-   "title": "مباشر مباراة الغرافة القطري ضد النصر السعودي بدوري أبطال آسيا للنخبة 2026-2027"
   }
  ]
 }
