@@ -1,5 +1,5 @@
 {
- "items_considered": 17248,
+ "items_considered": 17282,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20152,6 +20152,37 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797320840000,
+   "id": "sa0ea597f31",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797320840000,
+     "id": "adf56b6026ba8",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/world/1911331-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D9%86-%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A3%D9%83%D8%A8%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%89-%D8%A8%D9%8A%D9%86%D9%87"
+    },
+    {
+     "at": 1797320840000,
+     "id": "a4858800cc668",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/world/1911331-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D9%86-%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A3%D9%83%D8%A8%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%89"
+    },
+    {
+     "at": 1797346505000,
+     "id": "a56b23652e743",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/15/russia-ukraine-prisoners-belarus-exchange-truce-largest-operation"
+    }
+   ],
+   "last_at": 1797346505000,
+   "outlets": [
+    "سكاي نيوز عربية",
+    "يورونيوز عربي"
+   ],
+   "title": "روسيا وأوكرانيا تستعدان لإجراء أكبر عملية لتبادل الأسرى بينه"
+  },
+  {
    "first_at": 1797328475000,
    "id": "s001e4b5e46",
    "independent_outlets": 2,
@@ -21386,31 +21417,6 @@
     "شبكة تواصل الإخبارية"
    ],
    "title": "ارتفاع سعر الذهب اليوم في مصر.. صعود جديد بجميع الأعيرة"
-  },
-  {
-   "first_at": 1796556175000,
-   "id": "s8e2d0a30b7",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1796556175000,
-     "id": "a5797712cf112",
-     "outlet": "الجزيرة نت",
-     "url": "https://www.aljazeera.net/sport/2026/12/6/%d9%85%d9%88%d8%b9%d8%af-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%b6%d8%af-%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d8%b3%d9%8a%d8%aa%d9%8a?traffic_source=rss"
-    },
-    {
-     "at": 1796720820000,
-     "id": "ab25875dcd635",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQWDR4VHdvblZMZTBLUmNiTzlwaDFUSzh3RXlMNXJSZkdUTER2ZkFmODVjZ3ZLajFKOWxVNzJxTEdLVmplaklLM0t1cHdNV3Frbk85X1k0S1dTcG0xV3BCR2ZUSTE3QVRVZzRIWXFlNlFBSEtyREpyMks1YUxVeWI1LTU0bXUxa0RNbWMzenN0YTI1c0pPc1ZQUFJtZkJ2ZjRnN2tRUFF3VU9LZWtzSVVwT2E2dHdoRU1NcTVfc0N0NmJCSFF5bFVuYXZtUG1RVW1VT3U2dWFzVU9PSGFHTjBESHpoZlo1eVczMjZ4UFdLNnMtS2pTZlFGS3o0ekhEcG9lVkU5Mkw2T1YwVFNVUzRRS21yamNLcWVMbWdJcW1GTTJVTE5BY1FBeDNjZGRDOFJoSVpUUjFaaEJaWWVHYjVyaldYYnJlVmpJelFRNDFISUZiazhrUEE0TnhDNC1DUk5LQlBfRXh5aEFBazZXbmpKRXFjR2NVcmJCYkJlVVBuSlFHNHhka1A2Ny1KUHgwUzNCVUg5cUVKTHRLRDVvYWJBc0NaeElYWFVTemxEVjlXazdyaWh3cDNKS3Rub1lnZVd6TDRBWmpqd1BFSWhDc3ZKS0xiTEN0dHduSW91WjhEVk1XYUpiVTJRTzRJSGNtUDJCYWphWV82RWdWay1XTEZsaTBzWWphR2RYVTF4cWdYWW5iZ1FCWHdKU3QyeWt1ajNqLUJ6ZUFKQWtnRTF6OXJWNExETTZxNXRk0gG-BEFVX3lxTFA1X0c2MlRpekdtSDExZXpsYmFMb0paQzVyX210d0hTdGJfUHd3dXFuN01ENUt6cG5CdG1lZTJwTjlBa1hQREhwWVRyQ0tnUDgyQ0hFajF1QXhUQ000cmZsVHFCNF9zTktab2Z0TTZGMmhnSC1IZS1iREZoT0hSVThfUm94WmR6R0p0dXkwS1ZfQTFFVVdUNW0xYnFfSWcyYlpmMkVQbWlrd2dLTGw5VjFYeHJFcVd3QmpETHRreC1McjhqejJ3TUlxbXNKYlBVQTc4SFhDMW5mV1AxYkRERzk4ODhuMk9EX2pWcE1HeUFtSl9hUnFTVDBOelJmMnBVWWVLT2xBQktJYjVscHhkcDJOVkpheHkzWngzQTlKdDFDc01UTmdZT2NVN1pISWcxTWk1QkpnMFpWS0piaE5GQTQ2TjA2dFVHLXpIem1OaTFCMEdrQlhOdHJoV1U1MWR4WnhWSjJud0Nrb0Q0VDFTc3FOQjhDcmpTSTEtNFJFLUJoWVhvZ0ZjdVNDUjl0Wm9iSG80RVJhcGhlNHNiUXU3VGNmNmV4dThiNlR6TkdfeWx6QWRWdWNHWVFtSzVqSmVZbkFsWGNCV0FrbjlfblNPbUViZG1qWi1ENE9CYVVHTnRhckoxSWtuZW9WR2VqMnhlVV9PT0FoZGxEcFhnZ2FZSDFtaGxPUzZJSTlpYU1IWWEwcV9TcERVSDdOT2txQkxnbXJZMVFaVUxBNTVuMTlZTFVpM1BqVDlobTVqRDRGZkE?oc=5"
-    }
-   ],
-   "last_at": 1796720820000,
-   "outlets": [
-    "الجزيرة نت",
-    "يلاكورة"
-   ],
-   "title": "موعد مباراة برشلونة ضد مانشستر سيتي والتشكيلة المتوقعة والقنوات الناقلة"
   }
  ]
 }
