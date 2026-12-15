@@ -3,6 +3,30 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-a77dbe370d",
+   "mode": "auto",
+   "name": "العين الإخبارية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
@@ -12,9 +36,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-156501fe47",
+   "id": "src-eb3dadc736",
    "mode": "auto",
-   "name": "جريدة البورصة",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -35,26 +59,66 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
+   "cat": "صحة",
+   "id": "src-a7fa876feb",
    "mode": "auto",
-   "name": "يورونيوز عربي",
+   "name": "بوابة روز اليوسف",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-3141b06f11",
+   "cat": "صحة",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "id": "src-156501fe47",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "جريدة البورصة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-7a466b92db",
+   "mode": "auto",
+   "name": "المصدر",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-74cc8c4ce3",
+   "mode": "auto",
+   "name": "CNN الاقتصادية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-a278a603c8",
+   "mode": "auto",
+   "name": "البورصة نيوز",
    "ok_last_run": null
   },
   {
@@ -75,6 +139,22 @@
   },
   {
    "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d6a87359f5",
+   "mode": "auto",
+   "name": "الشرق بلومبرغ",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-c830933087",
    "mode": "auto",
@@ -83,26 +163,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
+   "id": "src-266289deb2",
    "mode": "auto",
-   "name": "Masrawy",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "مباشر بنوك مصر",
    "ok_last_run": null
   },
   {
@@ -111,6 +175,14 @@
    "id": "src-ef91d2cd97",
    "mode": "auto",
    "name": "الوطن",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-6da74243cb",
+   "mode": "auto",
+   "name": "ARABNEWS24.CA",
    "ok_last_run": null
   },
   {
@@ -131,10 +203,10 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "الشرق بلومبرغ",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -172,9 +244,9 @@
   {
    "active": true,
    "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
+   "id": "src-5b715a27dc",
    "mode": "auto",
-   "name": "الجزيرة نت",
+   "name": "PR Newswire",
    "ok_last_run": null
   },
   {
@@ -188,65 +260,9 @@
   {
    "active": true,
    "cat": "رياضة",
-   "id": "src-53b1ee4d99",
+   "id": "src-8fad420481",
    "mode": "auto",
-   "name": "يلاكورة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-2280e092aa",
-   "mode": "auto",
-   "name": "studio.dostor.org",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-a925b25855",
-   "mode": "auto",
-   "name": "الكابتن",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-811afa2769",
-   "mode": "auto",
-   "name": "FilGoal",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-8b80cbf38c",
-   "mode": "auto",
-   "name": "SciDev.Net",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-a278a603c8",
-   "mode": "auto",
-   "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-fe2fb662c0",
-   "mode": "auto",
-   "name": "صحيفة الخليج",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d7d9ef11ac",
-   "mode": "auto",
-   "name": "Investing.com",
+   "name": "عكاظ",
    "ok_last_run": null
   },
   {
@@ -260,17 +276,41 @@
   {
    "active": true,
    "cat": "رياضة",
-   "id": "src-865f9b8f91",
+   "id": "src-811afa2769",
    "mode": "auto",
-   "name": "annahar.com",
+   "name": "FilGoal",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9f4ff5e202",
+   "cat": "رياضة",
+   "id": "src-a82a93d0a0",
    "mode": "auto",
-   "name": "France 24",
+   "name": "شبكة تواصل الإخبارية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-fe2fb662c0",
+   "mode": "auto",
+   "name": "صحيفة الخليج",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-b282acfaaf",
+   "mode": "auto",
+   "name": "بوابة أخبار اليوم الإلكترونية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d7d9ef11ac",
+   "mode": "auto",
+   "name": "Investing.com",
    "ok_last_run": null
   },
   {
