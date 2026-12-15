@@ -1,5 +1,5 @@
 {
- "flagged": 2,
+ "flagged": 3,
  "schema": 1,
  "stories": [
   {
@@ -4167,6 +4167,33 @@
    "label": "جهتان",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
+   "story_id": "sa1df7f21f2",
+   "title": "ترامب يدافع عن موقفه تجاه روسيا: أنا هنا لصنع السلام"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "sc6ed687775",
+   "title": "مصر تكشف عن شعار وتميمة دورة الألعاب الإفريقية «القاهرة 2027»"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "sa6f5a791cc",
+   "title": "أخبار تعطيل الدراسة 16 ديسمبر 2026"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
    "story_id": "s5b934aecc9",
    "title": "بريطانيا تفرض عقوبات على أربعة أشخاص يشتبه في تورطهم بارتكاب فظائع جنوب السودان"
   },
@@ -4342,6 +4369,17 @@
    "title": "فخامة الرئيس: مصر تحرص على بذل الجهود الدبلوماسية لاحتواء التوترات الإقليمية"
   },
   {
+   "denial_mentioned_in": [
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VWFIwYU5xU0Q4b2RoY2hDYjRWVm9TMUdkTnNNSVJwOGZ5bDNKa01GRTM1Qk5BUks5bDduRVk3RXMzSUxZa2dtM2oyc0dXR0d60gGSA0FVX3lxTE1KM1Y4OXV2Y1RZYVRhcVA0S0oyWi1UY19qYlVUOHExN3lIQTdOb0xpZXRIMEIwUHBPeXQ0RmtiTkNZQ09FMGJIQ3lnOEJvTU45b09TZTlKRzBHem1vTFhtOHVjZXBNMlpIWURBRmRjLS0zel8xelJ5Szc4SENhN2NsblJ2Z3ZodUtZaWszeU54OWJTMk5WbW1BVzBxVENqa2xhdjAyS2kwT19rQm5Za2pvYnR2R2hlMG9xWVBrRGFlRDJ0YUk1eFhrT0xjWXJoY0dsNE5LdjdHODljQkY5QWdJS0pjbGItcm9PZjZlSGh4UHJmQUozWS03ZHYwUGZ0MkhidTZxYksxOWZOVW1DRlEydFdPd1JwNmwxb3FnUF9TYmVWZS1qSlZpdjFra2NaeGY4QjBLLVN1UU9VTm90YWZCRjQzc2lLbWFuVXZMcVBMM0dyU0IwREhFdXpDTXJyRjJWTC1SUjR0c00tNmM3STY3aEVhb25DWU51N2NKMTA5TWVSd2pvUk8yMEh2Y0tYMlRHZw?oc=5"
+   ],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "s6a018f1f59",
+   "title": "وكيل حمزة عبد الكريم ينفي قرب رحيله عن برشلونة"
+  },
+  {
    "denial_mentioned_in": [],
    "independent_outlets": 2,
    "label": "جهتان",
@@ -4502,42 +4540,6 @@
    "number_conflicts": [],
    "story_id": "s8fb5f512bd",
    "title": "«بنك أوف أميركا»: تفاؤل المستثمرين يصمد أمام مخاوف فقاعة الذكاء الاصطناعي"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s04f0198cbd",
-   "title": "القضاء التونسي يحكم بالمؤبد والسجن 30 عامًا بحق راشد الغنوشي في قضية الجهاز السري"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s960ba06aa7",
-   "title": "أسعار الذهب اليوم في مصر تتراجع 30 جنيها.. عيار 21 يسجل 5850 جنيها"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "sb3c4db359b",
-   "title": "فتح باب الحجز لمباراة الزمالك أمام يانج أفريكانز في دوري أبطال أفريقيا"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "scf22f14549",
-   "title": "\"مدينة مصر\" تحصل على شهادة \"EDGE Advanced\" لمقرها الرئيسي بتاج سيتي"
   }
  ]
 }
