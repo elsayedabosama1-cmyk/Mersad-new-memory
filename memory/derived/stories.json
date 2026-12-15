@@ -1,5 +1,5 @@
 {
- "items_considered": 17625,
+ "items_considered": 17650,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2768,9 +2768,15 @@
      "id": "a0137ab650f9e",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtVFN5b0lEQ3ppaEJraHN2Y2Q0ZmxBQVhIX0NVYVdpaDdEYWtoWUF1NXl1b082dktJZnhqS1VVRW5mdF9vdjhlOEwtUEFWRC1yRmp0Sjhn?oc=5"
+    },
+    {
+     "at": 1797368880000,
+     "id": "a4a445661785a",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrdXJ1Ql9MLURlQ29oTzRyZmc0TV9MM0xaQklLTDNkTXNCcWV1Q1NyYmhjYXI0c0tVUkZYZ1ZsZWtaYTZnaHlmUmRLX0dYV2JIZmIxdHVsWW16LXJ0dmpB?oc=5"
     }
    ],
-   "last_at": 1797363180000,
+   "last_at": 1797368880000,
    "outlets": [
     "CNN الاقتصادية",
     "العين الإخبارية",
@@ -11412,6 +11418,38 @@
     "يورونيوز عربي"
    ],
    "title": "روسيا وأوكرانيا تستعدان لإجراء أكبر عملية لتبادل الأسرى بينه"
+  },
+  {
+   "first_at": 1797328475000,
+   "id": "s001e4b5e46",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797328475000,
+     "id": "ae8eb9de3d2f5",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/news/2026/12/15/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84-%d8%b3%d9%84%d9%8a%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d9%83%d8%a7%d9%84-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9%d9%86%d9%8a-%d9%84%d9%85%d9%84%d9%81?traffic_source=rss"
+    },
+    {
+     "at": 1797343544000,
+     "id": "ab232dbaccdcb",
+     "outlet": "BBC عربي",
+     "url": "https://www.bbc.com/arabic/articles/c6g7lx0ke77eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "at": 1797344036000,
+     "id": "a37bc52d088fc",
+     "outlet": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TUklKNFBpa05CRzVvVlRoUFZkRXU4Z3V1TURoZ0twUFVJamJuZkFBYVctbHphX1hFZGktRlZzQlNGdVdYMmVZUjVLTGtlZHZRRjBnWTlaM0F3YXJ5bXfSAWNBVV95cUxQdEN0VU5zcXhaTmdIUGJseXhhVW81bkRrTzJyVy1HaktOYUhKQjFqZXY4eEM2UUhoSko5SFMyd1RBMDhHVkpQNVl1U3ZXbGNraWhVWjFKcXo1UFVXb0U5VXN2TEU?oc=5"
+    }
+   ],
+   "last_at": 1797344036000,
+   "outlets": [
+    "BBC",
+    "BBC عربي",
+    "الجزيرة نت"
+   ],
+   "title": "سليمان العكال.. ماذا نعرف عن قيادي تنظيم الدولة المرتبط اسمه بقضية الكساسبة؟"
   },
   {
    "first_at": 1797278280000,
@@ -20948,31 +20986,6 @@
     "يلاكورة"
    ],
    "title": "الجونة يواجه نظيره أبو قير للأسمدة في الدوري المصري"
-  },
-  {
-   "first_at": 1797328475000,
-   "id": "s001e4b5e46",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797328475000,
-     "id": "ae8eb9de3d2f5",
-     "outlet": "الجزيرة نت",
-     "url": "https://www.aljazeera.net/news/2026/12/15/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84-%d8%b3%d9%84%d9%8a%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d9%83%d8%a7%d9%84-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9%d9%86%d9%8a-%d9%84%d9%85%d9%84%d9%81?traffic_source=rss"
-    },
-    {
-     "at": 1797343544000,
-     "id": "ab232dbaccdcb",
-     "outlet": "BBC عربي",
-     "url": "https://www.bbc.com/arabic/articles/c6g7lx0ke77eo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "last_at": 1797343544000,
-   "outlets": [
-    "BBC عربي",
-    "الجزيرة نت"
-   ],
-   "title": "سليمان العكال.. ماذا نعرف عن قيادي تنظيم الدولة المرتبط اسمه بقضية الكساسبة؟"
   },
   {
    "first_at": 1797331867000,
