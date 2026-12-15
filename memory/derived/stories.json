@@ -1,5 +1,5 @@
 {
- "items_considered": 17650,
+ "items_considered": 17675,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20426,6 +20426,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797366300000,
+   "id": "s2e8ce01692",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797366300000,
+     "id": "a600a55ea00c9",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MLXNoS21NVExUcGFYQVBTLWZGWFptNXZTYkcwX1RCMmFtdExtbEI0WlQwTlotdHh4eVZveTlkVF9nTldhZDE5NGM4RHNvRHpEdUlKLTV5ZXBPRklzTlBz?oc=5"
+    },
+    {
+     "at": 1797371881000,
+     "id": "a9c52ab876aa7",
+     "outlet": "بوابة الشروق",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdG16WVZud21YOXM0NXptTUN2OTlXNElMTnVab1Jfa3NUTUlNazVjeHZsVXFrOEVYMTZSWVVJYnVjYXF6aDV6amM1cWhFdHd5UVc3SkFKVkhsdE41bkJFdHRwbi12SzVTYV82RW9qaklGSExQMHFuLTNhaVJyRHZ1T3RsakEzcE9hbUVRUnl0VFlQVk4teUZHWmNBaTRPMWxwWDlLSnZ3MA?oc=5"
+    }
+   ],
+   "last_at": 1797371881000,
+   "outlets": [
+    "المصري اليوم",
+    "بوابة الشروق"
+   ],
+   "title": "البابا تواضروس الثاني يستقبل وفد «كايسيد» للحوار بين الأديان"
+  },
+  {
    "first_at": 1797355620000,
    "id": "s6bbe6d7f87",
    "independent_outlets": 2,
@@ -21467,31 +21492,6 @@
     "الشرق بلومبرغ"
    ],
    "title": "إم آي إس تعلن ترسية 3 مشاريع مع سدايا بقيمة 941.3 مليون ريال"
-  },
-  {
-   "first_at": 1797281474000,
-   "id": "sff8d3bd4ed",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797281474000,
-     "id": "a28316ffd6d26",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsNFM1ckVIbzFFOXlfMkdfVmdLbnY1RUg4TGFoSjZtVVBFZmhFMUJvc0pOM3QwVTZIczJWLW95cGpkSkpOa2g5OWt3czlEWGR1UnVVdThjREU4akdP?oc=5"
-    },
-    {
-     "at": 1797317040000,
-     "id": "a2bc5bbae9950",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKMmVSLWdUa0RGbjREQXBGRVhndmx6U1dYdXNDN3g4dklNX0F6UUR4YWU2TDNMQ2gtd2hoYjkycURWNkt4cDVodnZZaE1jdTJtYzFqbFh4cm55THpUX0RJ?oc=5"
-    }
-   ],
-   "last_at": 1797317040000,
-   "outlets": [
-    "المصري اليوم",
-    "الوطن"
-   ],
-   "title": "داليا البحيري تكشف أسباب غيابها عن الساحة الفنية: لا أقبل التنازل عن الجودة"
   }
  ]
 }
