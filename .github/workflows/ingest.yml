@@ -1,7 +1,9 @@
 name: Ingest Mirsad news into memory
+# الزناد المجدول (cron) اتشال من هنا لأنه مبقاش بيطلق تشغيلات أصلًا:
+# الـworkflow مفعّل والـcron متسجل، لكن صفر تشغيل في 12 ساعة (~24 تشغيلة متوقعة).
+# الزناد بقى على الـWorker (media-command-center) اللي بينادي الـworkflow ده.
+# التشغيل اليدوي من تبويب Actions لسه شغال للاختبار.
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
