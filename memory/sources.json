@@ -3,6 +3,14 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
@@ -19,18 +27,26 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
+   "cat": "أخبار مصر",
+   "id": "src-f2e516bd41",
    "mode": "auto",
-   "name": "يورونيوز عربي",
+   "name": "جريدة المال",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "رياضة",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-fe2fb662c0",
+   "mode": "auto",
+   "name": "صحيفة الخليج",
    "ok_last_run": null
   },
   {
@@ -43,10 +59,26 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-156501fe47",
+   "mode": "auto",
+   "name": "جريدة البورصة",
    "ok_last_run": null
   },
   {
@@ -99,22 +131,6 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-f2e516bd41",
-   "mode": "auto",
-   "name": "جريدة المال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-fe2fb662c0",
-   "mode": "auto",
-   "name": "صحيفة الخليج",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-c73392d728",
    "mode": "auto",
@@ -131,18 +147,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-156501fe47",
-   "mode": "auto",
-   "name": "جريدة البورصة",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -155,18 +163,18 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
-   "mode": "auto",
-   "name": "يلاكورة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-a278a603c8",
    "mode": "auto",
    "name": "البورصة نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-90afcdad54",
+   "mode": "auto",
+   "name": "الأخبار المسائى",
    "ok_last_run": null
   },
   {
@@ -219,6 +227,14 @@
   },
   {
    "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d6a87359f5",
+   "mode": "auto",
+   "name": "الشرق بلومبرغ",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-74cc8c4ce3",
    "mode": "auto",
@@ -231,14 +247,6 @@
    "id": "src-0c27ee7a2d",
    "mode": "auto",
    "name": "Elsport",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -259,7 +267,7 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
+   "cat": "أخبار عربية",
    "id": "src-243e3cb37e",
    "mode": "auto",
    "name": "الجزيرة نت",
@@ -283,14 +291,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-103608b843",
-   "mode": "auto",
-   "name": "CNN Arabic",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عربية",
    "id": "src-6da74243cb",
    "mode": "auto",
@@ -307,6 +307,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-103608b843",
+   "mode": "auto",
+   "name": "CNN Arabic",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-929b552c8c",
    "mode": "auto",
@@ -319,6 +327,14 @@
    "id": "src-8fad420481",
    "mode": "auto",
    "name": "عكاظ",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-81c99eb19b",
+   "mode": "auto",
+   "name": "الزمالك اليوم",
    "ok_last_run": null
   },
   {
