@@ -1,5 +1,5 @@
 {
- "items_considered": 18024,
+ "items_considered": 18049,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -11348,6 +11348,38 @@
    "title": "ارتفاع أم استقرار.. آخر تطورات أسعار الذهب اليوم الأربعاء 16 ديسمبر 2026"
   },
   {
+   "first_at": 1797343676000,
+   "id": "s1a8246fcc6",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797343676000,
+     "id": "a5f67329fd8f1",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/middle-east/1911433-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B1%D9%81%D8%B6-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1"
+    },
+    {
+     "at": 1797346932000,
+     "id": "af012a0f5c8ee",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/15/kataib-hezbollah-refuses-leave-jurf-al-sakhar-iraq"
+    },
+    {
+     "at": 1797388985000,
+     "id": "a9881543af7b2",
+     "outlet": "سكاي نيوز عربية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=OwKSN74Lw1Q"
+    }
+   ],
+   "last_at": 1797388985000,
+   "outlets": [
+    "سكاي نيوز عربية",
+    "سكاي نيوز عربية (يوتيوب)",
+    "يورونيوز عربي"
+   ],
+   "title": "العراق.. كتائب حزب الله ترفض مغادرة جرف الصخر"
+  },
+  {
    "first_at": 1797375524000,
    "id": "sc1558170b9",
    "independent_outlets": 3,
@@ -20686,6 +20718,62 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797320122000,
+   "id": "s096339c589",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797320122000,
+     "id": "a9f89f9dbce74",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNWmZjc0VBZE9CSmJ2ZUxrdFR0TTc2NXNiWmR0UHBUV2FxR18yREZscUI5VHBTQ09aUlp2TUg1WVhUdzV3NWc2N1lNV2drRmhaZl9LT052dk9QU0hVWUVFTGFzQkxpUHVkMVh6cHlzZTlybllNZFJIOWZIT05qNi1FWFBPRmFrTy1tRk1pRjZQZ1lVYU04ZmF0bTJyaUNKMzdsS3BXQTE4MkpOcEFzVE9VNmplMlBNdTBXRXRkY2pTSC1pM0ZmQ0M2SXUycUhaRmFpUHhRYmFRbWRyQUh4OHpLV1hfOWVvd1p4bV9qcHc2eUVnNmRDRnZEZnoxWnpIUlY4MnA0N0ZRUy1oQWxNUW1uaW02c1V2WUd3THd5TGs4VGgza2FlZWdDTkFLbjhWNjJpemJvc0xuek1LMFZtSEdNSEJhU0t6akR5YVM0Ump3?oc=5"
+    },
+    {
+     "at": 1797427800000,
+     "id": "15feb7b53e147",
+     "outlet": "جريدة المال، الشرق بلومبرغ",
+     "url": "https://almalnews.com/2153948"
+    }
+   ],
+   "last_at": 1797427800000,
+   "outlets": [
+    "جريدة المال",
+    "جريدة المال، الشرق بلومبرغ"
+   ],
+   "title": "شعبة السكر: وقف تصدير الفائض مطلع يناير يدعم استقرار السوق مع اقتراب رمضان"
+  },
+  {
+   "first_at": 1797396542000,
+   "id": "sd66a657111",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797396542000,
+     "id": "a3dd82a41b763",
+     "outlet": "إكسترا نيوز (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=xaIzJffOs1I"
+    },
+    {
+     "at": 1797397606000,
+     "id": "af5056e5405df",
+     "outlet": "القاهرة الإخبارية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=vTlakyeGDk4"
+    },
+    {
+     "at": 1797397831000,
+     "id": "a7da89dab8ce6",
+     "outlet": "إكسترا نيوز (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=YMWNhSNrdVc"
+    }
+   ],
+   "last_at": 1797397831000,
+   "outlets": [
+    "إكسترا نيوز (يوتيوب)",
+    "القاهرة الإخبارية (يوتيوب)"
+   ],
+   "title": "موجز أخبار الـ 5 صباحا مع سارة عبدالله"
+  },
+  {
    "first_at": 1797375600000,
    "id": "s60cc76db69",
    "independent_outlets": 2,
@@ -21545,81 +21633,6 @@
     "سكاي نيوز عربية"
    ],
    "title": "ترامب يدعو بوتين وزيلينسكي إلى لقاء مباشر ويعد تركيا بـ\"إف-35\""
-  },
-  {
-   "first_at": 1797356040000,
-   "id": "s1b5c488ebe",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797356040000,
-     "id": "a7c7dd2f7f472",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPd2JvWnVVelYxdHpYR19IZ2ZCQWNWY21hVFNzWlpUX0pQNUNUc1l1Z0tVTk92LTNFekhpTlBkQVFaV0VtNWM5TlJGaThneEt3akZTS2QyTkVSVUF3dG1jRjlFcWE2SV9kMGJvQTRBVExBOS1zNFNlX1VkaVZXYVkwRXkzaFc2QXFLd0VXcDdtNzVhcDhaS1VqZ0Vnci1GalcyRk5ITkJFbDh0UEhYeTRYdnR1Nm8zMm14Y3JydlhENkhvQUxSSXRkcUJuYjRnT3BBV3JmX25tY3huUWUzMmFQUGJiMUkzWkd5d0hhV1VNclVncjNxUExLYmhLcGRiOTZmRnl3ZGV0Z1liVFpGNlItQU1YQjRIbE93R1NZckNiZXFZSVZic1hWM0FnbVdENUNOaVVfa1Y1OE1KV1l0RUgwdlVybWJsMnBuRWc1eENkU1pBcy1tMzMwX1c3UDhXY29YVWI4ZFFqLVBKTjJuR0h4eGYtUFpBZU92ZjlPVDNtRTlXUEhaamRMUWUyay1XZXZWVjBaWFhDd05GUlZOdERuOGtkaVgyaHRDMTIyblAzNGk0VkJSXzJUX0t4UEhkZ3FlSURoM0xTOG43VnpGaVJjM1RibnNLeVA1VUVZQ2VSWFBlVTJid1FqS241UUtwbzVlZkN1aG1yVDhvdVRkbURHVm1uaVl5S28wSnU5OVozUnlnOE5xdVZLM2J5Q0lFNWxtNFZYdF84c9IBogRBVV95cUxQOVBNUkcwdF9ZQjBTekxCUlBsWUVEbVRkdTlyZkphRlFJaXhOTHhUR2NPdmxnWHNqTjR0eWY5ZDZMQkd5XzVWNG83UXMyQS02eVM1RG1pMDd0bklBM0djRGNvVzY0bHdSZ3J2d3pNcGY4UFY4N0F0UDRRZnJkRVlGLXZCbXpsSVFId01RdS1pTWJQZUgzblRiTzJwUHV1dVhFQURFdTNsVWtULXh6NFc1LUE4a1YteFVxZGwwdGJqZGlBUjk4djR0a1d1UVFROS1xMmNOZ1BmaTZtLWt1TG00OF9GeWVsY2tLTk9GdWNJMlBMUTgxM2tDbXRiRmxUbmt4R1BNZHBtR0ZZVnFiclkyaG1FMjdJR0ZSMzFWcVZqVWpVc0lHWWl4V3c2WjRzb3c0ZjhQZ0ppM3lXZUdrTE5CRFhkZkc3QzQ1ZHEteUJqZ3JBX01Zb21SU2JhY3ktOUZQYTdXQmVQd21QWS02b0NfNUdnX3E4a3hHZEQ5QXVoNHNYSWVxcTlrNzJRNE9iVFpmbVdUX3VOOEZXcjdVakl0MEV5QWNyYlhvc2VaNG1UdFdNaVlCVk5fa2Z2ZFJacXVJbTFmdFNkX2E5ZnFIVWVrbHRVUU5HbThVaWVyQm01SEwwbWdUZGZUSVpuOVgtdkJVckxFVVJsSmhTLXVaaVo1SXpFTy1haGxMcEwxMm5Lc0NUcmY2Nnh3RUpTWllIUVJBMGc?oc=5"
-    },
-    {
-     "at": 1797356520000,
-     "id": "a4339fdfdec67",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPMkw0YTVoT3Z3WGpIbTlCVjF4YkQ5dzVKS0ozeG1WSy1kdjZHUk4tSFB1Nnd5OEEwMmd5MVhaRGp4OHN1cERycUdvUlh2bkZUU0VPTXB3?oc=5"
-    }
-   ],
-   "last_at": 1797356520000,
-   "outlets": [
-    "اليوم السابع",
-    "بوابة الأهرام"
-   ],
-   "title": "فخامة الرئيس: مصر تحرص على بذل الجهود الدبلوماسية لاحتواء التوترات الإقليمية"
-  },
-  {
-   "first_at": 1797355980000,
-   "id": "s6a018f1f59",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797355980000,
-     "id": "a773efad724f1",
-     "outlet": "FilGoal",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VWFIwYU5xU0Q4b2RoY2hDYjRWVm9TMUdkTnNNSVJwOGZ5bDNKa01GRTM1Qk5BUks5bDduRVk3RXMzSUxZa2dtM2oyc0dXR0d60gGSA0FVX3lxTE1KM1Y4OXV2Y1RZYVRhcVA0S0oyWi1UY19qYlVUOHExN3lIQTdOb0xpZXRIMEIwUHBPeXQ0RmtiTkNZQ09FMGJIQ3lnOEJvTU45b09TZTlKRzBHem1vTFhtOHVjZXBNMlpIWURBRmRjLS0zel8xelJ5Szc4SENhN2NsblJ2Z3ZodUtZaWszeU54OWJTMk5WbW1BVzBxVENqa2xhdjAyS2kwT19rQm5Za2pvYnR2R2hlMG9xWVBrRGFlRDJ0YUk1eFhrT0xjWXJoY0dsNE5LdjdHODljQkY5QWdJS0pjbGItcm9PZjZlSGh4UHJmQUozWS03ZHYwUGZ0MkhidTZxYksxOWZOVW1DRlEydFdPd1JwNmwxb3FnUF9TYmVWZS1qSlZpdjFra2NaeGY4QjBLLVN1UU9VTm90YWZCRjQzc2lLbWFuVXZMcVBMM0dyU0IwREhFdXpDTXJyRjJWTC1SUjR0c00tNmM3STY3aEVhb25DWU51N2NKMTA5TWVSd2pvUk8yMEh2Y0tYMlRHZw?oc=5"
-    },
-    {
-     "at": 1797356460000,
-     "id": "a3180ff41f100",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNUG5IMUZBUWhsbVpXbWE4XzlGNGtHNW81bmdKYzdwVGNwNXB6S0ZCY3JFVjJpdl8tUkNSVFFQYWVsV3RpM1E4Vk8yOS1CSWpwWlhCOHRsRDBtdGpyRFJLY1pKUGpzdXMwU3JJcVQyaEw0c2hySmZKdHhUVG9zcVltX0xBRlczazhQb0lsRGZ2R3NXVUF5UDB2dXNpOGcyUFdwMmFVV3I3blF4SVZ2eGxTVjYwZTlrR004Nm5kRjgxcHhoTmZKZVJROUh1WHc1V1Q3b1prbkFjMWdZUVNmWWF1ODEtNXl2WGI1Y1VfWm9WeFhaYlZyRkpyRFJlRE1jeTRZRGRLUU5SLUVTYmdPeExmSDhYbGNlTVVtLUpCZ1lMYmdiX2pjYk9qMEpTYzN2WWI1cUI1elB2d2cyLVRVU1ZGZ2VYRVA5OVJ2a09uSzRYMENCc0NTZDJoaXlhNEoyam1sVTNFTVJ2OEQzVkJjeFY5dnU2M0g0dkp4R1VybkpyWm1RS1lPelNwWG5Wdmx4RnJsMk9weTJMcWpOQ2tGT2hQR1gwVHVlNDVtaXdFNlR3eFRCdkEzdS1ldmNDOUVRSG40YzZMbmNhYXlVV2tWcTduekwyNnM2d0Zkd3d6VXJiVk1ka0J6N294Znc3cmtCcndfTFRJYlhqclJQMHpWM2NGUWZwZi1vVHhSZVBnUHJZSTN0SmVwUWI0YWRqelRiVHc1OTAzN0Zrd1RuOFRwdTB2cmFmTVZselVka1JCYnBRYkxyMXFaQV9sbUx6WUVwd292c2fSAdcEQVVfeXFMTVNLWFFaeVFaRGdtanpDUTNMSWVsbFZBYmJxOFVUVGFvdUtwTUlMTXE2bEluUTZmT3FfSHFoWm9XeU5hb3pHVHJFLWhOZnpOVm5mTFJtWGRFSmJrdjFMT3R3X2I0cm5VR1ZLQ2UwZnpNc2dvQkZNejg0YmRKaUloU1dBYm11TDFyUE16Zmc4azFLSWVjZk9KTTUtN0xwLVY2eUY5cGE1bEdXRFpKMFZxT2ZCVVIyVUFtWE9kYTN6dGlnNk1CVmU3WUhnSjhYelJ1VzhDUlNXUEJYNWhVcFVGWXNlMlhfSEpGakE3bHhCRFQwcnAwTTNMc2s4NnU4RVlzQXgzbHRud0lMa3kzdkFwSzlCcnVlUFN4dVk4MVZLMUZfTEJkTThYMzcwOGk2RmU4VUNNLWtVdWZtQnRaYVpCZm80c3BoMXFOcmZNLUlIdlVkR1Z3allQRWFnMjFRMnZBOUg1NVNYbEh6bWgzZjFyR0hPLThsN1F0NDdTZldYSGVxbjhCbDl6ZHJQV3pUeUNCZEplZ3pjXzd1UV9yMUx5Ymg2WUROWnFleUhESW16ZVNLSjh1Nk11d05BdWlObnViUFl3eUF1ZVJyWmpUWjlGdThwenRDa2kxYXNvWG1UQ185RHNseWNfXzZ5TTYxWVAtcGo2SjVWLVdueml0bjdtNVFNejNWbjk3dkV6SkZ5UG5LNHdyQnBBdkV1cXI4X0dHUlI2dFBSWkxhN1Y3RS15cm1FbXhFWWNUNDY2NmFXU201dnVBLXlrNUZjaDBFdHVJdkl4RHdFc3M?oc=5"
-    }
-   ],
-   "last_at": 1797356460000,
-   "outlets": [
-    "FilGoal",
-    "يلاكورة"
-   ],
-   "title": "وكيل حمزة عبد الكريم ينفي قرب رحيله عن برشلونة"
-  },
-  {
-   "first_at": 1797353460000,
-   "id": "s50c05b0bfd",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797353460000,
-     "id": "acd0a78f12adc",
-     "outlet": "العربية",
-     "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQWDlCMHZXYmF6NW5NaU90alpZdzdzTXpnNlRqZ3lpMUtKMHNQcnFmMFFRc2d0ZnUzZUNRZGZqZjhDdkdnZjNrRXNfck9CTGdrTDNRaGRMT1NLd3lfRVJOc2RFdEJEN21yU1liQlgxenY2V0hrMlpKYW5BS19QNGp2Qkl5TmpuN3ZYSWNieDRHRDk2RTQ1U3BnODNBSVdwSjY5VUw0bTBpdjFzTHFMY2h5S1Y5Nk5qQ2s0ckFOSDU2T2VZX2gtdTZtS2VKcXpLMXljX0IyQkFlUzlnWGNyM2syZU1aYTFBS1BDdUkwcFBzRFREazRIWjRlaFM1NnEybDJ4Njhxa1RRTkhELXVyQnhXbnpIQzBzRmZlbUNLMU5zWk5KSUdKanJ4QWlndWg1YXdQd090cU9kV05sT1ROcExoVU16dm5DelQ4bl9MeXFCb1RRRDBqN1RVTzV3UU9rbU1qcUVlMEJ1Z2IxRzF5MFZ0eDlDbzdGbFpFdmpyUmR1UnoxSmR1dlVGWDRGQnpidEQzQ3hWdmxYRzZ3VndLWVdfV2lXUExsZU9UUzBQOGdzTTRqMG83NkRxbUk5TUNfSjUtOFJ6X29pUUQ2TzJNZnhKa0M1eGpwZHBmUWZLeGNqaUdXVHRsOG9uNVRFNTJFLUYxXzJTUGtsMFJwbFJIcGk1ajQ2OXZBNTF2TGVjOVB3eVNTWWpXSDlNcXdyNnFhNHo0WENETDM0OU91OE1oNmV2OG80QlBaLWJVX0FUY0VrQkZ2clowaElMYU9Kc28wTUlLNERhMXduUF9yUG9GaENfYzBZZk1jZHpLeFZQczVNU3MwTE5wRGk1d2hKVEZxaG4yTkxQNS1pTDcyT3g0OW9r0gGUBUFVX3lxTFAtYS1mbTl2RDAzWUNhRFg0RmtyRkxaaEg1alNBRDdXNVhyZUpCN3NFUGZRNWJvWk0yLWpYdFE5SW1PN3VxbmtCQmpycC1GT1ZvWjRNaElzMGlPZ0lMajROLWZyaGVlenpDTVQ2TDBfMXU4d19LUkdiamVYQU5QQUQ1b1Jub1JmZkJIbzdSMTRXTjNUX0JOZW5BZzAyZGtrVGFfSW14Q0xjYng5RW5WWlBPcWtrWnNWVktkQTYtNUxKSEM4S2t4cFdoWEFvM3lPcHE1ODVTOHA2b3F6UmhHaVh3dGI0TXZXNnpYNGtfVlI1R3R3QnRPdDJHRzU1YlRNQVl4QlRpNkpzbHV5bDA0eWFxMnBaS2o2RGJNMVZxU0hMSkZ4eEQ2dS1JZlBQVlhzNmRZei10OVJaYmtVOExJZkdOX2tnQ3JNZkgybkJHa3p5ejI3eTl2MlpHVXFhcnBfMTNDcGROSzBrd1pLd0ppVzQ0ajhiT2lqUGhEVVpLNnhlOGlDaTl6VWlrWFh4dDZJVlpqOVRGTDA5WjEwZ3BqTkN2aFRZQV9HVzM2Q1dsLWFpRk5oWFJkVndtbmtBN05NR3VtZVNORmRHejJwaG5VS0xyZlN1ZndvWHB3VHo4dzk2N2VZejQyTm9PckdTdDdEcVZ4bUk3WVBhd2N2ajFRRmE3eHA4X01zSmpGQjhOUmFBNE1KWWtSTV9HNWhqVGdYYnNMZjUxSEN5bFBwLVhrbTRESUxEaGJfMTdfemdMVkFiODl3T2hEU21YSWtkemJUbHo3Q3B3ZDFpdzBwbDhVeVFNdzRGMTJOaUlGTWo2c3BHenR4WnJPbXRScW8wRk9fVzBpRE1yQ21KRlBlRTFEanFpcVZrUQ?oc=5"
-    },
-    {
-     "at": 1797355294000,
-     "id": "ab2599f751217",
-     "outlet": "الجزيرة نت",
-     "url": "https://www.aljazeera.net/news/2026/12/15/%d9%83%d8%a7%d9%84%d8%a7%d8%b3-%d8%aa%d8%ad%d8%b0%d8%b1-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d8%a9-%d9%85%d9%86-%d8%aa%d8%a3%d8%ac%d9%8a%d9%84?traffic_source=rss"
-    }
-   ],
-   "last_at": 1797355294000,
-   "outlets": [
-    "الجزيرة نت",
-    "العربية"
-   ],
-   "title": "كالاس تحذر السلطة الفلسطينية من تأثير تأجيل الانتخابات على المساعدات الأوروبية"
   }
  ]
 }

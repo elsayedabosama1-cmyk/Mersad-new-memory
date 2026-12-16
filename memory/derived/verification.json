@@ -1,5 +1,5 @@
 {
- "flagged": 3,
+ "flagged": 2,
  "schema": 1,
  "stories": [
   {
@@ -1713,6 +1713,15 @@
    "number_conflicts": [],
    "story_id": "s5e992d21fb",
    "title": "ارتفاع أم استقرار.. آخر تطورات أسعار الذهب اليوم الأربعاء 16 ديسمبر 2026"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 3,
+   "label": "عدة جهات مستقلة (3 أو أكثر)",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "s1a8246fcc6",
+   "title": "العراق.. كتائب حزب الله ترفض مغادرة جرف الصخر"
   },
   {
    "denial_mentioned_in": [],
@@ -4221,6 +4230,24 @@
    "label": "جهتان",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
+   "story_id": "s096339c589",
+   "title": "شعبة السكر: وقف تصدير الفائض مطلع يناير يدعم استقرار السوق مع اقتراب رمضان"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "sd66a657111",
+   "title": "موجز أخبار الـ 5 صباحا مع سارة عبدالله"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
    "story_id": "s60cc76db69",
    "title": "سعر الذهب اليوم فى مصر.. استقرار عيار 21 بمستهل تعاملات الأربعاء"
   },
@@ -4511,35 +4538,6 @@
    "number_conflicts": [],
    "story_id": "s4edbca326b",
    "title": "ترامب يدعو بوتين وزيلينسكي إلى لقاء مباشر ويعد تركيا بـ\"إف-35\""
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s1b5c488ebe",
-   "title": "فخامة الرئيس: مصر تحرص على بذل الجهود الدبلوماسية لاحتواء التوترات الإقليمية"
-  },
-  {
-   "denial_mentioned_in": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VWFIwYU5xU0Q4b2RoY2hDYjRWVm9TMUdkTnNNSVJwOGZ5bDNKa01GRTM1Qk5BUks5bDduRVk3RXMzSUxZa2dtM2oyc0dXR0d60gGSA0FVX3lxTE1KM1Y4OXV2Y1RZYVRhcVA0S0oyWi1UY19qYlVUOHExN3lIQTdOb0xpZXRIMEIwUHBPeXQ0RmtiTkNZQ09FMGJIQ3lnOEJvTU45b09TZTlKRzBHem1vTFhtOHVjZXBNMlpIWURBRmRjLS0zel8xelJ5Szc4SENhN2NsblJ2Z3ZodUtZaWszeU54OWJTMk5WbW1BVzBxVENqa2xhdjAyS2kwT19rQm5Za2pvYnR2R2hlMG9xWVBrRGFlRDJ0YUk1eFhrT0xjWXJoY0dsNE5LdjdHODljQkY5QWdJS0pjbGItcm9PZjZlSGh4UHJmQUozWS03ZHYwUGZ0MkhidTZxYksxOWZOVW1DRlEydFdPd1JwNmwxb3FnUF9TYmVWZS1qSlZpdjFra2NaeGY4QjBLLVN1UU9VTm90YWZCRjQzc2lLbWFuVXZMcVBMM0dyU0IwREhFdXpDTXJyRjJWTC1SUjR0c00tNmM3STY3aEVhb25DWU51N2NKMTA5TWVSd2pvUk8yMEh2Y0tYMlRHZw?oc=5"
-   ],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s6a018f1f59",
-   "title": "وكيل حمزة عبد الكريم ينفي قرب رحيله عن برشلونة"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s50c05b0bfd",
-   "title": "كالاس تحذر السلطة الفلسطينية من تأثير تأجيل الانتخابات على المساعدات الأوروبية"
   }
  ]
 }
