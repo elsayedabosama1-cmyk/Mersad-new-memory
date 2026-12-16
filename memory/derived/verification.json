@@ -1,5 +1,5 @@
 {
- "flagged": 2,
+ "flagged": 3,
  "schema": 1,
  "stories": [
   {
@@ -4293,6 +4293,26 @@
    "label": "جهتان",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
+   "story_id": "sd6d127c5a3",
+   "title": "موعد عودة محمد صلاح لمباريات طرابزون سبور بعد الإصابة"
+  },
+  {
+   "denial_mentioned_in": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTNac2IyMXgxeElTVldHemFfX1doTzlzaFk4TnBTcy1SX0JYZEN5Y2d0QTZROFpQT3k5UWFmM2dScThLMWZnc0JCSW1vSEtZemt6ZGRmNkl4MzRZWHZ2a09QZGUyTkFOVVBQZENTaFVxbGNZaU9QUXVpbFhyNzZhMXladXN0QnNmVHZLOWxscmRaLS1NUENscnBPMmFfUzcxVTFCR3VKRQ?oc=5"
+   ],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "sfef69d12fe",
+   "title": "كوشنر وويتكوف في بيلاروسيا لمتابعة تبادل الأسرى"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
    "story_id": "sf65a2bb175",
    "title": "\"عملية استمرت 8 ساعات\".. أسامة حسني يكشف تطورات حالة الخطيب"
   },
@@ -4320,6 +4340,15 @@
    "label": "جهتان",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
+   "story_id": "sed6d84f21f",
+   "title": "الأسهم العالمية توشك على محو مكاسب 2026 بفعل مخاوف الذكاء الاصطناعي"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
    "story_id": "sd8ac3632f1",
    "title": "الملاكمة الجزائرية إيمان خليف تعود إلى الحلبة بنزال في باريس بعد غياب دام أكثر من عامين"
   },
@@ -4331,6 +4360,15 @@
    "number_conflicts": [],
    "story_id": "s2cf2339e20",
    "title": "محمد طارق: لا أفضل انسحاب الزمالك من كأس السوبر"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 2,
+   "label": "جهتان",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
+   "story_id": "s1c0e09dfe2",
+   "title": "ارتفاع أسعار الوقود ينعش سوق الدراجات الكهربائية في مصر"
   },
   {
    "denial_mentioned_in": [],
@@ -4502,42 +4540,6 @@
    "number_conflicts": [],
    "story_id": "sb91166aa7c",
    "title": "جدول مباريات اليوم الأربعاء 16 ديسمبر 2026 .. القنوات الناقلة والمعلقين"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "sf3fe72f3ed",
-   "title": "مانشستر سيتي يكتسح برادفورد بخماسية ويتأهل لنصف نهائي كأس الرابطة"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "sa1df7f21f2",
-   "title": "ترامب يدافع عن موقفه تجاه روسيا: أنا هنا لصنع السلام"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "s7b31cc0ea3",
-   "title": "الشناوي: أخطأت في تقديري بوجود ضربة جزاء للزمالك أمام سموحة.. «اللعبة لا تستحق»"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 2,
-   "label": "جهتان",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "sa6f5a791cc",
-   "title": "أخبار تعطيل الدراسة 16 ديسمبر 2026"
   }
  ]
 }
