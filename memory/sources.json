@@ -11,10 +11,26 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-f2e516bd41",
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
    "mode": "auto",
-   "name": "جريدة المال",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-4be9085694",
+   "mode": "auto",
+   "name": "elcaptain.dostor.org",
    "ok_last_run": null
   },
   {
@@ -28,9 +44,33 @@
   {
    "active": true,
    "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
+   "id": "src-4d26cd8dce",
    "mode": "auto",
-   "name": "يورونيوز عربي",
+   "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-f2e516bd41",
+   "mode": "auto",
+   "name": "جريدة المال",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-e0a86d6d40",
+   "mode": "auto",
+   "name": "winwin",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-811afa2769",
+   "mode": "auto",
+   "name": "FilGoal",
    "ok_last_run": null
   },
   {
@@ -39,14 +79,6 @@
    "id": "src-4c8a98fa89",
    "mode": "auto",
    "name": "جريدة المال، الشرق بلومبرغ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -107,10 +139,18 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-811afa2769",
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
    "mode": "auto",
-   "name": "FilGoal",
+   "name": "العربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-a278a603c8",
+   "mode": "auto",
+   "name": "البورصة نيوز",
    "ok_last_run": null
   },
   {
@@ -135,14 +175,6 @@
    "id": "src-56feb4c255",
    "mode": "auto",
    "name": "كورة بلس",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -188,14 +220,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-4be9085694",
-   "mode": "auto",
-   "name": "elcaptain.dostor.org",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-0a06713d3a",
    "mode": "auto",
    "name": "اندبندنت عربية",
@@ -207,22 +231,6 @@
    "id": "src-71b130baea",
    "mode": "auto",
    "name": "Kooora",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-a278a603c8",
-   "mode": "auto",
-   "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-4d26cd8dce",
-   "mode": "auto",
-   "name": "BBC عربي",
    "ok_last_run": null
   },
   {
@@ -259,18 +267,18 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-0d087a86b7",
+   "cat": "أخبار مصر",
+   "id": "src-3523ac1445",
    "mode": "auto",
-   "name": "ايكونومي بلس، المصري اليوم",
+   "name": "وزارة الخارجية المصرية",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-086cbf917f",
+   "cat": "اقتصاد وأعمال",
+   "id": "src-0d087a86b7",
    "mode": "auto",
-   "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+   "name": "ايكونومي بلس، المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -327,14 +335,6 @@
    "id": "src-70b7d7db9a",
    "mode": "auto",
    "name": "Howl.Link",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-b2a1779a26",
-   "mode": "auto",
-   "name": "ekhbary24.com",
    "ok_last_run": null
   },
   {
