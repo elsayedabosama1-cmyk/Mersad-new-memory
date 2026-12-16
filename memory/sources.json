@@ -4,17 +4,17 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "id": "src-3141b06f11",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -100,6 +100,14 @@
   {
    "active": true,
    "cat": "أخبار مصر",
+   "id": "src-82da67b211",
+   "mode": "auto",
+   "name": "Facebook",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
    "id": "src-2280e092aa",
    "mode": "auto",
    "name": "studio.dostor.org",
@@ -127,6 +135,14 @@
    "id": "src-3fd34478f8",
    "mode": "auto",
    "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -196,33 +212,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-82da67b211",
-   "mode": "auto",
-   "name": "Facebook",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-156501fe47",
    "mode": "auto",
    "name": "جريدة البورصة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-a925b25855",
-   "mode": "auto",
-   "name": "الكابتن",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
