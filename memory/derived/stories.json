@@ -1,5 +1,5 @@
 {
- "items_considered": 17756,
+ "items_considered": 17780,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -20426,6 +20426,31 @@
    "title": "سعر الدولار في مصر اليوم الاثنين 30/11/2026.. تراجع جديد"
   },
   {
+   "first_at": 1797372392000,
+   "id": "sf3fe72f3ed",
+   "independent_outlets": 2,
+   "items": [
+    {
+     "at": 1797372392000,
+     "id": "ae4329ef89474",
+     "outlet": "بوابة الشروق",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlU1aEpLUEpEcGtRb3J3eG1WcDNBcmh2Rm9ZREJYVUdvZlppcV9rT1ZDb21KMjNxbjJ6YzB1RWRhZURfdjcwYkkxVDNjVTNxaUw1WlhGdkdIY3lnV2pjalNqSjNxNUtETkdYaWw1MG5KcWlseV8wMGdmYkNZMm5rcFNzTUdJb1FWNFhYV3A4ODBFWS1yTGFWN0dXd2R0a1ltTlFfZHhqbw?oc=5"
+    },
+    {
+     "at": 1797378231000,
+     "id": "ab7a21c87cbf9",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/sport/1911488-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD-%D8%A8%D8%B1%D8%A7%D8%AF%D9%81%D9%88%D8%B1%D8%AF-%D8%A8%D8%AE%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%88%D9%8A%D8%A8%D9%84%D8%BA-%D9%86%D8%B5%D9%81-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9"
+    }
+   ],
+   "last_at": 1797378231000,
+   "outlets": [
+    "بوابة الشروق",
+    "سكاي نيوز عربية"
+   ],
+   "title": "مانشستر سيتي يكتسح برادفورد بخماسية ويتأهل لنصف نهائي كأس الرابطة"
+  },
+  {
    "first_at": 1797374460000,
    "id": "sa1df7f21f2",
    "independent_outlets": 2,
@@ -21473,31 +21498,6 @@
     "يلاكورة"
    ],
    "title": "مباريات اليوم.. 3 مواجهات في الدوري المصري.. وبرشلونة يبدأ مشوار الكأس"
-  },
-  {
-   "first_at": 1797331185000,
-   "id": "s8fb5f512bd",
-   "independent_outlets": 2,
-   "items": [
-    {
-     "at": 1797331185000,
-     "id": "ac24f89eb98cf",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5352895"
-    },
-    {
-     "at": 1797336116000,
-     "id": "a3ad1d94587c7",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/15/2013673"
-    }
-   ],
-   "last_at": 1797336116000,
-   "outlets": [
-    "البورصة نيوز",
-    "الشرق الأوسط"
-   ],
-   "title": "«بنك أوف أميركا»: تفاؤل المستثمرين يصمد أمام مخاوف فقاعة الذكاء الاصطناعي"
   }
  ]
 }
