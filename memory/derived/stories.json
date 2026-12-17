@@ -1,5 +1,5 @@
 {
- "items_considered": 20825,
+ "items_considered": 20873,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2438,9 +2438,15 @@
      "id": "r3b39d25f598c",
      "outlet": "المصري اليوم",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdzFOaFV5SW5rbjJIVmhTU2J5TmpFU1VIR2d0amhud1RUMC1qNXh2TXA0UENQcDh0TGlTQloxOTg3dkRPT2k5LXROOVotU2hvaHFYenU4bEt3bm5vZWdN?oc=5"
+    },
+    {
+     "at": 1797539891000,
+     "id": "r8c7049ebca76",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0LTRHdm9VR1JNVGpzYm5Ib0VRY1B3VjU5cTctS0oxamZfbm5UWjBPdFV3S3dlbk1zdFdRRnRlaTA0SFdTeTh4Nkp0UGhEOXJudC1Z?oc=5"
     }
    ],
-   "last_at": 1797516780000,
+   "last_at": 1797539891000,
    "outlets": [
     "www.bnokonline.com",
     "العين الإخبارية",
@@ -8306,6 +8312,45 @@
    "title": "مجلس النواب الأميركي يتجاوز فيتو ترمب بشأن ملفات إبستين بأغلبية ساحقة"
   },
   {
+   "first_at": 1797536707000,
+   "id": "s10d27a9c01",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797536707000,
+     "id": "a7f9508cf1abe",
+     "outlet": "مباشر بنوك مصر",
+     "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxOTldKbFNSUVNvYUlRaHpHSHlHYjM0bWZUQk9CSW9ra0lsRUh5bVUzbUU1QWwtZzNvR1lHNS00YTdfV3BDRmlJVHY0aldqenhzWkR4V3AtWS1iWnhMNmpYUngxdFJ1SGloZHM1VGt4SkI1NWRoTnJIamRRVXl1R0FScnh2MVc5NHk4SGFQdGVyOWhYbXFxbXprdUtTTV92RFRQcEpuTnFoWklnMkh5c3R5NWEtSkZobm92d3pQRUVWQ01VSXIyZ2EybU8yNndRV1FDN0hZTThJVFF0ZXVnNVo0Nmtrc3pOMkE1cWo1ZWlHM3VQZ1VlTGR2RzNWVGVDeXFKNUlqRHZINXFwcDhKOEUtRl9vVWlvcDRHb1p2Z241MzBDVTdGYXFyN1B0Nnl3aHQzbkhJUHhRVllMZXNHckp5eldBUGVmVHJxeTZJTGg2TlFBcmxVc3Z6czJUZlF6QzQxdl8xME11Y0xTejd5eTl6UUZzNG5ndlB5MEZZQ2h1QnBHRE0ybVdSYVdjTm5nYzU2QWhXcUszQ1RFdEd2VHhKRVQxR0FsdV83VjBKOWtzVElxQXRYNkxQejExS0daYm1rNzY1bTloZ25ZV0RMR0dXd2UyeWl1RnNpeUc3Z2QycUdjWW9aWnhxQUxIdmFoSUNyVlZZOWs3VFY3ZUtaZzFR?oc=5"
+    },
+    {
+     "at": 1797536776000,
+     "id": "a164f4f52dab6",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZUp3WXBPQXNBOXk0bmhvbDhGRTVzcmpMLUl3cXB0aE9rWURtc3UwSXB6QjlBQWhYUVlSSUFzaHlRREkxYVd1QmpHM25sMll3S3MxUmp1RFcwYm5RR0ZMMnBLLWNqZTF3a2hLd2VmY2lNT3o3SEx1QjltTG1NTDdrazJPMHoyUmxlOFNfZkVNZ3RNSHI1dHBVOW1KT25lbHRXQUpLTUVPVVZ3TDhpaWgwVWowMEQ3UmVlN0dFLXBDRjBxMVlXMy1rckpyaVYweVVrSWJ4NnVSalV6VmdLZ3NFdzJIci0tbEFLdXhFZVpWTVVNQl9sNWpDdm5TZGZoSEs4UGZ0TW1uNzczU3VQWnphLU13OWUwZw?oc=5"
+    },
+    {
+     "at": 1797539100000,
+     "id": "aa34e0f87fb47",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kUWpkSWZscEotVzJtX3U3NG9Md1cwMkphTnFGcW5sX3d6OGJWQWFUMjVvUk5VT0RoTG42RVpBaTV6MWZPS0thbzZFZHhmUlBLZ2xWb0VR?oc=5"
+    },
+    {
+     "at": 1797539499000,
+     "id": "aed897727c0be",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQcXdIRnV6MjRsblFVS3pUemtoZnc5YXdDSVJrc1c4eUZYMjJqYzhjSWJZR0RldE1GckJZMWNDUDZGNTUtVXZhWGhqbFdOLVo1bUJjMlExN0gyWWQ5NWVOQzRFd1RlcWpaQ0d4ME5pQ2Ryb01aa3FRcUVTQU9ZYm1CSTZxYjB6YlZXbEIxNGtMRVc2bGNNVm9ackNnVDVrMEFZNER3bnFudXhDdXA2eS1JRUVMcTlMVWM2LS1Rb1NZZGJQUzd5LVVKUUNRQjgzSnRMcDN5NDNDaW1Kbno0VXJoOF94WmtnTXM2NzhKYldzOG05eTdnVkFDXzg4MEFtTkNTcmxULThWRGl0cUsyaHhnSFZIM1JlSWxzbmRtMEhYampmRTZvQTRqS285WG5Ub1RLNktkcG5ncVV3VlRUQWk2TDg2ZkVfQ3BTTVZWdUtOVUhnMU40NFp3QXg0UURzWVA1bjhFRU50XzE1Wk94c04xVlM4MHBXZ1ZyTDRMVkdqQlhpakhZdEZvSjJhX2wyZVpHQjRaV1RLSEk4TmJkcjFvS1FKSTZLNy15LVdIOGFIcjJaa1RnSFJOVy13T3IydXpzWXJFZFFnRGI1eXc3WU1MOHRWUVU0RXREMmVOdndqd2E3eU1tTmRPcjEzTFQ2Wm1fOWVzWlJLSdIB_ANBVV95cUxOOEk5OGdLSmctNXoyOVpSRzdUaXZwYzhyc1ppbzlLeDVUNGNJQTk3WTNOazFDOXhNTVlmMkFBNmp5YXJrZDdBbWJIcUxDNUNpY2M4OW15akNMWXFaNnhVREh6Q2MwUkJ4WXZaNExRaHhtZEVmdFFra2RVYjBSUklCVzNHSlNVbTJ3VTNMMm1sX0Q2M3FzMTNYMnY0bm9sYTRyVHhuLTJGSHhLSVFlSENWbTQwMWs0aGVUR2hUdnNlaHVmNlUwWWFmemZLZjMyYmFtSl9SQjJTZWFQOU4wbUpyQkl0VTgxT2hwWFVXVjBBaTJkak41WG9JblFOVG9UaXAtelFUQkhmLUdNMzR4OTYxYlVabWdFT04tYVBpZ0hGaG1IMmpsbHJab2NYaHdFQlBDbi1mZVFzczB3cjlIeExuR2c0eFI3NUZvWUJNU19HNlpZOU9Ec0l5SS1nRkRQbG9SQlBqN2JsYzlhUDNsZVMwYUg4c010RDZwbkctRVloSVVZcl91akRtXzdGUzNsUTZZeVlWcmVLLWEzZ09LZXFnSkFKOEctYnlTeVYwb1gyY0l0WGVyU0x3TmY3dU9IbG8yS0FOY19ncnBMS3VDanhNUFJRb3VnUzRJbVp1bmFiRU5UY1k0c1VVVktqcUpPTlVFV3Y0VTQ4RVZJYnlK?oc=5"
+    }
+   ],
+   "last_at": 1797539499000,
+   "outlets": [
+    "Masrawy",
+    "بوابة الأهرام",
+    "جريدة المال",
+    "مباشر بنوك مصر"
+   ],
+   "title": "بنك مصر يطرح وديعة فليكس بلس لمدة عام بعائد يصل لـ 17.50% يُصرف شهريًا"
+  },
+  {
    "first_at": 1797518651000,
    "id": "sec48861dff",
    "independent_outlets": 4,
@@ -8550,6 +8595,12 @@
     {
      "at": 1797516619000,
      "id": "r8f1107364285",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNVTN3SVVSNmExRUpUMU5ZZHBleVljcXRJd1Y4eEloMVRrclBZTG1XazhYeFBsRGNHUUZ5QjZ0TFBqLUR2X2szX2lvNG9acS1IM1lmRmtUa3QzSXR5N1ZiVUg4Q2Fia2FucENhNmtWb3BRNHhrejVUY3VhT1FqV2JHMzI1aXR5WDNDckdFTEQ3QlJ6QkY3cndfbjJXUUUtQm1LVHU5VWZYWGN4U1NPX0Fic3htbWxtTXFPTF9wSDN0aHpDc2ljMUVTYTNwSERQRmJVTm1RNkNxb1g0dHlKb3BaS0E2NFhLNEdFSVBsRWR3aUx1SUZjUmU4b1lCa0NzRG5nRVNlalpzVnA1dTNZSmN2VjBQWnBCV29Nd1Uxd1F2TGJoeUg2UUdpUFBUTFlMSVNLdU1EQVVIVXVZdXp6bFozX3V0RnhWRjV6QnhReVNKbVJYT1J2RENxaFoxUjNkYnVSWEJNWnBkUXg4Z01tSVVMYXZfZjdOT0RkRGpON1l0YTFXbEkweTJONFFfVHlxcmgtRTJPVllkN3VWSEpwVWc?oc=5"
+    },
+    {
+     "at": 1797516619000,
+     "id": "a8f1107364285",
      "outlet": "جريدة المال",
      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNVTN3SVVSNmExRUpUMU5ZZHBleVljcXRJd1Y4eEloMVRrclBZTG1XazhYeFBsRGNHUUZ5QjZ0TFBqLUR2X2szX2lvNG9acS1IM1lmRmtUa3QzSXR5N1ZiVUg4Q2Fia2FucENhNmtWb3BRNHhrejVUY3VhT1FqV2JHMzI1aXR5WDNDckdFTEQ3QlJ6QkY3cndfbjJXUUUtQm1LVHU5VWZYWGN4U1NPX0Fic3htbWxtTXFPTF9wSDN0aHpDc2ljMUVTYTNwSERQRmJVTm1RNkNxb1g0dHlKb3BaS0E2NFhLNEdFSVBsRWR3aUx1SUZjUmU4b1lCa0NzRG5nRVNlalpzVnA1dTNZSmN2VjBQWnBCV29Nd1Uxd1F2TGJoeUg2UUdpUFBUTFlMSVNLdU1EQVVIVXVZdXp6bFozX3V0RnhWRjV6QnhReVNKbVJYT1J2RENxaFoxUjNkYnVSWEJNWnBkUXg4Z01tSVVMYXZfZjdOT0RkRGpON1l0YTFXbEkweTJONFFfVHlxcmgtRTJPVllkN3VWSEpwVWc?oc=5"
     },
@@ -12815,36 +12866,68 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
-   "first_at": 1797536707000,
-   "id": "s10d27a9c01",
+   "first_at": 1797522706000,
+   "id": "sc00041ebb3",
    "independent_outlets": 3,
    "items": [
     {
-     "at": 1797536707000,
-     "id": "a7f9508cf1abe",
-     "outlet": "مباشر بنوك مصر",
-     "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxOTldKbFNSUVNvYUlRaHpHSHlHYjM0bWZUQk9CSW9ra0lsRUh5bVUzbUU1QWwtZzNvR1lHNS00YTdfV3BDRmlJVHY0aldqenhzWkR4V3AtWS1iWnhMNmpYUngxdFJ1SGloZHM1VGt4SkI1NWRoTnJIamRRVXl1R0FScnh2MVc5NHk4SGFQdGVyOWhYbXFxbXprdUtTTV92RFRQcEpuTnFoWklnMkh5c3R5NWEtSkZobm92d3pQRUVWQ01VSXIyZ2EybU8yNndRV1FDN0hZTThJVFF0ZXVnNVo0Nmtrc3pOMkE1cWo1ZWlHM3VQZ1VlTGR2RzNWVGVDeXFKNUlqRHZINXFwcDhKOEUtRl9vVWlvcDRHb1p2Z241MzBDVTdGYXFyN1B0Nnl3aHQzbkhJUHhRVllMZXNHckp5eldBUGVmVHJxeTZJTGg2TlFBcmxVc3Z6czJUZlF6QzQxdl8xME11Y0xTejd5eTl6UUZzNG5ndlB5MEZZQ2h1QnBHRE0ybVdSYVdjTm5nYzU2QWhXcUszQ1RFdEd2VHhKRVQxR0FsdV83VjBKOWtzVElxQXRYNkxQejExS0daYm1rNzY1bTloZ25ZV0RMR0dXd2UyeWl1RnNpeUc3Z2QycUdjWW9aWnhxQUxIdmFoSUNyVlZZOWs3VFY3ZUtaZzFR?oc=5"
+     "at": 1797522706000,
+     "id": "r39d2f06682f4",
+     "outlet": "قناة المملكة",
+     "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOTFpGLUxMbXRjMmZ6ODZxTUdWMXFXZU1oVWRBaElnMjhId1l1RWVCVU9uWUg1am1YOTJrOFlZTjh3MHlHNHhuaWEzbXVUQmEyOTZSX0RuYVhrR1JvV09xQmNPaGVYX09Nc0JiOUNyOXRFQlFVQ2w2bW80Z2RXMVZYeEQ4SkZNMlRoRmlHSE12NklBWjhPcUxTVGFiM3lPMHQyMERqTlpTM0k0QXZKZ0dLNDdMek1SNERNX0tVQWVvRXlidlljZ1BrSEtfYktFZlF4ck81UUozVFNnRlRIZ2JEMFdIUE1QVl9FUkJlSVRucEVmQWVRRGQ5clFCcndxa3QySVpPNUdvOEVvMHFmanhGZHpJS3ByQ051OVQ4WlJsYVdSa05IT1o4YmRkQU04TTR0SVJZTktOcHBUaUN3b1NuU19RaDJnanVDbHRzeEpZTWppUTVTb0J0azI0OVZ0UVhiYVNkaUhGM0prRUVJSjR4NV80Zy1YdHMyLWZVcS1BR2tLMnFMa0d2cWRGa19YX3Q4Wm5yNEExQmVseEI5ajIzbEhvRHY4YjdiY1BGTHpzclNxa2tGbUZHMnNabk1WZkpwWnBoMDRxd0ZBVDNCS0RrRUF0Ry1vTG95eTJCWnRycXBSdzVRbWhQUGhUWmpZZ1k0UUZNWkVWT0ctZElxNVVxNWY3bzhOTlRhRUhF?oc=5"
     },
     {
-     "at": 1797536776000,
-     "id": "a164f4f52dab6",
-     "outlet": "جريدة المال",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZUp3WXBPQXNBOXk0bmhvbDhGRTVzcmpMLUl3cXB0aE9rWURtc3UwSXB6QjlBQWhYUVlSSUFzaHlRREkxYVd1QmpHM25sMll3S3MxUmp1RFcwYm5RR0ZMMnBLLWNqZTF3a2hLd2VmY2lNT3o3SEx1QjltTG1NTDdrazJPMHoyUmxlOFNfZkVNZ3RNSHI1dHBVOW1KT25lbHRXQUpLTUVPVVZ3TDhpaWgwVWowMEQ3UmVlN0dFLXBDRjBxMVlXMy1rckpyaVYweVVrSWJ4NnVSalV6VmdLZ3NFdzJIci0tbEFLdXhFZVpWTVVNQl9sNWpDdm5TZGZoSEs4UGZ0TW1uNzczU3VQWnphLU13OWUwZw?oc=5"
+     "at": 1797526146000,
+     "id": "r8080d0ae0f2b",
+     "outlet": "Al-Monitor",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjlmRlB2OWNqM0ZzTTJpcWVVOFl0aW9sSE5aRjZMTWVWWW01WjZRQmwxOFR2bGFFTmJEcnM4RngzRGo4cEUxMko5X1VjNllvbW9yd2JGdElCX0djd3l5OTJpYnNSdzUwaTU0VWE4MTBEOW9hbllIVUNjSEo4bkRVLVpsVjZ1eWJtQzdQWTgyZDBkRkd0dVZRRU5lVktOWmxkazc0TFVEdWQ2WlZpWXdRaDVjaTBaVXlZWkJWRjdn?oc=5"
     },
     {
-     "at": 1797539100000,
-     "id": "aa34e0f87fb47",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kUWpkSWZscEotVzJtX3U3NG9Md1cwMkphTnFGcW5sX3d6OGJWQWFUMjVvUk5VT0RoTG42RVpBaTV6MWZPS0thbzZFZHhmUlBLZ2xWb0VR?oc=5"
+     "at": 1797541238000,
+     "id": "r876c3158ce3d",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/17/israel-germany-missile-deal-israeli-ministry-of-defense-surface-to-surface-missiles-e"
     }
    ],
-   "last_at": 1797539100000,
+   "last_at": 1797541238000,
    "outlets": [
-    "بوابة الأهرام",
-    "جريدة المال",
-    "مباشر بنوك مصر"
+    "Al-Monitor",
+    "قناة المملكة",
+    "يورونيوز عربي"
    ],
-   "title": "بنك مصر يطرح وديعة فليكس بلس لمدة عام بعائد يصل لـ 17.50% يُصرف شهريًا"
+   "title": "إسرائيل توقع صفقة بنحو خمسة مليارات دولار لتزويد ألمانيا بصواريخ"
+  },
+  {
+   "first_at": 1797489360000,
+   "id": "s20cd3c6ead",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797489360000,
+     "id": "abf878d6631bd",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LaEx1RmllMm8xem42MVdLWDZJejFpcVdkZ3lHYVpCSXVmRzByR3A0b3dCeUw3SG5jMS1EQzk2Z1RmaHZLMk5HRGhxTFdMdW9SeFpMb1V4bnZwUXF2REhR?oc=5"
+    },
+    {
+     "at": 1797497700000,
+     "id": "af9e5edd3a407",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xVDduOEt2VlFWR3JFQkFKVmVQM3p5Ni1qeXJSRnZMdVBYWEp2YXRPOHFfaDZVSzNfRVdfc1lTaUJmemdGSk9fZmxSS3BqQ3JnRkpNanNR?oc=5"
+    },
+    {
+     "at": 1797536734000,
+     "id": "abde1c31c2412",
+     "outlet": "Kooora",
+     "url": "https://news.google.com/rss/articles/CBMiuwdBVV95cUxOMy1lZFFYTXhMZmpmS1JjNjRBRDdBVTdYaTBQZ3N0WC1XdXBkRTltVzZ1ZVpSRVlxZEV6Nl8tdWpMcWhYczhrT2dRYlJQZDRYcXdPVHNRZllGOXZOM09RaWFadnNVWlNwcF9oRVhtbng0ZC1ja2ZSWEFUM01hSzUzT2pLRHc2bU0zT3dOZ2Q1RUx2WHJ1OHpMSGVzVE1lbHMxbXlFUXBiNkN3LW03U3ZTakRuR1ZFcVlUQUJPVmI2Qjhrd1BUWjkyMThPOW1rc1BqRHFqWmJqQlk4M1oxblZiSDF0RGl0R1lBMmNUaThaTGN3S3llU3ZRS3pBWnlKSEg5TFAwbkpRVjFjWEROSk1VWWJyYUFqbDBzNWkwY0YtazVveWdKdVZCT254N194YzY0Mkt0dWhJZG5GR0FxNmNDWnZubjFfMzlDY1ZWaDA2cjNYdkhNQU9RNlhZOTBGdjgwNmM0VTVSRUdTOFFLcnVuWk9YSXdPeUhfdEJIdVROcVBudF84QlFqcEtOVUJpOUNIdUhyVkhCVzdIbTFsZUt4Nlg0THJYb2FDTDZ6TzZsZm0weHZuc3kwbHNqXzhUaUJqbExiUmZFQld5bDNKYVRzZjBlMjdPNWdlTzhYRXRzSDYwSjExMDlRcWRtVThoZWlCMHNJM3pKMGdxQTZXLXdzamgyaFZvT1FpbHJiSTVSREZCYUx1cVVTRktrb055b0l6Ykstd09HbEJWb2EzaVd6dDFKR0VaYXBVYy1pQnRYRkZvSWJwVHNKMnQ3aDN5dlJsZHVCbmJrZlpOR1d4SElxS0o2OHNwS0RCMmEzdm9WSklKU0ZUY053UnRBZnpUSl9oYXpPcWJmYjFVNmpnS08xSURGNVlMU3ZpWVdiOExBYkVyel9XWVVFS3pVM3ZuMWFqd0o2SVFDS1E5S2syQWJuOEtsR3o4Z0JGOFJOT0x1UmpiYlhzLUp0MUlNWlVrcmdZSzJlMW51SUZYLWttc0h6VzZkMHJBNXZyeGt5OEdjM05oR1JURGY2X1kzTDBHSGpXSWViWW5iVTU4bTZRUTh5REpacWVZRndfVERPY1YzR2RDNDFTMXdJN0g5NmxTaUItWndPSzFFVWlqTThjVHpkVEhZYWx3TUhqYUZYUVgwenRvYlV4dEZ5d2ljaDc3NWNNNVRiYjhYeGNjeDhyTVVvLXlxUVRIdzN1TG9IRGxTaXlFc0tWTnBPVmtxZG5vTXBweERlQ0pRMUY5LTg2UkI3aHlFN3otREJ2WExB?oc=5"
+    }
+   ],
+   "last_at": 1797536734000,
+   "outlets": [
+    "Kooora",
+    "المصري اليوم",
+    "بوابة الأهرام"
+   ],
+   "title": "الموعد والقناة الناقلة لمباراة طرابزون سبور والنجم الأحمر في دوري المؤتمر الأوروبي"
   },
   {
    "first_at": 1797512383000,
@@ -22581,70 +22664,6 @@
     "بوابة التكنولوجيا المالية"
    ],
    "title": "الذهب يستهل تعاملات الخميس في مصر وعيار 21 يسجل 5750 جنيها"
-  },
-  {
-   "first_at": 1796294632000,
-   "id": "s971acd5a9e",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796294632000,
-     "id": "a71765d69b7f5",
-     "outlet": "قناة صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQcmVUS1NyZEhDUnhrV2o3b0lnVkRWUFF1dVV0LWptUnBEUHI1VDJDR3d0WXlDVlFfYlVsR0VUd2tkRERjbng3SmQwRTBobXZOQXlTMFg4OS0zS3RSV3IzMjNWUEhabVZucERWNDNoMWxObTlUM1RTOG1pbWVDcjc3cTdFOGd4VURUX2pPb2J2SjlDZkhFbS1wNndiT2lia25QOGhGa0o2dFgtbjZRM0E5R05FWVhPN2lKYmRIMVM5YTV6RDdkdmlBU2o4cHQ5RlVhb0NqNUNraDhSX2lKRFcwZXQyOHZfNTd5TUxlcEhsQUlibnhIYWx2UmtTRE9nekxlNDlEcFozc25YWWppeWxMbmNaSjdQSXJ4b0daNkpBd0l3Z3F2VDZvSVlzd3BoaGdmdW1ZY3VJN1g0MmkzQlJJ?oc=5"
-    },
-    {
-     "at": 1796295120000,
-     "id": "a260c837b4857",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOaUdtTk5RWTU2R1ZDdURXN2xwMEFHeUVodV9MMTVfbzFMelpqT3YzaHQ3dTQtRkV2UGVtTmMwTm80TkdSVVptM1ZzNnQ5WWJrakQxdEFjNEdUM003bDI1OHU4cnFGenczQWNsTWVkcTFUVzJWUlBRRVY1M0M2cWRMTGpSbGtlYTlrWTlsZFF1SnVycUFGcnhZelNvcjlDN0F2cmdWMWxkcnJZaGM4X1p6VXgyV1IzbjV0ekZsM2JNU1k0TTktd2FVS0lHd1ZCdjctZUtpSEY3Wm9ZODdyV1I0enA3ZERQTEhCY2RYOUpYWUF0aUcyazJZX0hvbkphZzhIQktScktxQWh2bnNIUG5UNWt0aGpVeU45X09zc1JEZ2pQWFdQSTJUYldqVUR0WmlMcUxTQUpJSzRraHBkTkhuaDhfNEdXUmZ4ZDVFTTVqMlZTTEp1TEstcDFuRng3SDc4Tm5zSTJpOVFfMHAwUFN4X0NQWEdMSUs5MHBabEFMY1JqRGdKbGRTQ3NfOVhPWEpLRjROUjZNWkNRRU5tWHRGOC1NRW9ZeHlhckJOYlN3OG1JTVV0aTN5LTdpTUtWRmVsMUZYdmRfY9IBwgNBVV95cUxPaDZzMVBYaGNlYlVlY0l2MW1WN1hwUjV2SEw4UVlWeXpBTTRDcFVVMjV0VlJqcDlrc09oUHRWZFZBdXlWS01YSVcwbFpnc09nWFFrSEVxcE1Hd19xaHVqMGU1S0VTNzlhcFhxNGFuTWkxdzY4NVdKaXJfX0lib0VhWlg4cjRoNzVmaG9zbVQ2dGFKMlhRQkItNE43YVFhQ3p6ak1ncWFqaUQ3V2ZId2J5UDlPM0Y0dXV2R1BYNGVUTDZHNTVsc3E2cmFQa3puMHJBRS1qWGtyMWxvT1IzdEJoeTNaYVQ1WVhBRmh5di1ob2tGbklXNG1yX21EdXd0RlM3U1pNa0ZkTk40akRsRW5rbWxvQm5iU242Q09EVzAzLTRuMk9aU3A2b2UzZUNFY1A5WjJOaGRFTmg3V2pnaGttX2l1WFhTeUtnYTV0dU9uM1dRRWZfVFBjeG51cUdvSGhFS3J1WGRjVTFCd3VNbTlrOHd1SDJteGlqNm93TDJlNG9pYTExTHNFeTFmTmM3Yk93Y2xtVmRhQ0V6TktfVGlUV0ZUMGRLd0NLZ1RaUjU3OWZtcXR3bEF1MHdhT0FuSC1wMmc?oc=5"
-    },
-    {
-     "at": 1796296740000,
-     "id": "a8570d8c08226",
-     "outlet": "موقع الأهرام التعاوني والزراعي",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XRl80d21QbVhMcjdQUl92TFhsZURob1JLQWtHY1d5bTBhXy1PVFZkNGNKanN1QWhRdEEzWXZSZTZJZ3IwUGpHQW9ncnFidEM1M3lMbg?oc=5"
-    }
-   ],
-   "last_at": 1796296740000,
-   "outlets": [
-    "اليوم السابع",
-    "قناة صدى البلد",
-    "موقع الأهرام التعاوني والزراعي"
-   ],
-   "title": "منال عوض: تنفيذ 3321 نشاطًا سكانيًا استفاد منها 237 ألف مواطن خلال نوفمبر"
-  },
-  {
-   "first_at": 1796294917000,
-   "id": "sfa474245f0",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796294917000,
-     "id": "ab20e2c5d7583",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZWRzbzNlWFFvV2R1eXpzemdrZ0RXdENVdlJnOXdXdHNfNWxFRmlELWU4bm1SQkFNOVZDSHhRd0RYTEYtYkkzampjdjlYQ3JpMm10Vkk3NUZaVWotYVpMSS1XODd1SHJwcC1yY3BJd0lZWHF5QXdjT1BMdG5ZWUR0Q3JhLTBxS09Pem1LczBLVlJSVERsMTdfVTNyS29JaVFkcnpkVFVIYw?oc=5"
-    },
-    {
-     "at": 1796296080000,
-     "id": "a3ecc14884886",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNMXZJcGJ5NDluT2xVRnJ6dUlzR0ZUdDY4dXNQMEg1bElkeGJEMmU5Q2dNbE13QzZLQjNZVXRxeEVRUmFlU05NeHFHZWZrVEExWFk3bE4yTlhuVjZreDhRWWdBYWpUUUtoZXNySURZaHZSVktHSndENkxNRTJQeWhvTXpfUEZvRlAwZ1ZibzV3OGd6WEFIeXA3ZUdsUzV2MVBWTFV2NWs3enc1REdHdnlxZ0ZOWW85Rks5UTZpaE5KYkJGN1R1eEZyUUVxaGJmOE5sckotTmk5N21odkM0VW1PMzVjLUEzanF3aWhaa2wzVDNIS2JLMjFzMXhDWXAxSU5HUFhkOXkzMkY3Y19OeDBzQlQtbXNITk9qbjJGdE01MG5NbFFiN2FqYVJYUWNzcTNzWUVFdy1GRjNSazRBanJoemt4T3ZWRG5pRFNPYWwxWlN5YnBxWlZLU0xRc0ZjcmlqTDBnTkl0anF4dTlqajlVdEtrWTQyUEd6a1ZoNHFBM0prT2phdWVpQm5Hdkw1VzNDQnNYblE2aHB2NW1kTXNfYWpHSlg4SHRJVnRRcTg4U3FnaERrSGxwR3BqZURiUk5ZNU1XUVFYZGltRWtjSmpmallocG5jOTM2TGFYWkhqc3Azck12MDFXNklISXRVakpQSlMwM1RBNjJ3aUZWNVNlMjlKNWJSSUxPalVVeEZNSlo3T1FmQ1pjWVVhUkJxQ3NBUHhUX25hdm9wMVVRY21jaWlpSG9RLTY3ODA0aC1pMWJzSy1xbDZjOG1zRFVYZ9IB0wRBVV95cUxPaGVuYV91ZzRzaExDaUxmOF8xeGVaeGoxbUZxVUloTnNsQ0RGZEREcjVXYWxUNjFqU3lPd1lQUVlpYTBzLTM2X1ZDSDNXeUVNWU1PVXhpdTBaWGl3VkwyVkM0RTlvc25UR2Y1QVpMTV9xRjVnTnBTYVQwVmZCcmw4SlAya3Z6WlZTUG9FNEp4aFZhMGRMWGpHall5NEttWmt2OS1MOUdlWjNGb3l2Z0hGRlJ1T3ZDQ3FXbjY0VlItVG03aWxvZGtOcDB5R19oVU1wU3UxbHJGMENhTjJ2OVFpR1M0SEwyZ2lWaEN4S1hoekhncjdfODJvWkJicmtlQkxyOU9URl9XYzV3TUhVU3VUVmdHN1ByV3BtdzFKdUw3RjhueEVjaXFWTGs2Z1lkc1FvNzd5bm5HREFlcmQxY05RTFYzMldGbVhfT1IyM1hWNk9DWDdYb2t5WjNtZUFtbEt0RHNvNkNNZGtaZHJCTTdPMDlaQmNFSGkyc3o1a1pMZUtDYkEwcDNfc0lpSUgyODlueHFQbFpmT1JveU5UZzNWMGNaSEp5VG5GSFc1Tm5Uc2VVSEpJQXJoaHZPaTlEd0hiNUE3SFJLX0dmOVY2V3VHZVNyVmdfU1A0R0E0Q29QUE0zN0xwR2J5MjZOZ0lkZ0dnLWNBeTVMUEprTVFTUXVxc3Job0QwcVBiSTRUb2tOQzdxLXRQTVlFWFVWTGtsU0o5Sk5TQzMySzJEYkx4MlBGbExKcDJWeGc5UzRMTWpMOTNJNjMtbzFtRFVWSFZuS3IzVXNB?oc=5"
-    },
-    {
-     "at": 1796296200000,
-     "id": "a4bd450c44e45",
-     "outlet": "FilGoal",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xQjRrbEVOaUhIS0VLd0s2ZmVNOHo2UDVHQkJlREpLUkJYbGVuUHZ2ODhxVWNpLThrZWxhVkNxWE1KbGw1ZEdDWlpLLTdWa1ln0gGoBEFVX3lxTE11UjJMNmhCcS1GQUh3bXpDTkhJcEVxWDg4aTFvSndmcEU5VVl5dmtidDctazhFY2l4U2oyZnRFX0JWdm45bU1Ma0tRZnBfU19lbUpIcjhWX3dwYmFwS19TejZYUmFYaHpQdUYyb1FXMV9rRHNqeHhxTVBxVkx4WXFBd19hQkljeW1ncEw0MGhVb1Vrc1U5c1drb2hvLURhV0owMTlsVlZkMWVvRWxEaXJIdmtxZEROSDd2STUtZ0ZZQ0hQZGRYUG1HQ2w3dWd6ZjdheEVGTWx0TGVRREI1Tjh1eUl5MlhpVWRhbGU0cUVkb0VFSjRYMXVmeWRuYmVFWEhVVXVpVUMxaFpCdkY2TEk5TUdRaWFReWtRcG1JZE9fT0RSaFh1bXdRTmlpMFBXczhYb0VFRU5qMm5zZzFNNzNWX01oS0RPc0RMYWJsYV96dkM5d3FJQk1iNGVrZDlueXFlU2gwWDRSdlJma0YzSXpPNVdzcXdkVFFmc3JDR281Zk5Ea1FWWENPMml0Ui1sLU0zeGY1RWo5SE5oVV9YMXF4YlMwNkhxakhycXhTSHVHMHJuYlRycTZfVGdRYzlEVFZoN1JCSURFamMzNzV0UkhzWkp6WWlnMW5ULVZEU3BVeEJQN2d3bVRTVVVWRE1VTlVxTldSd3VlcldfTllURndxQ0p0NEN6UVIwU0FPSWZrMFpBNHBST21oTVUwWVNOcGd0QTh1QlhsRg?oc=5"
-    }
-   ],
-   "last_at": 1796296200000,
-   "outlets": [
-    "FilGoal",
-    "بوابة الشروق",
-    "يلاكورة"
-   ],
-   "title": "اتحاد الكرة يعلن شطب 4 مسؤولين ومنعهم من ممارسة أي نشاط"
   }
  ]
 }
