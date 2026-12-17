@@ -1,5 +1,5 @@
 {
- "items_considered": 20048,
+ "items_considered": 20108,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -4506,6 +4506,59 @@
    "title": "تقارير عن اتجاه مصر لتعيين عمرو أبو العينين رئيسًا تنفيذيًا لصندوقها السيادي"
   },
   {
+   "first_at": 1797484847000,
+   "id": "s646f3e4f19",
+   "independent_outlets": 6,
+   "items": [
+    {
+     "at": 1797484847000,
+     "id": "a0b987555e44d",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPUFFSN3o5d3RVTTV6cEd2emJBdlB4dEdTUjA5WVQ1UERwajJPY3I5NmdWTTA2LWxqSnBrNWF0OGRDcTVtVFdsbUswZFhHV3piRVg4QzVlTlhvcTEtSXFmRWNUR1pLaVFVZkJaVklOeWFuZG5YVllKcmhGS3ZDTXpYTjdZZTV1QXRIN0VKdjc4TXlzOWhLR01JbE9UOXpaY3pkZjdFWkx3cTlmX2xmX1IzM0lDaHkzalltMEpvLVZ1UnFBS0Q0ckZ4YUJrbUx6UU5ITDBpb2ZkeVVJVmItTjdCN0ViM3FydjNadGpPQ1NiV0c2bDR6NnM2N3REZFBOc1M5WU5XN0t4Slgxa3NfMklHOS0yRWZsQ25lSUYxZmpXYXFsbnlVd0xpdEVIdjlJQlUwYm1Db3Z1NUl1bnZXaXFzbmZMSjJZeW5GT3BKT1ZnWXhzYmRoR2ltUWI0X1F1Nl9sOWlrcEl4bXo3ZWNLX29tOGl4cUMydndNek5mekUxRURVVE9nRjhNQnlfT2tBUTd1c3JFbHpPbmdfeHdlN0x5REZoOW94NmFyaDNsY2FaYThaQlJmWHlCVTd3NWJNaU9mdTVET3B6OVdMLVU?oc=5"
+    },
+    {
+     "at": 1797485712000,
+     "id": "a30b289417aba",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01dlRpemNMaC0wTmhvdm5KOEZWSVhvLW9FYmtfQVlLdnZzUmdPbjkwcjdHSDZ6bzZpUjNkbWhqQTN2RklQSHY5Zk9VM21EWFp2OWU0?oc=5"
+    },
+    {
+     "at": 1797487440000,
+     "id": "a45a562cb9b78",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfTzhjdlRwbzF2VnJSem05OEJTa05LR3RZc3FXWmNJRnpxd2F5Tk9kaVd1VEZuVkdXRW56cWFDd3pBeXI4Y3dqVm56aExYUFVjMTJ2Q0lB?oc=5"
+    },
+    {
+     "at": 1797496680000,
+     "id": "aafa03d25f208",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTUy1aQWxxNzNibGgzUkdBeV9waUY0WjFVYjRRSWswSXJKYi1CeF8tMXpadmtUY0VSQm9sQkJWakh5cWZVTnJRUGFUZmlGQzVldGR3a0dVZXlReXZfemhV?oc=5"
+    },
+    {
+     "at": 1797511522000,
+     "id": "a0aab3b39fb99",
+     "outlet": "صحيفة الخليج",
+     "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQZ1pjbjhCMnNWM21zaThmcFFJcmVnSi1PSHItZTVUU0c4SE1fRHBreDYyZnI1blRFdWY3V3RTXzJjelZqUU1YUHJKYXctOEN4cm5vZnhZUDJBMXh4bWxrNU9kbUdWTXVScjhRLUdXMFhxVEt5NHUxZHZGOU1QN3phc09MeXZRZUZUdmpQWUU1VDlrQWdIVUl2V1RYNkVfb3RyRjNMNjJaak9hbGNsbi1pU1Rfb3lHcmlUaHZENnN2YkNjcGZ4bkVTTXFKNHg5QkJYaDRzenV2aUY2NTlFRGZNRUJoQkpsNHVNVkdMRHg2MVcyUjZiQ2ozMmEya0p4dUZxajlCd3hKbkhuRGR4LVV1ak40RmFZWlN5REpfel9KVGQtNXFMY25VekpDbjZIRVlFY2t4Z3JUY3lZRzJEWHh3dHI5VjBYbV9XT2xCZlNJejZMZ3FzMEtrUV90U2tmWGh4YVBIbUMyaUIyNVNSbHIzdjkyWnFSS0VUZlhMZlFzWlRVQng3ZVV3bjBVSnp6ZExselJTdmx5SkhiVElhMWNmZl9NVG1sc085SnRpYTFqTVhyNWt2LW4wRGZKQ2hwblRIeUxPWTdtdk1sZjB6ZEliNVVHREotYzdZdzZBN2RQcFpfYzNaNkItN3VOYkxzLWR4RWpsWmlSU1pxLVdiSEhTbFpONUx6MGh2M2R4QTBDQU9tNnE2c092Z0pCendBSkRxVXFWSlpFUXM2eGg4RTFBUDJacw?oc=5"
+    },
+    {
+     "at": 1797517484000,
+     "id": "re30612139cb7",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQSWhrU2lCUUJEWVdFM1VXZ0FvMXNHMkV1eG5ncFBQM3ZwY21MMjBtYm1Zak00dnp6ZEhmYmJXR0FLRHZxb3pVYzNqWVdiT1NzWFFKYVRTRi1LNncyaXd5MlUxUUl2dFlhamFYNUdQbUU0SExCNEJQSU5WM2RaTHZFMEJCTnotd1NSQkg1dVl3QnJVemhtSnFNM25NOUFpTnJBcXJGOENPU0oyWjQzMTlmeXkwNkx5N1RRME8wcnRWeElqeFkwTWhjMXZkT1JORWhtcnROd19BbkNBTFBoVDkwM3YtRE9yQ0g2MGRZd2l0NjlvT2pXT2hMV2ppWWUwMHJ3Nlc5TzBRUExkMHlVbWUycm9INnNVX3pXYTRJeVJQVm5QSWpzMlgtcXRhblYxcXFmZzZXdTN5ZGtxZ2lUeHdQWUJzOGItNkdOVEg1WkhyellhZEpaZ0k0QUV6ZkxSYWdfeURNenRpUldaZEwyYnNKU29TZjM4WHNkNEh2REpHSmx4XzlNVFA3b0cwZVlFblBLOF9DRi1JaHJlMlZ4QW4yOWxnSlUycG9JME8tYmVFeGk1ZV9XZjlFNUxyT3lJcnRmN3FN0gHIA0FVX3lxTFBwZ2FRbkI0alFMOHNkMU9DYktTd0o3Qjg3Y05Pbm53NUFWdndFNzFCWmR2THNQQkNYcUNXZkRKQlZzZ0tMb2lmcVd3NGV1LTRJTW5RMGpCbzBRUTY3akJDZjVueVRlTHBNdmUtVWprMGpWVG4xRExac1pHaDUwTG1GbVNNbmRHN0IxTGNPUkx4alJhRUgxQk4wd1Q2WDVyNGVjRWI4NXQ4ZmJldXJJNUpOb0NEYVRXRktwYkN3UTZjZF8wZ3oxTjRkYm5HQXZFNXpLRGdSMV9wTGU4dnExLUctQlhjMXI0UjMyU3dzRmhuU1EwOXA3dlBDMmxGdnBmNDBKcmZyY2k0MEVkbURIVEdobm8yVllfZ09qSXFHVDhnaVBjTFZEVFJHWWVhSVdoWmdZVmVjVnlwM3dxUGVTYjZNNTFDRFFaNEJwLVJva1RyZWlJX2JFaTJDLXVNYjFoVzQyVWx6VGY4bEFPZUs4LVZ1OWM2LV9TRGltZGtSTzFjWXMwVG8yUTdtX3U3VkxQTkxGTi1EUEYxdDF1WHhkaTdqQzZBU1BucWZ2Tk14NlVVVjBqMGgzR055eGZIRE8zLTZ0ZFRXNEJtRg?oc=5"
+    }
+   ],
+   "last_at": 1797517484000,
+   "outlets": [
+    "Masrawy",
+    "المصري اليوم",
+    "بوابة الأهرام",
+    "شبكة تواصل الإخبارية",
+    "صحيفة الخليج",
+    "مبتدا"
+   ],
+   "title": "سعر الذهب اليوم 17 ديسمبر 2026 في مصر.. 5 نصائح قبل الشراء والبيع"
+  },
+  {
    "first_at": 1797375600000,
    "id": "s60cc76db69",
    "independent_outlets": 6,
@@ -5898,50 +5951,68 @@
    "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ6 محافظات (تحديث)"
   },
   {
-   "first_at": 1797484847000,
-   "id": "s646f3e4f19",
+   "first_at": 1797479940000,
+   "id": "s4dfdd70218",
    "independent_outlets": 5,
    "items": [
     {
-     "at": 1797484847000,
-     "id": "a0b987555e44d",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPUFFSN3o5d3RVTTV6cEd2emJBdlB4dEdTUjA5WVQ1UERwajJPY3I5NmdWTTA2LWxqSnBrNWF0OGRDcTVtVFdsbUswZFhHV3piRVg4QzVlTlhvcTEtSXFmRWNUR1pLaVFVZkJaVklOeWFuZG5YVllKcmhGS3ZDTXpYTjdZZTV1QXRIN0VKdjc4TXlzOWhLR01JbE9UOXpaY3pkZjdFWkx3cTlmX2xmX1IzM0lDaHkzalltMEpvLVZ1UnFBS0Q0ckZ4YUJrbUx6UU5ITDBpb2ZkeVVJVmItTjdCN0ViM3FydjNadGpPQ1NiV0c2bDR6NnM2N3REZFBOc1M5WU5XN0t4Slgxa3NfMklHOS0yRWZsQ25lSUYxZmpXYXFsbnlVd0xpdEVIdjlJQlUwYm1Db3Z1NUl1bnZXaXFzbmZMSjJZeW5GT3BKT1ZnWXhzYmRoR2ltUWI0X1F1Nl9sOWlrcEl4bXo3ZWNLX29tOGl4cUMydndNek5mekUxRURVVE9nRjhNQnlfT2tBUTd1c3JFbHpPbmdfeHdlN0x5REZoOW94NmFyaDNsY2FaYThaQlJmWHlCVTd3NWJNaU9mdTVET3B6OVdMLVU?oc=5"
-    },
-    {
-     "at": 1797485712000,
-     "id": "a30b289417aba",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01dlRpemNMaC0wTmhvdm5KOEZWSVhvLW9FYmtfQVlLdnZzUmdPbjkwcjdHSDZ6bzZpUjNkbWhqQTN2RklQSHY5Zk9VM21EWFp2OWU0?oc=5"
-    },
-    {
-     "at": 1797487440000,
-     "id": "a45a562cb9b78",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfTzhjdlRwbzF2VnJSem05OEJTa05LR3RZc3FXWmNJRnpxd2F5Tk9kaVd1VEZuVkdXRW56cWFDd3pBeXI4Y3dqVm56aExYUFVjMTJ2Q0lB?oc=5"
-    },
-    {
-     "at": 1797496680000,
-     "id": "aafa03d25f208",
+     "at": 1797479940000,
+     "id": "aee6767b83f1d",
      "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTUy1aQWxxNzNibGgzUkdBeV9waUY0WjFVYjRRSWswSXJKYi1CeF8tMXpadmtUY0VSQm9sQkJWakh5cWZVTnJRUGFUZmlGQzVldGR3a0dVZXlReXZfemhV?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50a2xZVE5WdkRVSjk4SUxXcXVEaGZEQ1pwbWRDMDExWk5TWnVJelZRdWdmX3VhNjVDSDk1ektCVnV4bmVtTnE3Y1pTTlVpU3hBUWcwY19OSG5XWTVfMEJr?oc=5"
     },
     {
-     "at": 1797511522000,
-     "id": "a0aab3b39fb99",
-     "outlet": "صحيفة الخليج",
-     "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQZ1pjbjhCMnNWM21zaThmcFFJcmVnSi1PSHItZTVUU0c4SE1fRHBreDYyZnI1blRFdWY3V3RTXzJjelZqUU1YUHJKYXctOEN4cm5vZnhZUDJBMXh4bWxrNU9kbUdWTXVScjhRLUdXMFhxVEt5NHUxZHZGOU1QN3phc09MeXZRZUZUdmpQWUU1VDlrQWdIVUl2V1RYNkVfb3RyRjNMNjJaak9hbGNsbi1pU1Rfb3lHcmlUaHZENnN2YkNjcGZ4bkVTTXFKNHg5QkJYaDRzenV2aUY2NTlFRGZNRUJoQkpsNHVNVkdMRHg2MVcyUjZiQ2ozMmEya0p4dUZxajlCd3hKbkhuRGR4LVV1ak40RmFZWlN5REpfel9KVGQtNXFMY25VekpDbjZIRVlFY2t4Z3JUY3lZRzJEWHh3dHI5VjBYbV9XT2xCZlNJejZMZ3FzMEtrUV90U2tmWGh4YVBIbUMyaUIyNVNSbHIzdjkyWnFSS0VUZlhMZlFzWlRVQng3ZVV3bjBVSnp6ZExselJTdmx5SkhiVElhMWNmZl9NVG1sc085SnRpYTFqTVhyNWt2LW4wRGZKQ2hwblRIeUxPWTdtdk1sZjB6ZEliNVVHREotYzdZdzZBN2RQcFpfYzNaNkItN3VOYkxzLWR4RWpsWmlSU1pxLVdiSEhTbFpONUx6MGh2M2R4QTBDQU9tNnE2c092Z0pCendBSkRxVXFWSlpFUXM2eGg4RTFBUDJacw?oc=5"
+     "at": 1797483395000,
+     "id": "af6827c46a82a",
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qZDk2ZVlaNGdISGZwSFpsVXhqZ0dsZC1SdFFBVldib0tZWGhCZUdxVXFSdjhjVUh3YUVnZUVnMVBRRUZLN0xKaVQyazJYWDVGUkVr?oc=5"
+    },
+    {
+     "at": 1797488577000,
+     "id": "af3e6dc46c768",
+     "outlet": "جريدة البورصة",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96bXRPbndrVnljUWhteEF1RDhXS0FSREdhQ245eUxaWmpPZm1yOGs4bDl0YlNPZW0xODNqN1hYM0k2T2dySDBDUjQyT1lraTltSHVMazJR?oc=5"
+    },
+    {
+     "at": 1797488577000,
+     "id": "rf3e6dc46c768",
+     "outlet": "جريدة البورصة",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96bXRPbndrVnljUWhteEF1RDhXS0FSREdhQ245eUxaWmpPZm1yOGs4bDl0YlNPZW0xODNqN1hYM0k2T2dySDBDUjQyT1lraTltSHVMazJR?oc=5"
+    },
+    {
+     "at": 1797493260000,
+     "id": "a4c0b37791393",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQXR0RG5sXzFPZ3c1Yk43elU5NDV4S1RZVUs4dGFmUjh5aEZvTEJUMmIxTVdqblZzSHUxWkFMa1BsQ18yeUhLZnhGY3A5YWpEa01qeWYxU2VxSm9lUEFj?oc=5"
+    },
+    {
+     "at": 1797509880000,
+     "id": "r4945fb06e279",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WZ0JIb0Q2Sy04THNSb2R6NE9kSm8yaC1fS0VIS3lzMXlSOFN3a2xhdnNVRi1QZHU4bjBjN3lWYkRaTGtaLUMwNjdDeTBLUTJ4Slg1N0VRMld0dDBtVWdn?oc=5"
+    },
+    {
+     "at": 1797510709000,
+     "id": "r57421e86f3fd",
+     "outlet": "البيت نيوز",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9aSjdfb1d2T25WUG14WFVwRlVKOHV2UDZGVm5oY2VvSTJuZTlURnFaVHIzam5rcV9yNHQ2cmQxNA?oc=5"
+    },
+    {
+     "at": 1797515352000,
+     "id": "rfecfbf9b19da",
+     "outlet": "أهل مصر",
+     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOTHJ3RE5Gb1oxQ2o5MGNSMWUxdlE5ZnFEeW9LNklleF8wUGczZW5RaWhiR2w5OEJfV0FENnBpQ0JqT0phTURhODFxanZYMUU4ZzhmTXdrdGNtN2RhNm4tVVVXWUVaUWNPQ0t5Q3RMdUs0WFdBQlA2T09XVTdsbFNQY1lBejA4cDFqMWNqNUh0ZjI2MWdXQ0Faa0FSYlNIdHI3LWlrR1M1dlBOeThfNEhLV2h4d3dJVm9uR3ZtVUdoQmNnTlN1QkZyNHdEbkNta1Y1emZ1eW5YaWc2TzhKbzU0bVY5QU9XNVNzbThkb3F6T1IzTFhzVnFFU01YUGNFMC1BTV9GdzlQdno0VktqOUNSV21WVVVfZEVGd1hUYmpjWDQyNURWaUJsRG5ZV1VJMk1oTXdoTDA4YW5nTVRUT3ZjWS1IODdGWVpZaUxtT2ZZZGlPZk5oZGg4S0lXNkFMTFNDS3NtV3YtM3RSRjV6cVZia2YwTzNwRE0tbUVoQUJoS3lJWVpraFljTmxXN1RWN3drMk90S3lZOWw3WEowSHRJ?oc=5"
     }
    ],
-   "last_at": 1797511522000,
+   "last_at": 1797515352000,
    "outlets": [
+    "أهل مصر",
+    "البيت نيوز",
     "المصري اليوم",
-    "بوابة الأهرام",
-    "شبكة تواصل الإخبارية",
-    "صحيفة الخليج",
-    "مبتدا"
+    "جريدة البورصة",
+    "شبكة تواصل الإخبارية"
    ],
-   "title": "سعر الذهب اليوم 17 ديسمبر 2026 في مصر.. 5 نصائح قبل الشراء والبيع"
+   "title": "ارتفاع عالمي الآن.. سعر الذهب اليوم الخميس 17-12-2026"
   },
   {
    "first_at": 1797468987000,
@@ -8026,63 +8097,6 @@
     "وكالة Mea News"
    ],
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
-  },
-  {
-   "first_at": 1797479940000,
-   "id": "s4dfdd70218",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1797479940000,
-     "id": "aee6767b83f1d",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50a2xZVE5WdkRVSjk4SUxXcXVEaGZEQ1pwbWRDMDExWk5TWnVJelZRdWdmX3VhNjVDSDk1ektCVnV4bmVtTnE3Y1pTTlVpU3hBUWcwY19OSG5XWTVfMEJr?oc=5"
-    },
-    {
-     "at": 1797483395000,
-     "id": "af6827c46a82a",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qZDk2ZVlaNGdISGZwSFpsVXhqZ0dsZC1SdFFBVldib0tZWGhCZUdxVXFSdjhjVUh3YUVnZUVnMVBRRUZLN0xKaVQyazJYWDVGUkVr?oc=5"
-    },
-    {
-     "at": 1797488577000,
-     "id": "af3e6dc46c768",
-     "outlet": "جريدة البورصة",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96bXRPbndrVnljUWhteEF1RDhXS0FSREdhQ245eUxaWmpPZm1yOGs4bDl0YlNPZW0xODNqN1hYM0k2T2dySDBDUjQyT1lraTltSHVMazJR?oc=5"
-    },
-    {
-     "at": 1797488577000,
-     "id": "rf3e6dc46c768",
-     "outlet": "جريدة البورصة",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96bXRPbndrVnljUWhteEF1RDhXS0FSREdhQ245eUxaWmpPZm1yOGs4bDl0YlNPZW0xODNqN1hYM0k2T2dySDBDUjQyT1lraTltSHVMazJR?oc=5"
-    },
-    {
-     "at": 1797493260000,
-     "id": "a4c0b37791393",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQXR0RG5sXzFPZ3c1Yk43elU5NDV4S1RZVUs4dGFmUjh5aEZvTEJUMmIxTVdqblZzSHUxWkFMa1BsQ18yeUhLZnhGY3A5YWpEa01qeWYxU2VxSm9lUEFj?oc=5"
-    },
-    {
-     "at": 1797509880000,
-     "id": "r4945fb06e279",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WZ0JIb0Q2Sy04THNSb2R6NE9kSm8yaC1fS0VIS3lzMXlSOFN3a2xhdnNVRi1QZHU4bjBjN3lWYkRaTGtaLUMwNjdDeTBLUTJ4Slg1N0VRMld0dDBtVWdn?oc=5"
-    },
-    {
-     "at": 1797510709000,
-     "id": "r57421e86f3fd",
-     "outlet": "البيت نيوز",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9aSjdfb1d2T25WUG14WFVwRlVKOHV2UDZGVm5oY2VvSTJuZTlURnFaVHIzam5rcV9yNHQ2cmQxNA?oc=5"
-    }
-   ],
-   "last_at": 1797510709000,
-   "outlets": [
-    "البيت نيوز",
-    "المصري اليوم",
-    "جريدة البورصة",
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "ارتفاع عالمي الآن.. سعر الذهب اليوم الخميس 17-12-2026"
   },
   {
    "first_at": 1797505920000,
