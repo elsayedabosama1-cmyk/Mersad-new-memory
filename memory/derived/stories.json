@@ -1,5 +1,5 @@
 {
- "items_considered": 19984,
+ "items_considered": 20048,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -12381,6 +12381,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797496260000,
+   "id": "s0c28d3b9aa",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797496260000,
+     "id": "a4347d8cd9682",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPeHc0RC1ST0o2Z1lJR3p6MFFSbHRIejN1MkdBVFg1eXhWeEpaX2xkclYxS01qdWQyRHVkbjVyNFdtZWdhQkk5QTRmeVRSY2UtMGxpYk1ZMlp1VzRsSW1WekhjTktiTGFYa2E0R3Zhc0UzMXR5eVFCR1JVcGV0Vy1OYkZ1dV9uNWtEVkFaZW44N0IwOTZCbW9KOXQ3U29OdTM4R1FJOUJ5eklLMjB2ak5XMzJLc0hDX0RvNDdNdU5aTEFKRWh3VlotN1VXN1QtQ3NTUERaWHFkakllQmxtenhkeTFEUDU3NXk1ak83cDlmWVdVakFFd1RadFZ4V3hqU05tNFl0MVMwN0RXTkR1OUJiVEhKTmtDZGttdFdBSGtEVE1oaXZmREVKN0NVSVhhRXJUaFZfN0NZaFdFTWlpbnRoRVQzMURaa2VESV9MQ1BXUWxjcjRtUmtET3llMnlFcVlZckhrQVJDR2FndGJuSFBDMzV0RUJ3bnNlYzgwOWhJVllZNlM4dTFSN3RpS0M1NEdjanJKMVdlNVpRY3NDMHZwOHdfZ01PQzMxQUNBeVdHOTNoX1BGVDRtZkRnTlB4N3VNd2daRmFZNWpqckJ4d3lldF9UZUdWRl9ldGgyNndkV0FDaHBO0gHfA0FVX3lxTE1BVnVyUXQ0eFQ2cWRGWmpWQ0pfRzItbDJsbXVWZ3RBZzRqTW91ZjhUamo2VHZnUFVVNDJxMDZPUDJ4MU5JanBtSzduS0FpWlFKdWpaYlJjcUZmSGlVZFAtT1VEN0FVUTctMlhrUFViZUh5SGZ6Y3hhR3RGYm5DOXVrQXduaXpHbXpEWWpveWJrSW1rT3AtalFaUk81Y0RKQ21zN1hmX0tsOTBsRU8zX09Na01PUFpNdWE0TTd6U091TXdDeE9EMlhONktvZ01DeENMNDI5RTNYdEIzMDdLWngzcTZsYk5Bdmdua3BBME9KZnZ1WHdydU9ES2h4bXh3cXVETnhSYy1KWGZwY3VGc3hVWFJjRUo4cDA2dGFES2ZFZ1lIZ2MwNmRuX3JCWGpkNlViTHpJWUpEVTVTcUlqdFp0bExIdHpuN1pLM3R5NjFHNFBXbHJ4WUxnMll6WDJYb2VVS2dJV1pSakxHelpnS2ZXaHJrQ2xZcGlwenJEMmF6TlZNNWduN0VLQm9wdEQ0LWNIZWJFUjNaSkF1a1JWcXNsQXpvRkRGbF8tdk5ORlNUdTVlUVdnQ3kyN3NpdjRBMWRKX0VfeVRNTHlDMUNwM0RfYWZqR1RhaWwyWnlEczhB?oc=5"
+    },
+    {
+     "at": 1797499452000,
+     "id": "a7f8b4ba6a715",
+     "outlet": "الأسبوع",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NaldQazN6bjBlZ3pGZktURTM3T2NWWi10Q0lNMkk1aGdvOG8zLWlhMHVXbnZuanpyTmZNeV9vak5aVTJMZU5jNw?oc=5"
+    },
+    {
+     "at": 1797515100000,
+     "id": "r2879e328aa5f",
+     "outlet": "فيتو",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zSnlzU3dXZ0doMHlZY1dpSGwyYVJFdUgxX01nRWhzRzVIaXc1S2NSdERLNGRPWmtMWExyMFA3UEpZZUZMRHBv?oc=5"
+    }
+   ],
+   "last_at": 1797515100000,
+   "outlets": [
+    "الأسبوع",
+    "اليوم السابع",
+    "فيتو"
+   ],
+   "title": "ارتفاع مؤشرات البورصة بمستهل تعاملات جلسة نهاية الأسبوع"
+  },
+  {
    "first_at": 1797510096000,
    "id": "s2df8a7e040",
    "independent_outlets": 3,
@@ -22453,44 +22485,6 @@
     "فرانس 24"
    ],
    "title": "وفاة الملياردير ورجل الأعمال الأميركي وارن بافيت عن 96 عاماً"
-  },
-  {
-   "first_at": 1796076000000,
-   "id": "s8052b90e9e",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796076000000,
-     "id": "afed0d35df899",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4azJ1MlpPSGYxNzI5dVJ1dHAxUTV0SjB4RWlMZXZMc3RyTGFRU1EtcXZGN19PX3hralFWUEdmbEIzQ1hKM0NVNG5hYXRUOWtMb2xRRDZQS0dJYjVGbTUw?oc=5"
-    },
-    {
-     "at": 1796086800000,
-     "id": "ac8bb7319cb3e",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOUC02WnZQMFdMY1ByalI3WVNJQV81cGd6NGlXSktNd0NQUWRGeDZwRmFwZUw1S29iV2FOUkFVRkJLYWhvNTFBYzZKdWFTMzhTLTB3N1hralFlMkxoX1VtTW9rUV95N2dQaTRCNnRQVWw0azZEZEREX2ttdHlmZUpRUWpSdE1ZMjlzRm9rMVU3Q3MzQ0F3cDFMX0U4UW9IWkc3NlVYSVQ3VWNMR0J1d2NZeEg3NjJGWExKWW01ZVMtaHlpbzIwaGVtMDZ5Sk5XNU9sU1d2OTZjaHg5QjJvTnowUEc3eG1nTEdROGplTlNwMXNXblNWUk5vZEF2eXNOZFExUDNfZXdsMlFGTWV5MHhrVjBQMWVRTmhZZWxRVjBCaHREU1d5QzZiS3haUDd1MHVsZDdWWmYwMl9rZkFFNFVMMWVoeExNOUpUcnpncXpfM3ZTYmxoUTdOUk4yNU1Vdzh4VXRZTnpDanFQX095ekVQWW1CYW5BZTNyX0lVTnBfSEpuRTk2ZzV4UFF3RWzSAYcDQVVfeXFMUEJ6aHJMV1BicDEwdjZlVURsNEU3WTFXMmVTQzRXNjNhVWpJQ3JaTVluVVFrS1FjQkVQSHM0b3F4MmNySmdfZTRGdVp3NDBKa1lMbVFRT0lhaTRVTGE5TzN1bE5zWGg2R2ZuX0FCX1JKclYtcmZ5M21waGNmeDVmczllcXdFMU10M2FZUG5McVhEbUsyVnZvYl9mTklVTkJOTGU2TC1qMkVoN0NjbExmWVFZZzB5T1BGRDBINl9QRUFwSHpPY0Z5S1ZiN0c0MjBoUi1hT3prOVZOTVpTeXdJdG8wWXJxOGRxMnBPWXZtRjR1eDZtZE15RFhiOGcwNm1MYlVhbDZJeUtsRXdvZ3BPbkQwMFNqeFJSOWdoemdDdldfVDloTXFEc1FiYkFvTkhvYmg3em85OHBnOEF5WXZEdG52LTNmMFRBYU1yX3lDaW05VV9aUDZITVBIcnltbWo5Rk56RVhyRTVhUG9DSVJ6UkhLaHVwanhfYzJWSzE4cGNOY2dXLW84bw?oc=5"
-    },
-    {
-     "at": 1796090400000,
-     "id": "a1a1592ce5e9f",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5ZlJXbXhUTnBxYWFCY18tNFdCTGIxLWJwaVJYUk1PMjBraVVvdkE3aWlrU0FhZ2dfOXREeTBuQktzN09qY0ViTWlTSlRBVFdydERtblFySzFvRmFBd1Vv?oc=5"
-    },
-    {
-     "at": 1796161620000,
-     "id": "ab9863e6685af",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5abW1MeEUzZF9wclVBOXB5dlExd3ZGS2JQV3pjMk92S1hDVnI2MDNzNFZGUFVBTFptcUd2RG10SnM2Q1NUSzNzWDA2QjE1ZnBBUmlMNHJn?oc=5"
-    }
-   ],
-   "last_at": 1796161620000,
-   "outlets": [
-    "المصري اليوم",
-    "اليوم السابع",
-    "بوابة الأهرام"
-   ],
-   "title": "عيار 21 ينخفض الآن بالمصنعية.. سعر الذهب اليوم الثلاثاء 1 ديسمبر 2026 بالصاغة محليًا وعالميًا"
   }
  ]
 }
