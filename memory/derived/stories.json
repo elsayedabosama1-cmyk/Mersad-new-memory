@@ -1,5 +1,5 @@
 {
- "items_considered": 20792,
+ "items_considered": 20825,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -8261,6 +8261,51 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797523329000,
+   "id": "s49d8b0dc8d",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797523329000,
+     "id": "r6ca11b89ff26",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPcDBkRXZYbXBjc2NmcmNzSkpFX3pKdjJ4MDZhMFoyWmpIajFtRU5nRXl3WTA2eGY2bzMtek1vZjlndDdaejh6UU1hSmFfeVVraVlDblFIazgxWEthSndyckkyT3hDbmZsb1BuS1A1V0RMNU9xdUlfNmpXTjZTbEg3VVd1ZDFQRlBVUi1SNFdZdXFaOTA2cmtDTXZRTEI4WlRGVjJwTkR4VUo2eG9kalVkLTBXa1owdVlUNTd0T0RFY1B6dFUzZGdzclBOWjJVT213T3V2RkhHWHU0dkM3NmMxdEZHVFV1NGtxSl82VXM2dThTUk1pZTdXWGxxZVh0NHp6enl6X0tWTDZQenR0VzFSdmJoT0ttYWhyN3pBV2FVQzdYN09pVlJ2XzVYR0JXTk9ZOE5QU1g4eUZ4bXFCd2lWZ2Vvc3RScjNvOVlRRHFYQTYyZmpEZndYUTJKXzByMzRtU2VCZVZTaWpKLUJKVlk3cWZJNFlJRzhJZzJYU2Nyd0VURXlhanNSTXJwSWpkQ1l1cENjZ1Bic0R1ZjAySTdLZXdRM0NaNnBBcFJOUUdYQWk2LWhTQ2VBUGtabGhKdlp2dkY5TVlXWTRXQQ?oc=5"
+    },
+    {
+     "at": 1797525995000,
+     "id": "afb9ec4f45a87",
+     "outlet": "CNN Arabic",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGJGbE4weVFNV0l6d1ZobnhkOHktVzJHT2dQaFNQNm1jTnFJcEI5VllxQWFNVDdxeVRpb3lGZ0Z5cmI5dGxHbGhIQy1tWHZyR1JQbGFMcTVZQTE0UlZHREt5a01QY2xIaXBBbVNpYmNLR3BaNTRaZ2pCdFNBSEZVeTFocG5qcEhiZUxsV21aRnN0ZDNTVkdXTjJ6LUVJdW1VY0hUVG9sYzlIQQ?oc=5"
+    },
+    {
+     "at": 1797527734000,
+     "id": "a8f59b1a5b279",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/17/us-house-overrides-trumps-veto-on-releasing-more-epstein-files"
+    },
+    {
+     "at": 1797536472000,
+     "id": "a1a68e68883e1",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPa2QtUy1uUDRvUmZ1YmRMVlAxcFROTmd2Y3YzODQ1aGFRZWF6c1YtNGdaS2N3c19FTTU3TTdSM2pIeVFOU1gyZDZib2IydjI1SzdYVzdJLWdOSmxkZEYyNGwzM1RwVTh0RGsyM09aQ3B4azVORFg0MWdXYTZiWlNTWEdYWEIydWxvcUZvMkRYZFRhbTR0TFpwNTM3Nk1DTURic1RSWWNic0xGZ2VtZDBkMWN3Ti1TRmdiMlhMRnBzSzRSLTFmYUJ6cGlybzI1OFhzWUx5b3hFdjlCSXZtNHBreVg1cWRIUU1tZkxrSzZCeEUxemZIZUFYcE5vTkZ6QnNyQnlkUW4wZDZnS2xRUTJzWjlfZFZ0bzFSVHNKaVF6TEw1X2xWRFRhT2lOWkt6ODNJc1RlS3ZqMi1CUG5IcTk0ZEpiV2psTW54NUlJZ3FpeHNSMW9pZ0hscEV6Rlk3bDJzTzBpMmtCOVBpWGMwWWY0TEhIU1p0bThBUUkwYUJHQWhFbzZSWE5r?oc=5"
+    },
+    {
+     "at": 1797540729000,
+     "id": "aa8fa1afd7f59",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5353979"
+    }
+   ],
+   "last_at": 1797540729000,
+   "outlets": [
+    "CNN Arabic",
+    "الشرق الأوسط",
+    "الشرق بلومبرغ",
+    "يورونيوز عربي"
+   ],
+   "title": "مجلس النواب الأميركي يتجاوز فيتو ترمب بشأن ملفات إبستين بأغلبية ساحقة"
+  },
+  {
    "first_at": 1797518651000,
    "id": "sec48861dff",
    "independent_outlets": 4,
@@ -12800,44 +12845,6 @@
     "مباشر بنوك مصر"
    ],
    "title": "بنك مصر يطرح وديعة فليكس بلس لمدة عام بعائد يصل لـ 17.50% يُصرف شهريًا"
-  },
-  {
-   "first_at": 1797523329000,
-   "id": "s49d8b0dc8d",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797523329000,
-     "id": "r6ca11b89ff26",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPcDBkRXZYbXBjc2NmcmNzSkpFX3pKdjJ4MDZhMFoyWmpIajFtRU5nRXl3WTA2eGY2bzMtek1vZjlndDdaejh6UU1hSmFfeVVraVlDblFIazgxWEthSndyckkyT3hDbmZsb1BuS1A1V0RMNU9xdUlfNmpXTjZTbEg3VVd1ZDFQRlBVUi1SNFdZdXFaOTA2cmtDTXZRTEI4WlRGVjJwTkR4VUo2eG9kalVkLTBXa1owdVlUNTd0T0RFY1B6dFUzZGdzclBOWjJVT213T3V2RkhHWHU0dkM3NmMxdEZHVFV1NGtxSl82VXM2dThTUk1pZTdXWGxxZVh0NHp6enl6X0tWTDZQenR0VzFSdmJoT0ttYWhyN3pBV2FVQzdYN09pVlJ2XzVYR0JXTk9ZOE5QU1g4eUZ4bXFCd2lWZ2Vvc3RScjNvOVlRRHFYQTYyZmpEZndYUTJKXzByMzRtU2VCZVZTaWpKLUJKVlk3cWZJNFlJRzhJZzJYU2Nyd0VURXlhanNSTXJwSWpkQ1l1cENjZ1Bic0R1ZjAySTdLZXdRM0NaNnBBcFJOUUdYQWk2LWhTQ2VBUGtabGhKdlp2dkY5TVlXWTRXQQ?oc=5"
-    },
-    {
-     "at": 1797525995000,
-     "id": "afb9ec4f45a87",
-     "outlet": "CNN Arabic",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGJGbE4weVFNV0l6d1ZobnhkOHktVzJHT2dQaFNQNm1jTnFJcEI5VllxQWFNVDdxeVRpb3lGZ0Z5cmI5dGxHbGhIQy1tWHZyR1JQbGFMcTVZQTE0UlZHREt5a01QY2xIaXBBbVNpYmNLR3BaNTRaZ2pCdFNBSEZVeTFocG5qcEhiZUxsV21aRnN0ZDNTVkdXTjJ6LUVJdW1VY0hUVG9sYzlIQQ?oc=5"
-    },
-    {
-     "at": 1797527734000,
-     "id": "a8f59b1a5b279",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/2026/12/17/us-house-overrides-trumps-veto-on-releasing-more-epstein-files"
-    },
-    {
-     "at": 1797536472000,
-     "id": "a1a68e68883e1",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPa2QtUy1uUDRvUmZ1YmRMVlAxcFROTmd2Y3YzODQ1aGFRZWF6c1YtNGdaS2N3c19FTTU3TTdSM2pIeVFOU1gyZDZib2IydjI1SzdYVzdJLWdOSmxkZEYyNGwzM1RwVTh0RGsyM09aQ3B4azVORFg0MWdXYTZiWlNTWEdYWEIydWxvcUZvMkRYZFRhbTR0TFpwNTM3Nk1DTURic1RSWWNic0xGZ2VtZDBkMWN3Ti1TRmdiMlhMRnBzSzRSLTFmYUJ6cGlybzI1OFhzWUx5b3hFdjlCSXZtNHBreVg1cWRIUU1tZkxrSzZCeEUxemZIZUFYcE5vTkZ6QnNyQnlkUW4wZDZnS2xRUTJzWjlfZFZ0bzFSVHNKaVF6TEw1X2xWRFRhT2lOWkt6ODNJc1RlS3ZqMi1CUG5IcTk0ZEpiV2psTW54NUlJZ3FpeHNSMW9pZ0hscEV6Rlk3bDJzTzBpMmtCOVBpWGMwWWY0TEhIU1p0bThBUUkwYUJHQWhFbzZSWE5r?oc=5"
-    }
-   ],
-   "last_at": 1797536472000,
-   "outlets": [
-    "CNN Arabic",
-    "الشرق بلومبرغ",
-    "يورونيوز عربي"
-   ],
-   "title": "مجلس النواب الأميركي يتجاوز فيتو ترمب بشأن ملفات إبستين بأغلبية ساحقة"
   },
   {
    "first_at": 1797512383000,
