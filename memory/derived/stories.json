@@ -1,5 +1,5 @@
 {
- "items_considered": 20536,
+ "items_considered": 20582,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -12620,6 +12620,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797522793000,
+   "id": "s8a5b9e0d0e",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797522793000,
+     "id": "r4290f5c358fd",
+     "outlet": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNLUFGUWdMWVY1SHRiWTNwSFBrY041b3V4U1dCbzRmSFlmRVNzTHNLbTlodlJGUXhtam43LUwyY1NfSlctMzVVQWhlRlZneUxhZFdvQnZscjBqTmpWQUxvSnE0MUFfM0xRQ3VkQWhHUTRMWVZXamRwYWMtWk9Ib1dzejIxOURVRGZyVXZHclhOZktMbDUtVFVWNURRblVwbklRX1hRak5ud2RWcjM3aUVHVkVpWjR4N1o2SmlWUUd2Y2xBYzUyN3dzSzFCcHgwdVROUjRGWHlLdXFKMHdXMjQ3Rkd0U014MGZuT0hLWG9jTHdtMUwyakZSaVc0a0g5UndvODhDMTU2UlhLbDZhX0VqUGg1RXB6RHNlcUd4VGliQ0J2SUR5Z2ZvRlpoMXN4NXllZjlqMzAtamJWd095WVQyNmpFTENEdFhJeHY2Ykh2Um93VTRZVkhHamRoWTdnQnNrWHVDX0FYLXNBd2FTXzRqbV9XTGcxWDBMWm9sOWMwbG1EM3FtR3FoeV9YVjRmV2pXWGdkUm11R0ZfbXhOLVdUNmNZMUJCandVT2gzQ2dLdTRIVzEydDdyc1BEZEI3Qzc5OS1leDM0MVVLOVdaekxqMVZlRQ?oc=5"
+    },
+    {
+     "at": 1797523047000,
+     "id": "a1258b6222d3e",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/middle-east/1912018-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D9%85%D8%AF%D8%AF-%D9%85%D9%87%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%88%D9%81-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7"
+    },
+    {
+     "at": 1797529542000,
+     "id": "r6e1ffa2778eb",
+     "outlet": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OaWZ3ZlI2ckt1ZUstczBZYXdxTHNRbmF0T09qUFc4eG9acU0xYXNCWlBuc18yWTI3aHpz?oc=5"
+    }
+   ],
+   "last_at": 1797529542000,
+   "outlets": [
+    "Anadolu Ajansı",
+    "Howl.Link",
+    "سكاي نيوز عربية"
+   ],
+   "title": "مجلس الأمن يمدد ولاية قوة \"أندوف\" بالجولان السوري 6 أشهر"
+  },
+  {
    "first_at": 1797487200000,
    "id": "sf7b4921278",
    "independent_outlets": 3,
@@ -22546,38 +22578,6 @@
     "جريدة الدستور"
    ],
    "title": "قوات حرس الحدود تحبط محاولة تهريب كميات كبيرة من المواد المخدرة والأسلحة والذخائر عبر أنفاق 3 يوليو والإتجاه الإستراتيجى الجنوبى"
-  },
-  {
-   "first_at": 1796220951000,
-   "id": "s81fa65ca83",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796220951000,
-     "id": "a2d9cf8b5da5b",
-     "outlet": "بوابة التكنولوجيا المالية",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WWVpQcXd4MEFocWVKeS0yam9UU2NabU9DOTdiMW9LaFQtTVVQa3AxT0tfRGdScEJUUDJIV0Z0dGI2MFJjQzVwMDh3?oc=5"
-    },
-    {
-     "at": 1796283180000,
-     "id": "a659530b2cfae",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yX19GOWxicHFRdFJXdm5sTUtQLU9KdnpUbDJTQkk4a2lVVmI5U3RhZENLTVpvaTdoQ2pJMU5rS3o1N2FDc2lXRkVxSHJzdU9zMWxWemNHWHRlZGUxc0RB?oc=5"
-    },
-    {
-     "at": 1796288040000,
-     "id": "a66231dabd887",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOSFIwTkI4MndxYmtnNDFKQ204MkNOY3FKRktaZjVRdUdrVEh4Mmw1aFBiM2haUXJQY2RqRkNXaXNiNHNOS0RJdHl4dE0yMElnR09UdTFwenN2RTZrX0g3cmd1Y1kyRWk1c3lEMHkxX0RkMzNGOW96d3hXSkZ6YzUxNFphMC1sTTRXODFQQXRoMUo1NHBmUTFZM01XQUxCZW1tbkpIZHRheG9QVExSa1hLTndqcnlpMHFjRDV2WFRmM1BuSXJlMWdkTTNlSmk4c1d1TEUyRUpydURrSllUMk5JVzB6bXFpZXBmV3ZwU2tfSGxXNy13R21HR3MzVTBfN0paWTJkeTk2Y1h6cmlBTEF6d2k5QU5MU2xCWTZlNU84d1R0R3JqcXpNRVlwNENXQjlRRU5QYm4zdnFQcC1VclluaXhjSEZzZ19Va1ZMVlBaZTVJTXhNRVk5cTctTWQ1VGU3dzA1N2hzeGhFUHl4cHRteDJITnZoMDRkX0dmSkJxTXJMVDdfV1dCbXlWakZ6TmFRT180UkxTZVltSk1XY2U2aEFZT0NKY3NPa0RubXdIVXIxeUtJcnBhWGtzT1NrM2oxRzl6N2FOV1F1Z3NNeGJ1bklZRFR0ODUyTVYxbVlIcWdCSVVMLTJNNWxhMEZDZV9CRGdnT0JITmYxbUtHR3doYzVOTjFSQUpwcU42cDAyX0JWRHZCQld5eFhrcm9uS1ZrekJmOWJtYXFRV0FVY0HSAagEQVVfeXFMT29uVUh2N0JqX3dDSExFMklPZWpTM1dmV0FDb2pIZ3I4WTBsTmV3WndWbGRtN1YwV3drNUM1YUt5c05GYkJIQUg1R2ZmMy1yclEtQWNWcjZRaExRWE1nZlg0NmktdGxKd3ZWZ2JWMWlwTkFDc21QaDF5S1VSN3NJaG5FclB5ckdhR3ZXR3FiOHFldkxXR3JqeDFGXzBrck03eERwSDlDMlZvSW9fRFgyS1pvUGRCdXJjZ0NFV1FkTUxSR3Z6bWp0Tzd5RWRocm1taEdMN0JCdHdEam50cGtWU0h2dWZtbVFzNXdrTHBxWFlWWi1oWTI0SUh3amdtRTRXSW9wVlB4Nlp6alFmLTJFSjVxVy04LUlBM0huNXl1ekZfa2ViRkxkcW95TFkyWTJhQkhtd2dxWnk1RkZKTHJEYmtqNFUwdFJnSXRPZWt1SXRCcG9sS21FMV9JLURmczZZbDZiVWx1MlBleFFEeWxkcEJIMGNKOWdnd2pCSUNLWjlfT3JkMi1IWmktVGtvMjV2TE5ZNGk2TW9lb3VhVkYtWHV5MmJjbnFWVWJQaFpWaXFqWnlSYmdld0VQelB5Nk9ON08zRWJ3My1zd01YZG9hNWVPUlhZNUlaQ0lWNVJEcWJNdEY2YW1xN0R4TW1NUG9RRG5iLTVJalRzMU5vSk1ycEt2M25SODRNSUxhV0ExSENxQXY1aDhQOVJzY2ZRZV96M1h2OHA1NC1v?oc=5"
-    }
-   ],
-   "last_at": 1796288040000,
-   "outlets": [
-    "المصري اليوم",
-    "اليوم السابع",
-    "بوابة التكنولوجيا المالية"
-   ],
-   "title": "10 ديسمبر..«جامعة مصر للمعلوماتية» تستضيف فعالية لتعزيز الشراكات مع أوروبا في الذكاء الاصطناعي"
   }
  ]
 }
