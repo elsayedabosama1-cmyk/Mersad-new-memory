@@ -1,5 +1,5 @@
 {
- "items_considered": 22646,
+ "items_considered": 22703,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2285,6 +2285,12 @@
     {
      "at": 1797592395000,
      "id": "a6bcc2dfd33fe",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOFY1bXVHOWxlTk1iMFhnYTZTcXRxeWlWLUNTMnpqOWVOb2ItZ3dZUGNUQ2xRR2dBZjRDWTl3Mkpfc0g2Ml9EM01iZjZXYXRKajByb2k4WTNsY09ZVGoxQjZjMGtSWjhfcDd5bEEwTUp5Mi1ua0t0MUpVUkY2UXVJSDBZcjVHU1R0UzVzbjlHLVhXM1c5ajVoYlVoSFVFNGlRV0ZFVzdrWTV1cEpRdmxmTGlIZGlhVHBkTW1qeG1qRFk2YmMtT3FvS1hqZmlOOFpTNl81ckRGVGhoLTV2dlNtcmhTLXdERGtpaG9fT1BMNjJHUm5wa05CQmN4S3ZsQ1dUNUJybGREUV9aWnhEY1ZHTA?oc=5"
+    },
+    {
+     "at": 1797592395000,
+     "id": "r6bcc2dfd33fe",
      "outlet": "جريدة المال",
      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOFY1bXVHOWxlTk1iMFhnYTZTcXRxeWlWLUNTMnpqOWVOb2ItZ3dZUGNUQ2xRR2dBZjRDWTl3Mkpfc0g2Ml9EM01iZjZXYXRKajByb2k4WTNsY09ZVGoxQjZjMGtSWjhfcDd5bEEwTUp5Mi1ua0t0MUpVUkY2UXVJSDBZcjVHU1R0UzVzbjlHLVhXM1c5ajVoYlVoSFVFNGlRV0ZFVzdrWTV1cEpRdmxmTGlIZGlhVHBkTW1qeG1qRFk2YmMtT3FvS1hqZmlOOFpTNl81ckRGVGhoLTV2dlNtcmhTLXdERGtpaG9fT1BMNjJHUm5wa05CQmN4S3ZsQ1dUNUJybGREUV9aWnhEY1ZHTA?oc=5"
     },
@@ -9367,6 +9373,129 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797464640000,
+   "id": "s486cc25269",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797464640000,
+     "id": "rc6ede313bc65",
+     "outlet": "عكاظ",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BRFU0YURCbGdqRE5oWnpLaGpBM2dmN1V3bW5fSEppcGY3d3IyYXZ0dnRmeFJ6ZmN0STMzR2Z1QWFtcjdVRlVlSlVHb1R6YlFtV0FqYXp30gFUQVVfeXFMUFg5REpMWkxpbW9lN191ZHd0M1hBVll4LTluamMyV3BtSmRYd0VYRnNDdnRGdkphR0RPZ3E5XzdYbU94V2RVM0dHVmt3ZFh3R21rZV9v?oc=5"
+    },
+    {
+     "at": 1797517920000,
+     "id": "aa597a2d62348",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1eVQ5eThJbHZDYU0zUG00ckRYQWxSR1ctaGVObmtRY3ZGbF9DTzRjbWVlMXhIMW1JSVpEZjFEVVFlTHBFV1hZRFYtZGFlT3Z4RDctbTkyNmtITFJNMkow?oc=5"
+    },
+    {
+     "at": 1797546011000,
+     "id": "r503bebf3d73e",
+     "outlet": "صحيفة اخبارنا",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TzQwMm5VdzZOSjQ3VWRyTE80X3pLLXFOUjM2VTF2bU5oU2FZYzQ0eWFETGx2aVlXRUg1ODNIWGdUdDhISWplUldLVU5LbzlMV19Ja015Y0hBWlRfRk9Pd0lOT2phYkRidUE?oc=5"
+    },
+    {
+     "at": 1797608748000,
+     "id": "rc2c9ba8a271a",
+     "outlet": "بوابة الغد",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE96RWc2aVZhWVh6d0tqSHVQYXdJaGVSVTcwclROU0hZSUFkUmpUSVYxV09tQ09oWTlUYlJ6QmlhVjU?oc=5"
+    }
+   ],
+   "last_at": 1797608748000,
+   "outlets": [
+    "بوابة الأهرام",
+    "بوابة الغد",
+    "صحيفة اخبارنا",
+    "عكاظ"
+   ],
+   "title": "بعد 7 سنوات من الغياب.. أشرف عبد الباقي يعيد «مسرح مصر» بوجوه جديدة"
+  },
+  {
+   "first_at": 1797487200000,
+   "id": "sf7b4921278",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797487200000,
+     "id": "re07f00c11a34",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQzNCZUlYM3ZaV0dlb2trbWVTLXVzYmh5ZkxPcVNDRXNFVzBlMDhMR1hQTUtqN3UxV0Z4NGpZcDRiMUNReG9DXzlRT3Q1QnRWU01yVXdhRFk3Tnd0SUZvMl9BSGdjUzQ4M1p4RXd3dDFiUUwySEZGMlhkNmpEaUhURlRBQjVMWm9Eb1h0TjNTS1JMaXlpQ1JCMlh2eV8wcE1rdE9uT3dWN2xvX1dLejNVRGxuY082am42UWhzVWs0X2dNd3VwNGNPekVEWkFZQUtjVGxpT3lLdEpxTU5lQmF5MW9fcURMNVNiVkZYQmNaWDRrdjRtdHBDMTlnbWFyXzhmNDNPemFrVHlKWXpJdTZqRW9fN0lpVHF5YXVyZ2s4b081cWFmRG1SM1ZJZTY1U29oMHdnNExFMGdxQ3hnRlgwcEZNS09peFdxWkV5ajJ5cEhraGl5cHpKZ2E0ejRiRTk3NHNOYWFkY2hWeHBGTWtVcDF3UnlxS0VZQ0x6QUc1bDJDZ2d4UWVHRUpKVE9BcmlXYVFkZ0tVb0Q0NUdGOWx5MjFn0gGcA0FVX3lxTE5PSUdOR19QeVNBT3M2ak9XbnJwbUtHelV4Y29lbEdKeUpLWjM1ZEJfMUVvVUt6d0xaOWpPcTVWWmZrQ0ZZSzVfMkNxVE9BMWxGdjBYanRMUU43d04wWVJQU2xVcUZWeGVnNHotbk5vbDhhaXpVVWR6WVZyMDJFZUlKWWdxN0xvb3E2X0hSbElIZy0xeTVLeHYzdlo3SXVDYTdPZ3NjZnA4RTBNTms3Vk5VclpWMkRhQk44aDFVVjY1eEVpWXVvWUpjLWpTdHpUZ1lHQ0xLNThZaW00UW9SYXFDeC1KMDZmTlY3Y203bklDMkJHdXdfNFFBcENfeXpxV2cxNlIzSjFDYU1zbnF6T2xtdE91eFM2ckVuTjdxZzZjQkNnZWZlWXFrMFJPYTA4SUd4bVk2bWhKV1hSVmk2ZU8xUEZOTThoeWsyREh0TXozQ0FRb0pSRUZpNFZUczN2bGY1MXVYVzMxYlFrVmtyc19odjNqcFVIQUpnbGYyeEtkREFUUE9hMjFTWXJCOEx4VFYtTVJOdFlBNzlzMWU?oc=5"
+    },
+    {
+     "at": 1797498136000,
+     "id": "r19eea0f09140",
+     "outlet": "أمد للإعلام",
+     "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPMnRLc1BPUzVOUEFUNHpWVGowSDVOQkoydHd4YmpLcWEyV1NoMmMtZDZxQWQxaEpYX0NTdDhld1lBd2h2VHNnbURSQ3Y2QUhtMEtyVmFVRHdmQ3Y1N1BCeURER0g3RDdzMlJ2T0otVFZ6WmFrRzhrVWJYZEFhVlZSdkgyQVU4Z1lkWkFsVmg0d0VWRkFuZVU2NFpjZS1aMi1tVEtnMzA4dnJxcVhMOHYxdkwwbHFyMUpUWWJZczZGUFdBTDJ4TlE2aU9za3lmalduWmNnMVJWbEdjT1lWdTFpVUpycVg3cXNjeTNFZDhpa0VTVGROWmF4TDRmYTlveTdiU19DTUFiUmlvZ3NReW90V1BXQko4ckJVSGFXNElERGNHa0VMZDF3aTV4X19wSlczRkswRHE0Qy1QWWdXQ1FhMFdNcTZadUJiLU51dXRaNzJfZGZMVkxkUnhhMjMtN2RxTGM3S3hvXzRRUDhveGQxZDV6Z3A3azNMZzRPdV9ORWtjcUZOUzRfTkZkdHFpbnlIN2p5WmJMQWt3U0oxUVZSN0ZKcHdtbjc5Zy1PYk9FQWZzcU1ZZ3FGVXJEUlVkb1FvZDc4SVdJYjlSUzJNeFRHeTZuMmF3NjBPcm5DMm5NM2JObTFMU1pqVWkxSmRxeHppRTBfNVdWNGtYTGVKem9uUmY5dw?oc=5"
+    },
+    {
+     "at": 1797529218000,
+     "id": "r6bee134ad0a2",
+     "outlet": "القاهرة الإخبارية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=1CK6YlApLbo"
+    },
+    {
+     "at": 1797608669000,
+     "id": "r4e741e432eca",
+     "outlet": "ElBilad",
+     "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPNXA4eER4U2g1eUpzX0tZTV9ZZUROdEtFeXFCWjBBUDhjeF9aQ1ZwV0VFamZNcjhJNEtRcGxRb1FVZU1lTGNzc2xjY1RvMFV2aFhnTWlsZ1hqUlB1LXFrQUFYSGhSM1VpNTJZdWFaeDh3RExTZWJQbG5XSVNZR05vdjZIODFwendHN3d0clZPN1c0ekNRTmNqU0NwamRQSks0MUo3a2ZpLUhaWGh6Y0ZIMzdkVlZndXJIYTh5cUJYZVM5MW1NWUhxVW9SbmNQaUhYU0pkWXVkSzJ5c1RDN3hIUTdpWDRUZi1tdFBwM0hGM29JN1FEcGV2dkN4R3NlQkpfLWJrOTVXNHVTa2JBV2pCN2NTeTB0V0VHOWxsY0E0SE0tNWJCQlY2aDBmQXoxOWhGb0tYZWVINnI2Wk9RMm9sRXhzT0FJVXlSWEtVdnlSSVN1cWNUTEFSV1NiX2V6dVZHMUVKZGlMU3JYZEE5MWNCeDV6aDR2SkdyVXRjaEwxYXBKWnE3UV9RSmRJQlplWGRNeVFGVUEyRXkxRHpDUU9xa3RHd1dROEl5V05OWUc0dmh5cEVGZnRZVFZpZ3lCVFVRY2ZXbzYzVjFIZk91Qko1akYwNDNDZkRZSF80SkQ3NUxweEVENzB4V0Ztb1VYeVhmV3VwUkFKTXZXOXVQMzlqQW5xSzg0SlJ5RFE1TFRSYlZPRDRhd2hfTTF0UlMwY0dLQUw0?oc=5"
+    }
+   ],
+   "last_at": 1797608669000,
+   "outlets": [
+    "ElBilad",
+    "أمد للإعلام",
+    "القاهرة الإخبارية (يوتيوب)",
+    "اليوم السابع"
+   ],
+   "title": "مجلس الأمن الدولي يفشل للمرة 11 في اختيار أمين عام جديد للأمم المتحدة"
+  },
+  {
+   "first_at": 1797535803000,
+   "id": "s765b1d4d64",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797535803000,
+     "id": "racdafc775822",
+     "outlet": "القاهرة الإخبارية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=WshkBdgC1yg"
+    },
+    {
+     "at": 1797538047000,
+     "id": "a9b105f89efbf",
+     "outlet": "بوابة الشروق",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWZpWmJQWVJSbm1jcW9iR2hfRDIxQjQ5ZmdjT0o1S3lXTTZqNW1BdlB3RUxMbGtBUENhOWd3VDc2R2N1SjYwS3M1VWtBRjJUNHIxRW5tYnMwaXFDRXV5XzEtSWxUbGFrX016Y21WU29uN2xRQW1fU0JIeXlmU0VqZ05BWlNBQ0lBTzUyRVJvV2NWQVdVcjFsc3JxWS01YmtCUERHTEliZw?oc=5"
+    },
+    {
+     "at": 1797542819000,
+     "id": "a75c0876be6cf",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/middle-east/1912061-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9"
+    },
+    {
+     "at": 1797554584000,
+     "id": "rdbb4f1dc8000",
+     "outlet": "القاهرة الإخبارية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=5B8qvjxReSg"
+    },
+    {
+     "at": 1797608438000,
+     "id": "aa4e39df42cee",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hMEZWQzk2d0s0YmlwNVJvN0hIT2VRTmhQUU9xcDU4NkFZeTlxYkFCclc2SVNNSmpsYXZnaEVEY2Z4YXNO?oc=5"
+    }
+   ],
+   "last_at": 1797608438000,
+   "outlets": [
+    "القاهرة الإخبارية (يوتيوب)",
+    "بوابة الشروق",
+    "جريدة الدستور",
+    "سكاي نيوز عربية"
+   ],
+   "title": "مراسم توقيع مذكرة تفاهم بالقاهرة لتدريب الشرطة الفلسطينية الجديدة للعمل في غزة"
+  },
+  {
    "first_at": 1797569162000,
    "id": "sd6f321a638",
    "independent_outlets": 4,
@@ -9568,6 +9697,51 @@
    "title": "1.9 مليار يورو.. أوروبا تفرض غرامة قياسية على \"تيك توك\" بسبب الإدمان"
   },
   {
+   "first_at": 1797564203000,
+   "id": "s9d419a66b0",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797564203000,
+     "id": "a6de9eb5729b5",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQNWFMeUlsRldvSzR5aU10LUNwa2JIcHpxX0d2TGpua2pFLXRIRFVXOWlOVnVfVU81T3VKR1dRT3Y1elhhOVNodkxXSk54T002djNyRjhOWjZaRjRnbWFuQkFzaWJabGg0VTBsYUp2elBuWGJlTEs1UzR5UGtlbEUtMm5QRy1kbkhLUGlaS0dHc1ZmYkF2TUZWbGNxQko4bmtNNVpqakladEJyNFNqWmlaYjZwbUE2UjVCQURIcHZEWlNpR1lZRHBESVhubE03a0E0ZTdMMDlpYkMxVExiM0JMQWFLZkhXVW5qenUzZl9ROEZoYVFBYzhZMzZVYkZOYV9HMjdmMkZ0WWxxVmp2X0NCNGVVWVZiMEZlOWlFci1FUDBqd0xJX3d4LTFlLURiYnRMcC1MOEJoVVNaLTVyMnZRejBaVjJqWWg1UnlvVHVyd3R0M192RXZBN0xpdUxSa1JCb1JqU1ZCbEtBLWJ0LXEzT09nUHNONXVrYjA4bmRNaE9VXzQ4TmFSTzhHU05uQzdhUkxmQUQya05haWI3UjZv?oc=5"
+    },
+    {
+     "at": 1797572017000,
+     "id": "a3ff1a21404e3",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-a-bid-to-stabilise-inflation-marking"
+    },
+    {
+     "at": 1797578826000,
+     "id": "a107a01a49d7e",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/business/1912128-%D8%AE%D8%B7%D9%88%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D9%8A%D8%B1%D9%81%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-1-5"
+    },
+    {
+     "at": 1797579267000,
+     "id": "r2b24207872a8",
+     "outlet": "أخبار الغد",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR1hpTWlON3h6a1lMV3RMZUNDVHVmaGtxTk56ZGFsTEhpX3NsWDA5ZUMtYzcwTlJWSFNRQmF5NjRiWVFRZWdiNXBLWGduTzFnQnRMenlZVDdHR2diUGV2OTVINUJMVF9MUHFCUUdKWWE2THBnR3Qxb21waklQS3pyT3ZnNzNBVVQzRFlJQmFUUF9OSXFUcHhRZmtzRUwyWmNvNjdyZ1Z4NllRYUVXQWdPTVI4M0FKaHFxMFB2ZDdEYTB6d3oyTmMxWVBHX2pWRjVWUDVYUGRoRHE?oc=5"
+    },
+    {
+     "at": 1797587987000,
+     "id": "r6de9eb5729b5",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQNWFMeUlsRldvSzR5aU10LUNwa2JIcHpxX0d2TGpua2pFLXRIRFVXOWlOVnVfVU81T3VKR1dRT3Y1elhhOVNodkxXSk54T002djNyRjhOWjZaRjRnbWFuQkFzaWJabGg0VTBsYUp2elBuWGJlTEs1UzR5UGtlbEUtMm5QRy1kbkhLUGlaS0dHc1ZmYkF2TUZWbGNxQko4bmtNNVpqakladEJyNFNqWmlaYjZwbUE2UjVCQURIcHZEWlNpR1lZRHBESVhubE03a0E0ZTdMMDlpYkMxVExiM0JMQWFLZkhXVW5qenUzZl9ROEZoYVFBYzhZMzZVYkZOYV9HMjdmMkZ0WWxxVmp2X0NCNGVVWVZiMEZlOWlFci1FUDBqd0xJX3d4LTFlLURiYnRMcC1MOEJoVVNaLTVyMnZRejBaVjJqWWg1UnlvVHVyd3R0M192RXZBN0xpdUxSa1JCb1JqU1ZCbEtBLWJ0LXEzT09nUHNONXVrYjA4bmRNaE9VXzQ4TmFSTzhHU05uQzdhUkxmQUQya05haWI3UjZv?oc=5"
+    }
+   ],
+   "last_at": 1797587987000,
+   "outlets": [
+    "أخبار الغد",
+    "الشرق بلومبرغ",
+    "سكاي نيوز عربية",
+    "يورونيوز عربي"
+   ],
+   "title": "بنك اليابان يرفع الفائدة إلى أعلى مستوى في 31 عاماً"
+  },
+  {
    "first_at": 1797547200000,
    "id": "s1cb19b4457",
    "independent_outlets": 4,
@@ -9656,45 +9830,6 @@
     "يلاكورة"
    ],
    "title": "مباريات الجمعة 18 ديسمبر 2026"
-  },
-  {
-   "first_at": 1797564203000,
-   "id": "s9d419a66b0",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1797564203000,
-     "id": "a6de9eb5729b5",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQNWFMeUlsRldvSzR5aU10LUNwa2JIcHpxX0d2TGpua2pFLXRIRFVXOWlOVnVfVU81T3VKR1dRT3Y1elhhOVNodkxXSk54T002djNyRjhOWjZaRjRnbWFuQkFzaWJabGg0VTBsYUp2elBuWGJlTEs1UzR5UGtlbEUtMm5QRy1kbkhLUGlaS0dHc1ZmYkF2TUZWbGNxQko4bmtNNVpqakladEJyNFNqWmlaYjZwbUE2UjVCQURIcHZEWlNpR1lZRHBESVhubE03a0E0ZTdMMDlpYkMxVExiM0JMQWFLZkhXVW5qenUzZl9ROEZoYVFBYzhZMzZVYkZOYV9HMjdmMkZ0WWxxVmp2X0NCNGVVWVZiMEZlOWlFci1FUDBqd0xJX3d4LTFlLURiYnRMcC1MOEJoVVNaLTVyMnZRejBaVjJqWWg1UnlvVHVyd3R0M192RXZBN0xpdUxSa1JCb1JqU1ZCbEtBLWJ0LXEzT09nUHNONXVrYjA4bmRNaE9VXzQ4TmFSTzhHU05uQzdhUkxmQUQya05haWI3UjZv?oc=5"
-    },
-    {
-     "at": 1797572017000,
-     "id": "a3ff1a21404e3",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-a-bid-to-stabilise-inflation-marking"
-    },
-    {
-     "at": 1797578826000,
-     "id": "a107a01a49d7e",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/business/1912128-%D8%AE%D8%B7%D9%88%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D9%8A%D8%B1%D9%81%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-1-5"
-    },
-    {
-     "at": 1797579267000,
-     "id": "r2b24207872a8",
-     "outlet": "أخبار الغد",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR1hpTWlON3h6a1lMV3RMZUNDVHVmaGtxTk56ZGFsTEhpX3NsWDA5ZUMtYzcwTlJWSFNRQmF5NjRiWVFRZWdiNXBLWGduTzFnQnRMenlZVDdHR2diUGV2OTVINUJMVF9MUHFCUUdKWWE2THBnR3Qxb21waklQS3pyT3ZnNzNBVVQzRFlJQmFUUF9OSXFUcHhRZmtzRUwyWmNvNjdyZ1Z4NllRYUVXQWdPTVI4M0FKaHFxMFB2ZDdEYTB6d3oyTmMxWVBHX2pWRjVWUDVYUGRoRHE?oc=5"
-    }
-   ],
-   "last_at": 1797579267000,
-   "outlets": [
-    "أخبار الغد",
-    "الشرق بلومبرغ",
-    "سكاي نيوز عربية",
-    "يورونيوز عربي"
-   ],
-   "title": "بنك اليابان يرفع الفائدة إلى أعلى مستوى في 31 عاماً"
   },
   {
    "first_at": 1797518651000,
@@ -14217,6 +14352,38 @@
    "title": "الإسكندرية تكشف حقيقة الهبوط الأرضي بنزلة كوبري بشاير الخير"
   },
   {
+   "first_at": 1797579480000,
+   "id": "s3b179546fa",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797579480000,
+     "id": "ad54e4e94fe26",
+     "outlet": "العربية",
+     "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQQ1E4RmZhT0JRRW9sRnVhekJwdnNfWmJfWFppRmNkaV93eF9STGt4WlBtaEdoMVRTd2FrZm11SGdDYVROc084T3VBTTNWcmZOVktuNWltTFh2Y1JTYy1ncG1LTE93NUFZcHlsSEh6V1VCZ2FDSldvYTdYTHp6ZnZZVjN5V19LSGRzeWZoNG5CRjZrQzl2Yzc5QXJPM2thYkZhSndBVzdzeUhKTXJ4RTg2UVVUWGxQNldUR0tHZUxjVEFGR3NBVDNoRTdyM0xMTG9IMGlBYmhkVjR5clVHY0tYV1lTbTFvMkViRlNiUjVnUUZCWkcxaks2a01TNV9pMHpCTFp5WTRTLWQ3WXR0eFBmaFlvbTJYUW92UExLRDdEQ0hsVW5nWUhMb0RJa0FuUVlpMjNudTVRb2dONDZ4dU5fWlhoX1RIaFFfTEtuRjY2Q05ycUk1dDk4NjNHZG1vTy13NHRTSGc2ZjZPX0ZaWlJKMjIxR291S1laSi15TjMwdXF6dmhoZEZnaE82WnpfN01iUWZPckZpYklFREotcW9NZ092TXpkV3JpMFZWYTlNWGZmY3J2cFQ0LW9rcS1zY3RVb3ZENjFfa2ZaeHdWM0dmVUExWndxd1o4cm1iVEhuZUlIQnRlVkgzX1FWU1BHWkdoLUYyTTFBa2xSRmVoWl8wUElGUS3SAYoEQVVfeXFMTmVpMW5zNTEtT1pDbjRhc2g3S0lvSFE4S3hMM0ZyYmt1NkFOVmdfR01mRjNyZ2xSVkF0VnVaT0RmaEpKWWIzVDhYSjRQQWJhYThwS2F3cVhLMXBmclhIWEtiaV9jU3E1YUFKSk42M2piYUxtYVQ1dFU2YTFORnR1anZiMXl1bG8yaE5TLVdlT3owMXJ0QWF0SjE4c004Y25OX2hhVGlFa2xYTGtNeGU5ai1EQ3EtWTZLbEFjZkR5VU9DWHVpNHE2ZFFhRFE0NmlvbEhPM241TUtQeS1IZ0pibnVmSU10cG9SbkFSTTRhUTkyaG1SSjZUeU5KY0Z2aUpjb19hMkFmc05WWGQ1ZXo0enBRb0oyR2RfZF92VzIwWTluYXA2WGlYWGdqZWYxcTVSSHhfdmVwMGYyMGRabUZyMUdoUVY5MWNaMWJaTXB5RW9aYTk1emZ0TmI3eFJlU2UzTDdaSWJnWjhBdkJGTkc5TjFtWUYtODRWNHM5UHpTbXJEeDR3ZUFnOHZTUXJtZDFkaTJ0VFBCZ1NuWUF6eldaeWluRGUxNzVQZXVaVTFVT1VjT3RRUGNZTGhfS3F6QjFENlk2VXctb1YtbkRrempfZE5SS3MxTWFVQ2Z3UnNNcGhlRDdVc1d0U1BrSTFJRWdUd1NDckpuVjBiWGRaeW1TVm9pOU9aMG9CbjRR?oc=5"
+    },
+    {
+     "at": 1797586075000,
+     "id": "a12a9f1dadf05",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/business/1912159-%D9%87%D9%88%D8%A7%D9%88%D9%8A-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B4%D8%AD%D9%86-%D9%85%D9%84%D9%8A%D9%88%D9%86%D9%8A-%D8%B4%D8%B1%D9%8A%D8%AD%D8%A9-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2027"
+    },
+    {
+     "at": 1797604214000,
+     "id": "r1e61bb150f44",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/18/2014493"
+    }
+   ],
+   "last_at": 1797604214000,
+   "outlets": [
+    "البورصة نيوز",
+    "العربية",
+    "سكاي نيوز عربية"
+   ],
+   "title": "تقرير: \"هواوي\" تستهدف شحن أكثر من مليوني شريحة ذكاء اصطناعي في 2027"
+  },
+  {
    "first_at": 1797570000000,
    "id": "sd0c56a0825",
    "independent_outlets": 3,
@@ -14747,44 +14914,6 @@
    "title": "الاتحاد الأوروبي يغرم تيك توك 1.9 مليار يورو بسبب خصائص إدمانية"
   },
   {
-   "first_at": 1797535803000,
-   "id": "s765b1d4d64",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797535803000,
-     "id": "racdafc775822",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=WshkBdgC1yg"
-    },
-    {
-     "at": 1797538047000,
-     "id": "a9b105f89efbf",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWZpWmJQWVJSbm1jcW9iR2hfRDIxQjQ5ZmdjT0o1S3lXTTZqNW1BdlB3RUxMbGtBUENhOWd3VDc2R2N1SjYwS3M1VWtBRjJUNHIxRW5tYnMwaXFDRXV5XzEtSWxUbGFrX016Y21WU29uN2xRQW1fU0JIeXlmU0VqZ05BWlNBQ0lBTzUyRVJvV2NWQVdVcjFsc3JxWS01YmtCUERHTEliZw?oc=5"
-    },
-    {
-     "at": 1797542819000,
-     "id": "a75c0876be6cf",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/middle-east/1912061-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9"
-    },
-    {
-     "at": 1797554584000,
-     "id": "rdbb4f1dc8000",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=5B8qvjxReSg"
-    }
-   ],
-   "last_at": 1797554584000,
-   "outlets": [
-    "القاهرة الإخبارية (يوتيوب)",
-    "بوابة الشروق",
-    "سكاي نيوز عربية"
-   ],
-   "title": "مراسم توقيع مذكرة تفاهم بالقاهرة لتدريب الشرطة الفلسطينية الجديدة للعمل في غزة"
-  },
-  {
    "first_at": 1797534420000,
    "id": "sc2c96db838",
    "independent_outlets": 3,
@@ -14827,38 +14956,6 @@
     "يلاكورة"
    ],
    "title": "فرص تأهل طائرة الأهلي إلى نصف نهائي مونديال الأندية"
-  },
-  {
-   "first_at": 1797464640000,
-   "id": "s486cc25269",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797464640000,
-     "id": "rc6ede313bc65",
-     "outlet": "عكاظ",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BRFU0YURCbGdqRE5oWnpLaGpBM2dmN1V3bW5fSEppcGY3d3IyYXZ0dnRmeFJ6ZmN0STMzR2Z1QWFtcjdVRlVlSlVHb1R6YlFtV0FqYXp30gFUQVVfeXFMUFg5REpMWkxpbW9lN191ZHd0M1hBVll4LTluamMyV3BtSmRYd0VYRnNDdnRGdkphR0RPZ3E5XzdYbU94V2RVM0dHVmt3ZFh3R21rZV9v?oc=5"
-    },
-    {
-     "at": 1797517920000,
-     "id": "aa597a2d62348",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1eVQ5eThJbHZDYU0zUG00ckRYQWxSR1ctaGVObmtRY3ZGbF9DTzRjbWVlMXhIMW1JSVpEZjFEVVFlTHBFV1hZRFYtZGFlT3Z4RDctbTkyNmtITFJNMkow?oc=5"
-    },
-    {
-     "at": 1797546011000,
-     "id": "r503bebf3d73e",
-     "outlet": "صحيفة اخبارنا",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TzQwMm5VdzZOSjQ3VWRyTE80X3pLLXFOUjM2VTF2bU5oU2FZYzQ0eWFETGx2aVlXRUg1ODNIWGdUdDhISWplUldLVU5LbzlMV19Ja015Y0hBWlRfRk9Pd0lOT2phYkRidUE?oc=5"
-    }
-   ],
-   "last_at": 1797546011000,
-   "outlets": [
-    "بوابة الأهرام",
-    "صحيفة اخبارنا",
-    "عكاظ"
-   ],
-   "title": "بعد 7 سنوات من الغياب.. أشرف عبد الباقي يعيد «مسرح مصر» بوجوه جديدة"
   },
   {
    "first_at": 1797497160000,
@@ -15191,38 +15288,6 @@
     "بوابة الأهرام"
    ],
    "title": "البنك المركزي يعلن أسعار الفائدة على الايداع والإقراض في آخر اجتماعات 2026 اليوم"
-  },
-  {
-   "first_at": 1797487200000,
-   "id": "sf7b4921278",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797487200000,
-     "id": "re07f00c11a34",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQzNCZUlYM3ZaV0dlb2trbWVTLXVzYmh5ZkxPcVNDRXNFVzBlMDhMR1hQTUtqN3UxV0Z4NGpZcDRiMUNReG9DXzlRT3Q1QnRWU01yVXdhRFk3Tnd0SUZvMl9BSGdjUzQ4M1p4RXd3dDFiUUwySEZGMlhkNmpEaUhURlRBQjVMWm9Eb1h0TjNTS1JMaXlpQ1JCMlh2eV8wcE1rdE9uT3dWN2xvX1dLejNVRGxuY082am42UWhzVWs0X2dNd3VwNGNPekVEWkFZQUtjVGxpT3lLdEpxTU5lQmF5MW9fcURMNVNiVkZYQmNaWDRrdjRtdHBDMTlnbWFyXzhmNDNPemFrVHlKWXpJdTZqRW9fN0lpVHF5YXVyZ2s4b081cWFmRG1SM1ZJZTY1U29oMHdnNExFMGdxQ3hnRlgwcEZNS09peFdxWkV5ajJ5cEhraGl5cHpKZ2E0ejRiRTk3NHNOYWFkY2hWeHBGTWtVcDF3UnlxS0VZQ0x6QUc1bDJDZ2d4UWVHRUpKVE9BcmlXYVFkZ0tVb0Q0NUdGOWx5MjFn0gGcA0FVX3lxTE5PSUdOR19QeVNBT3M2ak9XbnJwbUtHelV4Y29lbEdKeUpLWjM1ZEJfMUVvVUt6d0xaOWpPcTVWWmZrQ0ZZSzVfMkNxVE9BMWxGdjBYanRMUU43d04wWVJQU2xVcUZWeGVnNHotbk5vbDhhaXpVVWR6WVZyMDJFZUlKWWdxN0xvb3E2X0hSbElIZy0xeTVLeHYzdlo3SXVDYTdPZ3NjZnA4RTBNTms3Vk5VclpWMkRhQk44aDFVVjY1eEVpWXVvWUpjLWpTdHpUZ1lHQ0xLNThZaW00UW9SYXFDeC1KMDZmTlY3Y203bklDMkJHdXdfNFFBcENfeXpxV2cxNlIzSjFDYU1zbnF6T2xtdE91eFM2ckVuTjdxZzZjQkNnZWZlWXFrMFJPYTA4SUd4bVk2bWhKV1hSVmk2ZU8xUEZOTThoeWsyREh0TXozQ0FRb0pSRUZpNFZUczN2bGY1MXVYVzMxYlFrVmtyc19odjNqcFVIQUpnbGYyeEtkREFUUE9hMjFTWXJCOEx4VFYtTVJOdFlBNzlzMWU?oc=5"
-    },
-    {
-     "at": 1797498136000,
-     "id": "r19eea0f09140",
-     "outlet": "أمد للإعلام",
-     "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPMnRLc1BPUzVOUEFUNHpWVGowSDVOQkoydHd4YmpLcWEyV1NoMmMtZDZxQWQxaEpYX0NTdDhld1lBd2h2VHNnbURSQ3Y2QUhtMEtyVmFVRHdmQ3Y1N1BCeURER0g3RDdzMlJ2T0otVFZ6WmFrRzhrVWJYZEFhVlZSdkgyQVU4Z1lkWkFsVmg0d0VWRkFuZVU2NFpjZS1aMi1tVEtnMzA4dnJxcVhMOHYxdkwwbHFyMUpUWWJZczZGUFdBTDJ4TlE2aU9za3lmalduWmNnMVJWbEdjT1lWdTFpVUpycVg3cXNjeTNFZDhpa0VTVGROWmF4TDRmYTlveTdiU19DTUFiUmlvZ3NReW90V1BXQko4ckJVSGFXNElERGNHa0VMZDF3aTV4X19wSlczRkswRHE0Qy1QWWdXQ1FhMFdNcTZadUJiLU51dXRaNzJfZGZMVkxkUnhhMjMtN2RxTGM3S3hvXzRRUDhveGQxZDV6Z3A3azNMZzRPdV9ORWtjcUZOUzRfTkZkdHFpbnlIN2p5WmJMQWt3U0oxUVZSN0ZKcHdtbjc5Zy1PYk9FQWZzcU1ZZ3FGVXJEUlVkb1FvZDc4SVdJYjlSUzJNeFRHeTZuMmF3NjBPcm5DMm5NM2JObTFMU1pqVWkxSmRxeHppRTBfNVdWNGtYTGVKem9uUmY5dw?oc=5"
-    },
-    {
-     "at": 1797529218000,
-     "id": "r6bee134ad0a2",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=1CK6YlApLbo"
-    }
-   ],
-   "last_at": 1797529218000,
-   "outlets": [
-    "أمد للإعلام",
-    "القاهرة الإخبارية (يوتيوب)",
-    "اليوم السابع"
-   ],
-   "title": "مجلس الأمن الدولي يفشل للمرة 11 في اختيار أمين عام جديد للأمم المتحدة"
   },
   {
    "first_at": 1797485220000,
@@ -23381,38 +23446,6 @@
     "بوابة روز اليوسف"
    ],
    "title": "تراجع الدولار في معظم البنوك المصرية دون حاجز 54 جنيهاً"
-  },
-  {
-   "first_at": 1796271868000,
-   "id": "s7f9eff9dd4",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796271868000,
-     "id": "af040e82eb6fe",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5348448"
-    },
-    {
-     "at": 1796292120000,
-     "id": "a48e5c9515f1f",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQdVFFcjJHOTluRzFDNGUzcE5lelBuQWpiMTRweUhhb2plOXUxRTRKNTRqd0U0QlNlY1NjRTJ2SEZBRFZfSEJoMjlDMEZtSFQ1ZmN5c1g0b3hreTFJU0tFMHlacjAzejhCb3ZpbEN1RlpOSG1WdGEzckR6M0RYSW45ejVfMXZXNjJWZmVnVGd1WEw4a2V1WXlDYUJ0dTFjQXNOT0hVaU44MkNsSGh0YmhkLVIzNHFyOXNpRE51S0RCYWZ5TmlMMVFVNEw0b2xISXdiTjU0S1Rqc1pFQlc4Q2ZodmNUOC10eUdkQ1FEM3B4MDUwNW5MQ1JwU0M4U3hmOUpsNDNSYm5NTGw1UUlTUzN0YWhseExzOUxyamZOcnVVU2ZRZFdGWWZUb2FUMEVhTmNLV05zd1FNVlhvRjItLXY4SS1kckVza1BROUFzN0oxMDZYb2RvMzNLY1UyQWhiQnFyQVpBdmZ1cDJmOXVoc2lQaWJmVXVLdlRrTWZPNFhsV3VzWkVqaXlWWnVVUFVESzc1b0VRS0Y4c2N0M1l3c0x3QWJ0d3laa3BESWsxWVlCSzRXU0syR3fSAbsDQVVfeXFMTmZoajZpTkNmOTVLbnFxZFpfRXVEdng4UkliNS03V296UXpHbTQ2N1kwLTRmNmtvVlFkWXFGTVl6MmViYmhDSGJQVWxkUXJsZGwxUzVWS09kMzhFdkpRX25GdElXSmtTNDhlNXdRNUF1UExWVDhqU2RPUnhkSkd2am1POVdTWUFyeXVYeERwcS1ySEFRaldraGtDQl9PalNCTG1Bd1RGZ2s0aE03RVFmUFltWjVlOEdYNTBDeUFaOUFWYnNqbHVoRTNRUTVlSlg3SGtGQll2YUc1eEpUVHVJYVo5cHVNT09yZWVDUHlwM3o3dmotSmhBSjVjbkpyM2FBa3Jsdi1KRUNjOXJ6Q0RPN1o3UjVVNDRwdDVuZTk4NVByQW5uSndyZUR4OEoyTllSX3FNa1dycldtX2MwWElmM25qSFdXNEtjZXZkMzNUZWc5V1hBNzZVcXhqQUhYNl9OV19VWmxyNjI2RVZiMlhXcjhvY0hsWXE5cXo5YmpubnJFWUZfZTBFdUVuUVkyYktHTEVncXE2VWdOdnZxaE14R0g3SlVhUjIzQ3g0eHZMVDgyUmhqcklibUM5bWs?oc=5"
-    },
-    {
-     "at": 1796368020000,
-     "id": "a6ff5cc280a46",
-     "outlet": "العربية",
-     "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxQNEVYdUMzdklKdHQ4WDR3Qk14T016eGZPSGhDancxc2x5d1R0RXVXaXZsQXNEZVZiT0Rzbm5idHB4UmJLTF9YZm5ta0wwbEJFX0pSeVc5SFcxWDA5cUUzOGQxTXNBbWRtN1VQSVN0Q3hDVWlpcW1QLXdXZUZoRFVNUW5NdDNpUjlpNnlMQWEwbkQxS2tHektUNFNVVEtXaU9FM21vZ1VxNEZtS2tkaVk4OUFoSHQySWJQNUlreEJIVWJlS1lmR2lPSC1MbEs3VGRvbmdQdzBEaTZQajROWlRfSGxsUVRVU2hDTHlWN3VxS2lmMUFnM1dxR3dYTUlRa2gtWF95czNNRHMxNTlYZ2ZEaG5IX3VMcnYwU0J2Y1pDZFhqOWwydVBmSG9vb0M5eHc0LVN5MkZMNDQyaThlQlFyeXBrbW1RdE1heUU0MUpCMEItLWhTWjBFZUJnMlloMW1na2M4UXlKc0txcnRNWGtJcTVMcXczVUhNd0xPT1FJdW5Ebk1KMm5aMDlXdWk1NzZQUDlYQ2E2NFEydEhTcDhya0dwZ1doWmw3bXpFOHROc3ZNVTNjc3ZSR3Fxb1Q2S2FzTnljdnB1RjNVcnB6U2l0ZVpoX0QtVjRBTHYtaC1sT2NQQ2dpQ3pzaU92VVU3YXY0cGxVTlRlTWxIUERXNm1SdEtHaXZpNEdIZjB0Unp2S0kxWmxTYjlqYUVLNmJmdGgtdEZ0MmlhU1JIVk13Z1ctZWxDM212QndLTFVuNGlZa3liLWNWLXoyU9IBzgRBVV95cUxPaUxjOWZFN0ZJY2ZJUE1pcXJ5cDY3UkdVUk1FYUVJRU01dFJQeUZWck1FSzNNM2xDMmVLUmR2c1hlWmxrS3NjMnBpVkxTUzh1LTlIWXd1ZUxVcWZyQWJlZHRDOFdNcHR5SGt1SE95aDRhWEZVc2NEQ1puUC1iY293cVByamJjOTVaS2x2Q2NfMTNqQTZjaHdLRHRsYTBzRkFaV2lHUEpBc0lsZnFLc1dLUGwwYURhN0hJNy1pcm0zdF9uTXNrN0pZd0VuRTA3MnBqaFBlcEN6WXN0YVJzNExHeTNJREY3azA2c1VmYXdzcWp5Qm9wQVNPbEpCR3FjQkV0aC1Wd09YVlh3bmRTS1R6dTZEUTl1ZHJsX0NNNWp6Mk5kT3dOOWJUTWVrcEZMempQVlczSm81S1JZUVk5NGhHYzhLLXJhaXN2ZUhSclA3cDl3cWF4NVVKOE5HVlFWc1VuTGJBWDJIRjB3WVVSZ0ZIQTRuWnFDQnJZSUFvMTNIV1h5aDNtbjY5YzJHODFGQ3dHQks4NnczMFBNRENxLXFXT1luQkhIWWZNYkhnTGg0dHZ4M0xxYThyQzQ1dHpmUjB3UVB6NGxoLVVuX2w3b1c4WnZzTUlHTjI1QVczV0FhS2o0WXlrNC11MWJSN0l1MTJEaHJ6bUNvNXdvVmd0d3l6Ti1Md0RSZ2VPeERPSzBwMGNlRWVXNEE2MDY4MXI0UjFiVG5FY3BzeUJwTWtkQ0NaTjk4ZUNFMGZUSHltQVBrZEhEQm9zNF9rLTZZNG5PQQ?oc=5"
-    }
-   ],
-   "last_at": 1796368020000,
-   "outlets": [
-    "Masrawy",
-    "الشرق الأوسط",
-    "العربية"
-   ],
-   "title": "الدولار يسجل أعلى مستوى في 21 شهراً بدعم توقعات رفع الفائدة الأميركية"
   }
  ]
 }
