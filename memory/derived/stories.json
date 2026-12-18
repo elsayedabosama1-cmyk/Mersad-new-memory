@@ -1,5 +1,5 @@
 {
- "items_considered": 21249,
+ "items_considered": 21280,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -12947,6 +12947,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797508638000,
+   "id": "sa5903e4260",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797508638000,
+     "id": "reeda4d0101c7",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/17/2014334"
+    },
+    {
+     "at": 1797515076000,
+     "id": "ae4d9fd895404",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5353807"
+    },
+    {
+     "at": 1797562316000,
+     "id": "a31b3be5525df",
+     "outlet": "BBC عربي",
+     "url": "https://www.bbc.com/arabic/articles/c6evrrppy9kdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "last_at": 1797562316000,
+   "outlets": [
+    "BBC عربي",
+    "البورصة نيوز",
+    "الشرق الأوسط"
+   ],
+   "title": "الاتحاد الأوروبي يغرم تيك توك 1.9 مليار يورو بسبب خصائص إدمانية"
+  },
+  {
    "first_at": 1797519000000,
    "id": "s9655063de1",
    "independent_outlets": 3,
@@ -22719,38 +22751,6 @@
     "العربية"
    ],
    "title": "وفاة ضباط سوريين خلال تدريبات بالسعودية إثر خطأ عرضي"
-  },
-  {
-   "first_at": 1796145367000,
-   "id": "s852f7bd506",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796145367000,
-     "id": "ad7bb094f9e90",
-     "outlet": "صحيفة الخليج",
-     "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPdjlNTGZ4c2pSR2VIWGk1clRGYU5lOVFDc3NIalZLbElDZmx2OGFTQnlnXzNuYjhDNHNDQnhmc3V5OUNDN1ZaNnVKWHRHMUtxRnRocGljRWxSeW0zajZHa0d3RUdjM1puUlBBUWxKN3BNeFhRNnhWUUhnU25TMWQ0M0JQTjFuaXdOeDZtZFMwdmwyOXd6ODZJUGJzVi1uOXppcG5EbnlLMTlDZ0pPZHdaejlqTkVKV0MxREN1eGNWdUJtV2hPWHVPcm1kaFVkbkdYcW1FUW02VW5TN2FGVjd4azEtZDlHT3JZdDNwVGxENkpQZF81VDV1azk0R2VpRnVZeG56bEFVN3dLaUJ2ODJ5dnlUUmVqRmI1RHRabkxNdzlWeHE1ZmtwYlo0aWFXcE1kZWgyWTVXOVlIZkxZUnhqZkh6cFhXUEF3d3J1NzJNczcxTHprdzJPcFNXbzFVbDJoQThGazdCZU9oeGEyOVVuY3NNWkY0cGR6YTVsWkJENlVWNzg0OElhOHJPNTVYdTNQS0tSX2UwSjFZYzZKLW9JSDg2eFNWTDdweFl2NlJiMFdNal8xZkZlQ1dtcGM4ZGUyb0NIYmxEbmRDdXlOQnVVODE2NXFlRmRmekNpNG1sRm83M0dKNVRwc29aS091QkhMNDJNRXNxNC1SaXVtSjhiUkg5RnVSeEw1d09WZVYwbm5BenNTMGdtcDV5NkNyTnlxWTV5WnhjMFhvYUVqa1BoTkEzM3RFNzYyUHlqSEdocll0S2lITWtOMHdoVVp6UQ?oc=5"
-    },
-    {
-     "at": 1796150700000,
-     "id": "a2f2925470171",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tR1ZkMGJiVTJKazRpVVc4VjdWb2ZSOXBFOVg5eHBQWk5mekNXQnJPeGxWVE0zZjhNUHJoSVg2NnVLelZTcWo2NzNaRU5zWTFOUVVBblpB?oc=5"
-    },
-    {
-     "at": 1796304311000,
-     "id": "af2f34c252af8",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vNksyOGhZZmw0VXNQRlZRN3dTOUx1WGFGZG1Uei0zeWJTbHpuV1VvXzI5eGF3TFZpeEwzSmRwTVdTMlZHTWdYUklURHE4Ql92aGtz?oc=5"
-    }
-   ],
-   "last_at": 1796304311000,
-   "outlets": [
-    "بوابة الأهرام",
-    "شبكة تواصل الإخبارية",
-    "صحيفة الخليج"
-   ],
-   "title": "سعر الدولار اليوم الثلاثاء 1 ديسمبر 2026 في مصر بعد تراجع الجنيه"
   }
  ]
 }
