@@ -1,5 +1,5 @@
 {
- "items_considered": 23188,
+ "items_considered": 23236,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -1340,7 +1340,7 @@
   {
    "first_at": 1797544920000,
    "id": "sd62b75e699",
-   "independent_outlets": 13,
+   "independent_outlets": 14,
    "items": [
     {
      "at": 1797544920000,
@@ -1575,15 +1575,28 @@
      "id": "rd8b2d631783f",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GNjBSQjY5TUJBN3IwdkV3MnJZOHJQSmVBX1dPbVhTZ2tiLWgyT1dEb2VWTUhYbUMycjVfNTd5NEUwcFJ2ZXZydG5rM2NzMG10dkJKdnNR?oc=5"
+    },
+    {
+     "at": 1797625594000,
+     "id": "r36d0633204ec",
+     "outlet": "بوابة أخبار اليوم الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQQnQtY1VkQ3NzSWR0R2ZEX3dnencxNW1VU2VCc2x4MjhmdXkzOEFLODVRX1drUDZ1N0pvdjJ3aW1XUE5GNnNEUXRqM2JyaHFoQmFMQkt0em9LQmRtQmhOcVNfYnR3XzE5aXhQRndjdzJOWjZZbHQxWHhGcVExV1BKci0wb0NsRTluLVZvNEdmV0pFdm0ybktTZEdtV3N3akcyU25rRENKQWhQZHhHdDFWcVBsNHlfaERUY3lpZUtobmJvR2daOXVEbDJMb2ZsekYtQXhnNkwyd1Rydk8zVUc0dWVuQ1d5bmJ4eHp1UTNHQm1ZbEVCa3hENEprSkQzb1J5SWU3UDZ1NUZXZlhXYjc1cHFXOWVUdFF0S1pUaGlKVkJoNXVabWJ2OXozd3daSWNwMXJzMGw1MHliTk14T0gydHhnZnNySW9qWkJpT3J6cW52WlZsTDdacW43R3luTk14QUFj?oc=5"
+    },
+    {
+     "at": 1797626280000,
+     "id": "a45ec58dea98b",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MaVhMckw1YkJGQUNnNEJNZkladjVyZWJ5N0JFT2g4Q2VaQ00xR2J5dXBEYUwtclZNRVpNbHk3cl9YNkREZ0ZiYmZlRVBsZXNEWnMteWNnbDVEem5zczJF?oc=5"
     }
    ],
-   "last_at": 1797624960000,
+   "last_at": 1797626280000,
    "outlets": [
     "CNN الاقتصادية",
     "https://www.elzmannews.com/",
     "أهل مصر",
     "العين الإخبارية",
     "المصري اليوم",
+    "بوابة أخبار اليوم الإلكترونية",
     "بوابة الأهرام",
     "بوابة الشروق",
     "بوابة دار المعارف",
@@ -7212,6 +7225,52 @@
    "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ6 محافظات (تحديث)"
   },
   {
+   "first_at": 1797614686000,
+   "id": "sbf875ad211",
+   "independent_outlets": 5,
+   "items": [
+    {
+     "at": 1797614686000,
+     "id": "a3b535bbcce53",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/18/the-security-council-adopts-by-a-majority-of-13-votes-a-french-draft-resolution-regulati"
+    },
+    {
+     "at": 1797614686000,
+     "id": "r8f9e9609ef3e",
+     "outlet": "Euronews",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNl96V01nUkxYQTFUeTRhdGxDNTVBeElPSlZndVNVTTBiYUdrM01MQlJFVUp3T0VoX2tjVnJkQV9lQkh0TGNxZjBDWTVYdkw3ZlBCS3o4RzJtODZkUmtvcjFveUNURHljcXp6RjRZSmZ2TlRyT05ZQUx5QUtkbjk5eDZLVnY0eGdNWFNqXzRpaUpGVVRUMlAxeTZZLXljWDhZdlFEY1NJVTBRSThQNW1tU3JobTZ6d0xCYjlzNlF3X1lra1ZIcGc?oc=5"
+    },
+    {
+     "at": 1797615240000,
+     "id": "rd0eee40280da",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NUURSRlBmX0dKSnE4UGJiTXFFUXhYTXBDa1N6WnhDZmctdkMwczN0YjR4UUlleUxEbHZNTDJYaXBOY2xWZ2tlNGxkYkNLQk9KNEhFaF93?oc=5"
+    },
+    {
+     "at": 1797616125000,
+     "id": "rbdd472be64de",
+     "outlet": "الشرق",
+     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxQNGZmdG1kYTdON2FxQTlYcW9RQkNMR3U5cGRjcW9TZkIySHZOT2hCeWNKV3RsQU9zTlVLQTd2Z2p0Y2N4NTJyV2RxeUtCSEpobXJRLUVTMlhOWEJIT0E2dUx0bE9mOVlzOWRuRVRVRkw3dzlmQlFRa2pJOWl4emFOLXplbGF5Wk5QalY3OHlINGNhY0lTYTBKakJVZkVka2RyR3ltZEZHWE1pXzB0VzhXVV9zN190dVNyazJabGd1eVN5Mm0wVUd5Qlk0amVxcEpsVUVTQzZSWm9sYWRzZHlEUDlQYnd4YUZ6UU1Qa0drRzNneGROc25VcG0tQlJUWWU0RGtEV0VNSVJHb2tsSlpiTGZyeUM3c2pRMll0SnRyRG5tOVk2ZU5XQ2RYa3k2bVV3Unl3bUk4NDVFZUZOb1dEU01fNHF3TFUyUDhOczdFeWJqbDluaXYyN1VBR0MxbXZzNGVTVE1qTzFXeXlMejJlTjlueXppWUFGN1ZlQXpSNmV4ZmlUdnN1cDFtalpNRTU5MDltOUE1MU5sSmFTMzc2YjVLMjJYQzBCSjVqa01Ddm10dlo2aFpVelU0ZlBFUV9PbWd3VDUxdVpYVXkxeDNXZU5LLV9YeHhselM5RmxGcWo5bWZ5NVJ4Qg?oc=5"
+    },
+    {
+     "at": 1797627549000,
+     "id": "rf8b6dea66c3d",
+     "outlet": "قناة النيل للأخبار",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODNnTTlTNFZJZV80NlVoeXpBREZaZ180SUFZTjd6dGFSZi1uRTdEelZ0OEJHQWVCcl85R2pSSmtzUm5LVTdUVGQzdXdLSnVfV2E3WVNGRXJOZEctOVAxemM0R1RNTnpIeGthTjZrd3BQemZlTDBxYXRHa2tyS1pZSXVwdHZmMU10djRyd1pWQy1WNmJSM0JLMW43WDZRb2tmWDQ0S285NER2RXF1bDBKckRzVHFIaWlNN3gxLXFIN083Z3JyZHBuVjJPaFFHeUtKbTRHcFhCUzVmMjlWamJaeEswWEZ3THpwaE5ELW5LcF9feXB1Q09mSHpPMHl6Qldvd3ZTLTVkNW9ybGVwT0Y0d054WFBwY3dodWwwWEZXUlNRWTNGQXRnZ001dVFmbnZPbjZ6RFBNV1dMZEFPb000?oc=5"
+    }
+   ],
+   "last_at": 1797627549000,
+   "outlets": [
+    "Euronews",
+    "الشرق",
+    "بوابة الأهرام",
+    "قناة النيل للأخبار",
+    "يورونيوز عربي"
+   ],
+   "title": "مجلس الأمن يتبنّى بأغلبية 13 صوتًا مشروع قرار فرنسي ينظّم انسحاب اليونيفيل من لبنان"
+  },
+  {
    "first_at": 1797464640000,
    "id": "s486cc25269",
    "independent_outlets": 5,
@@ -9578,6 +9637,51 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797561153000,
+   "id": "s5577682b6d",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797561153000,
+     "id": "a172904505f60",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPVk5PdWZTeVRxYXYyMmYzd1FEdkFlS1dfbjJwSlAzTzBHandJVlZCVVRYdUduLUtqT3pET0Z0dmtobzM4Zkd3SndjYzlFLXVSQWppUkIyakZWbTBUdmFIR2RJd2t3SV9MWGFWVi1nclZ4QmpWWmp0YVYtMFFJcnNnR2sxa19YQThuWHhISTBhd2NaV3ZSOWZuUHRmdmdMYzBsOGFyRnRoT0d6M0FTQ05WMGFTbXkyRjVLaW1RNG5qaVQ2U1pSVzhGZ2ZhTktQd1ItcWRpNzVZODJCWTR5UXBhXy0yNVhmWVBYX3pjZkxnMHotNGh3SnBORTdlckJVYkNSdENCS2oxOUswbkVFQVd5X2oxaF8wS1BiZTRQeDZFMnRsQ3hVVWpnSnMwejZJVWN2NnpubHZEaHFRMEJHRFJ0SDNlQVg3dFpHQjBYUDAydDhPTnJNQk5aLXRXTDJtbndqTHFjYzZUdjVucldjMDdFS1BvLTJsMTF3RmJuMVJHVEJnS05Db0UyQWExelZHTnpLemhVWldEUGRHVmw5UXc4bFRLVHFKQ1FZS2JBbEJlN1BQZ2dpUktRR1hLLWp6T1R0aXVLMVpjT2FQQQ?oc=5"
+    },
+    {
+     "at": 1797572649000,
+     "id": "ab605ecb66ea7",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNWkVEX3RNOWRTaGw1R2FUenBQQmdmdjNjd2QwLVdXMERoMllfWE1XM3BKZDRRc1JfSXZNRUk3TWJDY2NtQWVxYklyamo0YTdjUnNxdEI2UHoyYkFoTHgtTTJQd2E3UEpFQ21LR1NzLXBZb1pteWF6dVUzaU51cnhKNjR1MkRaekJTQnlaSlJXdzRjZHppbVRfRkZ3U1RyS19IU1MwNFlnT2tDaXJ6ZmNsZDNWZmxwcTJJWE9hTHo0N2RuUHBnVjNrTXpvVkROOEhTWGNzN3ZPdURpbVFJNlgtandsalpPbm9WWXJRX3R3OE1GazNzeGZtclVYR0pqSjRrZHBtNEhyMXpZZGtBTTBzemxrMExJWFd1MU9RckJ4YW9XY1lJVTduc0czcm1IdUE5U2ZfckJnazZFRUhCSDh5cW90czhTdUJFMjA0SVkxTWJoN0pfZ2o5ZkZ6SFEzRm1hbUgydmpSN1JQRVoxdXBOS1F4eGZ1WUJwYjdZWXJZcEhQbVpiNHBrU3dVTGFtSEFSa0F1MDF4M2hUNmx0bm1aOWZFWXcxclFDcmw1TmVleW92Tk5CV1Bkdk4wa0hqanlheTRJSHZKTUNpcW9iMFgwTmwtUE02bV9zWHZPV1VSRU5kRkpudnI0WA?oc=5"
+    },
+    {
+     "at": 1797605675000,
+     "id": "r94b6b2a86a63",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUUxRYVdjazZ0bmVSQ3JHT0RrcHVQcWl3Unp0WUhsc1lVRlhZVzFZM3kzWVBicnBELThoNVpEd1RHVTk0YW9rdmJHZklqWE55VW1OVnkwa3hkOEd4?oc=5"
+    },
+    {
+     "at": 1797615496000,
+     "id": "r7a73c5bfdd0c",
+     "outlet": "بوابة أخبار اليوم الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNYjRTaHRNY0pXSEF5RjA4TkFVWklzNlBSME9IRUU5YXVCbjVCeTdkWDR5VTJZaVFMWjlnbkR1SlBHcE9nd0VfTkdhbWpuTmxoU3FBdjU2dTBfeDJ2NEJMQThrRnVwYjlwSGZRUUFPd0xxOFlaS2lvN2NtNnlKbmFVOXZHSFB3OW9uN3owQXJrZGxjVmYtdzFhTjhaM1JLTDNqSGhKQmxqZUsxa3ptR2JGdzRyNHM4T0hBSEVqdVFLOFB2OXdieVhGZE5xY3FMdnVmSElrc0N0MFlCMndZVDJSVUo0Q190Q0ZiTnhRX0ctcVhFS2ZrUWR3TjdQNWxyS2gyams0S19SSVpGeGZnUmdBdlM1WjZNOFA2Y3U1TDVwZFM2aGNmRVJqeXhTMWtwcmZCUGxXNGN4TkRoRlIzZVE5RDJxTXhrcUhTU1RlWlYwN1N0d3ZEdlFnWkxuMVNhV1ZUYnowZU1OUks4MGxmMUN5dQ?oc=5"
+    },
+    {
+     "at": 1797627180000,
+     "id": "r4e699a3c001c",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEaGxTQmNEZldySlZzdTdRcnJWZnZ4VlJ1X2NOZkNBSzlQRXk4OFQ1T1dYMXBBSnNWbE9nVDFncS1EZmloR2ZNSGlEVnUweUlXVjlQRVFmdE1FNEVzMkVV?oc=5"
+    }
+   ],
+   "last_at": 1797627180000,
+   "outlets": [
+    "المصري اليوم",
+    "الوطن",
+    "بوابة أخبار اليوم الإلكترونية",
+    "مبتدا"
+   ],
+   "title": "سعر الدولار اليوم 18 ديسمبر 2026... اعرف بقى بكام الآن في البنوك"
+  },
+  {
    "first_at": 1797508638000,
    "id": "sa5903e4260",
    "independent_outlets": 4,
@@ -9654,45 +9758,6 @@
     "قناة الغد"
    ],
    "title": "عاجل | مجلس الأمن الدولي يعتمد قرارا ينظم انسحاب اليونيفيل من لبنان بأكثرية 13 دولة وامتناع روسيا والصين"
-  },
-  {
-   "first_at": 1797614686000,
-   "id": "sbf875ad211",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1797614686000,
-     "id": "a3b535bbcce53",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/2026/12/18/the-security-council-adopts-by-a-majority-of-13-votes-a-french-draft-resolution-regulati"
-    },
-    {
-     "at": 1797614686000,
-     "id": "r8f9e9609ef3e",
-     "outlet": "Euronews",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNl96V01nUkxYQTFUeTRhdGxDNTVBeElPSlZndVNVTTBiYUdrM01MQlJFVUp3T0VoX2tjVnJkQV9lQkh0TGNxZjBDWTVYdkw3ZlBCS3o4RzJtODZkUmtvcjFveUNURHljcXp6RjRZSmZ2TlRyT05ZQUx5QUtkbjk5eDZLVnY0eGdNWFNqXzRpaUpGVVRUMlAxeTZZLXljWDhZdlFEY1NJVTBRSThQNW1tU3JobTZ6d0xCYjlzNlF3X1lra1ZIcGc?oc=5"
-    },
-    {
-     "at": 1797615240000,
-     "id": "rd0eee40280da",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NUURSRlBmX0dKSnE4UGJiTXFFUXhYTXBDa1N6WnhDZmctdkMwczN0YjR4UUlleUxEbHZNTDJYaXBOY2xWZ2tlNGxkYkNLQk9KNEhFaF93?oc=5"
-    },
-    {
-     "at": 1797616125000,
-     "id": "rbdd472be64de",
-     "outlet": "الشرق",
-     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxQNGZmdG1kYTdON2FxQTlYcW9RQkNMR3U5cGRjcW9TZkIySHZOT2hCeWNKV3RsQU9zTlVLQTd2Z2p0Y2N4NTJyV2RxeUtCSEpobXJRLUVTMlhOWEJIT0E2dUx0bE9mOVlzOWRuRVRVRkw3dzlmQlFRa2pJOWl4emFOLXplbGF5Wk5QalY3OHlINGNhY0lTYTBKakJVZkVka2RyR3ltZEZHWE1pXzB0VzhXVV9zN190dVNyazJabGd1eVN5Mm0wVUd5Qlk0amVxcEpsVUVTQzZSWm9sYWRzZHlEUDlQYnd4YUZ6UU1Qa0drRzNneGROc25VcG0tQlJUWWU0RGtEV0VNSVJHb2tsSlpiTGZyeUM3c2pRMll0SnRyRG5tOVk2ZU5XQ2RYa3k2bVV3Unl3bUk4NDVFZUZOb1dEU01fNHF3TFUyUDhOczdFeWJqbDluaXYyN1VBR0MxbXZzNGVTVE1qTzFXeXlMejJlTjlueXppWUFGN1ZlQXpSNmV4ZmlUdnN1cDFtalpNRTU5MDltOUE1MU5sSmFTMzc2YjVLMjJYQzBCSjVqa01Ddm10dlo2aFpVelU0ZlBFUV9PbWd3VDUxdVpYVXkxeDNXZU5LLV9YeHhselM5RmxGcWo5bWZ5NVJ4Qg?oc=5"
-    }
-   ],
-   "last_at": 1797616125000,
-   "outlets": [
-    "Euronews",
-    "الشرق",
-    "بوابة الأهرام",
-    "يورونيوز عربي"
-   ],
-   "title": "مجلس الأمن يتبنّى بأغلبية 13 صوتًا مشروع قرار فرنسي ينظّم انسحاب اليونيفيل من لبنان"
   },
   {
    "first_at": 1797535803000,
@@ -14654,6 +14719,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797592063000,
+   "id": "s9cf7b305a5",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797592063000,
+     "id": "a361885bedd82",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/sport/liveblog/2026/12/18/%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d9%84%d8%b9%d9%8a%d9%86-%d8%b6%d8%af-%d8%a7%d9%84%d8%b3%d8%af?traffic_source=rss"
+    },
+    {
+     "at": 1797619680000,
+     "id": "a4c55fa3bdaae",
+     "outlet": "FilGoal",
+     "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxPLTc5eTRBOHhkbi1ObVR1b2pJZFVMN3F6OVpxRnBmX0tnZkFEc3ZWdDBYX3gzaE43bktMSHpRM1lHNDdSLXMzdHQzNm9yTThKRkRiTUtlR3kyRlR4Y3d4SmxSUUF0WG5LOTFvVmVJU0RDaDlQY1FwcElWREt6ZnN3Q2N1QjRWMmI2LUptaXR4T3NyTFhRMmFCYVVCVFNRZXFBM1kzdEVHMHpKdTZqRDZkMHEybE5jbXYtWmRicnNtdnQwbWRCaEg3bHFkemFQRnZDY0NmWFdCcW1KemRWSFB6YVBRdlROZzV0a0NhSEpSai1HN04wR0Z6UVFNazd6MUtGSVdYeVdhd1BYcmlRNUJIY2ZwVEhzM1Rsa2JiNFlCemtDVXE0WEgtRnhPaW9vd2I5aFliajNjLW1sbmZYbjZMcGRzMDF6UWFybWVGa211MW1SNmtwV09pcXB1d0x3dTdkTXBiMjhtRWZUYWRaZzVia0k0VU05NFRfTTRPSVotdlNfQUVCM0pwT3VsX0NHRldhY1BOQWpZbHYwTndqM1hCQ2xBZHc3TnlCVkZkWDlySGRyOXVLVUpVSHNlVjZGWVlMUE1JN2E5VU83aDl3NHVFbVFicTVkbVZneEkxanY1c0ZhMjJfZ1VPNlhFdFYzTkEtdWNfMEo4MjRNNUI1bWVMQ2xGc2Nhem1NdEhLdk9BT1p6RkQ5N080VEo4N1F3WjRF0gGmBEFVX3lxTE1vV09FbjhfaVY2amJmT2RlaDNNeDR3TWwxczBHdWMtd214V0g0Vmt3UHQ5Q2hOQjFuY0pQWG1ZWmItM2pzdlpYYnFMQ0sxT1lXckNieXlkYTB3OXdZYVo2RXJwUzlfV0FaNS0wdTQ5S1ZrQzVmbDh1cjdKc3p1WXVEaDhnWXlQSGJDLTdiNmF4M2ZiM0E5cl9mUEVqcnBuT2QzTy0taFJNYnNoeDJndVZwc1o0M3RTbnpueDB4MVhQTnpKVGY3a19oRGRTX0hadHY1ZlVjd1YzaXhPQm9oUnpkOU56X2JvVFdnTENCaE42Qk4tT01QT3ZnNHFkTUd4cXZhY3FFLWhLY0NkRGJGM1MyUlpka1p1RmJaTEJZcGpadGtiVC1YSFo4XzRTeFB0alVhamdzaFRCenJnemZUWWl6TDVoc2RfOTZZQkZfa18wZHc4WkpBa0tRV2lWRUo0LVNkbFdfX2JLOThQMUNjdzNnbnhyQUhoQWstN2tJc3JNVjJwTDZ1bVQtWjd6cjFmOGxvNTNUSTRvbi1oMThDdThobjJDVEJvT2FNMlRZTjRWNE9aNmtsTDFGZXhtQkptWk02ampEdzE4SWhKWEFwUjRzQVU0NmRlZlZLUG51eWZLckZRZGxZY3FwRnZuMHQyakRpZkt5TWFiNUZrNmV0U3dKZmNTUWJNMmxYMUhIMXEwSDlEVlZLTjJxTjJtR2J0eU9QU2dLcHc?oc=5"
+    },
+    {
+     "at": 1797624769000,
+     "id": "a3f291eae46ea",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5354307"
+    }
+   ],
+   "last_at": 1797624769000,
+   "outlets": [
+    "FilGoal",
+    "الجزيرة نت",
+    "الشرق الأوسط"
+   ],
+   "title": "مباشر.. مباراة العين ضد السد في نهائي درع السوبر القطري الإماراتي.. لحظة بلحظة"
+  },
+  {
    "first_at": 1797610437000,
    "id": "s13db21d85f",
    "independent_outlets": 3,
@@ -14716,44 +14813,6 @@
     "سكاي نيوز عربية"
    ],
    "title": "اقتصاد إيران ينكمش بـ 10.8% في 6 أشهر"
-  },
-  {
-   "first_at": 1797561153000,
-   "id": "s5577682b6d",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797561153000,
-     "id": "a172904505f60",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPVk5PdWZTeVRxYXYyMmYzd1FEdkFlS1dfbjJwSlAzTzBHandJVlZCVVRYdUduLUtqT3pET0Z0dmtobzM4Zkd3SndjYzlFLXVSQWppUkIyakZWbTBUdmFIR2RJd2t3SV9MWGFWVi1nclZ4QmpWWmp0YVYtMFFJcnNnR2sxa19YQThuWHhISTBhd2NaV3ZSOWZuUHRmdmdMYzBsOGFyRnRoT0d6M0FTQ05WMGFTbXkyRjVLaW1RNG5qaVQ2U1pSVzhGZ2ZhTktQd1ItcWRpNzVZODJCWTR5UXBhXy0yNVhmWVBYX3pjZkxnMHotNGh3SnBORTdlckJVYkNSdENCS2oxOUswbkVFQVd5X2oxaF8wS1BiZTRQeDZFMnRsQ3hVVWpnSnMwejZJVWN2NnpubHZEaHFRMEJHRFJ0SDNlQVg3dFpHQjBYUDAydDhPTnJNQk5aLXRXTDJtbndqTHFjYzZUdjVucldjMDdFS1BvLTJsMTF3RmJuMVJHVEJnS05Db0UyQWExelZHTnpLemhVWldEUGRHVmw5UXc4bFRLVHFKQ1FZS2JBbEJlN1BQZ2dpUktRR1hLLWp6T1R0aXVLMVpjT2FQQQ?oc=5"
-    },
-    {
-     "at": 1797572649000,
-     "id": "ab605ecb66ea7",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNWkVEX3RNOWRTaGw1R2FUenBQQmdmdjNjd2QwLVdXMERoMllfWE1XM3BKZDRRc1JfSXZNRUk3TWJDY2NtQWVxYklyamo0YTdjUnNxdEI2UHoyYkFoTHgtTTJQd2E3UEpFQ21LR1NzLXBZb1pteWF6dVUzaU51cnhKNjR1MkRaekJTQnlaSlJXdzRjZHppbVRfRkZ3U1RyS19IU1MwNFlnT2tDaXJ6ZmNsZDNWZmxwcTJJWE9hTHo0N2RuUHBnVjNrTXpvVkROOEhTWGNzN3ZPdURpbVFJNlgtandsalpPbm9WWXJRX3R3OE1GazNzeGZtclVYR0pqSjRrZHBtNEhyMXpZZGtBTTBzemxrMExJWFd1MU9RckJ4YW9XY1lJVTduc0czcm1IdUE5U2ZfckJnazZFRUhCSDh5cW90czhTdUJFMjA0SVkxTWJoN0pfZ2o5ZkZ6SFEzRm1hbUgydmpSN1JQRVoxdXBOS1F4eGZ1WUJwYjdZWXJZcEhQbVpiNHBrU3dVTGFtSEFSa0F1MDF4M2hUNmx0bm1aOWZFWXcxclFDcmw1TmVleW92Tk5CV1Bkdk4wa0hqanlheTRJSHZKTUNpcW9iMFgwTmwtUE02bV9zWHZPV1VSRU5kRkpudnI0WA?oc=5"
-    },
-    {
-     "at": 1797605675000,
-     "id": "r94b6b2a86a63",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xUUxRYVdjazZ0bmVSQ3JHT0RrcHVQcWl3Unp0WUhsc1lVRlhZVzFZM3kzWVBicnBELThoNVpEd1RHVTk0YW9rdmJHZklqWE55VW1OVnkwa3hkOEd4?oc=5"
-    },
-    {
-     "at": 1797615496000,
-     "id": "r7a73c5bfdd0c",
-     "outlet": "بوابة أخبار اليوم الإلكترونية",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNYjRTaHRNY0pXSEF5RjA4TkFVWklzNlBSME9IRUU5YXVCbjVCeTdkWDR5VTJZaVFMWjlnbkR1SlBHcE9nd0VfTkdhbWpuTmxoU3FBdjU2dTBfeDJ2NEJMQThrRnVwYjlwSGZRUUFPd0xxOFlaS2lvN2NtNnlKbmFVOXZHSFB3OW9uN3owQXJrZGxjVmYtdzFhTjhaM1JLTDNqSGhKQmxqZUsxa3ptR2JGdzRyNHM4T0hBSEVqdVFLOFB2OXdieVhGZE5xY3FMdnVmSElrc0N0MFlCMndZVDJSVUo0Q190Q0ZiTnhRX0ctcVhFS2ZrUWR3TjdQNWxyS2gyams0S19SSVpGeGZnUmdBdlM1WjZNOFA2Y3U1TDVwZFM2aGNmRVJqeXhTMWtwcmZCUGxXNGN4TkRoRlIzZVE5RDJxTXhrcUhTU1RlWlYwN1N0d3ZEdlFnWkxuMVNhV1ZUYnowZU1OUks4MGxmMUN5dQ?oc=5"
-    }
-   ],
-   "last_at": 1797615496000,
-   "outlets": [
-    "الوطن",
-    "بوابة أخبار اليوم الإلكترونية",
-    "مبتدا"
-   ],
-   "title": "سعر الدولار اليوم 18 ديسمبر 2026... اعرف بقى بكام الآن في البنوك"
   },
   {
    "first_at": 1797537180000,
@@ -23630,38 +23689,6 @@
     "يلاكورة"
    ],
    "title": "لمواجهة أسكو دي كارا.. الدماطي رئيسا لبعثة الأهلي في توجو"
-  },
-  {
-   "first_at": 1796357517000,
-   "id": "s7ac1f28805",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796357517000,
-     "id": "a70962eac8c3e",
-     "outlet": "فرانس 24",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261204-%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D8%A7-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D8%AF%D9%85%D9%88%D9%86%D8%AF%D9%88-%D8%BA%D9%88%D9%86%D8%B2%D8%A7%D9%84%D9%8A%D8%B3-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%89-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B7%D8%A7%D8%AD%D8%A9-%D9%85%D8%A7%D8%AF%D9%88%D8%B1%D9%88-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9"
-    },
-    {
-     "at": 1796359925000,
-     "id": "a11499c32d14f",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHprVjFRMnZNTEJQcHl4NzhQQ2dROVhmWmpWZkc2dFVFVmduR05XMFRuX210MjNLck1YY2dXNjZGZXBWZFZBQlZhWHB3akRORFZLMkpkdmprcXprbXVPbGMwSk9hLUNKYTBUd3dvYlBwTHUwV0ZwR2FHM19GLWNWMEFPMGhqYUdlNzZra3NoTFNUb29xc2s2a2lDaUI3YmZWZ25Vb2NZUQ?oc=5"
-    },
-    {
-     "at": 1796379670000,
-     "id": "a337916159fa5",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile"
-    }
-   ],
-   "last_at": 1796379670000,
-   "outlets": [
-    "بوابة الشروق",
-    "فرانس 24",
-    "يورونيوز عربي"
-   ],
-   "title": "فنزويلا: إدموندو غونزاليس يعود من المنفى بعد عامين ويؤكد أحقيته بالرئاسة"
   }
  ]
 }
