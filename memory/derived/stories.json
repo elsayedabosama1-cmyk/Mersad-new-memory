@@ -1,5 +1,5 @@
 {
- "items_considered": 23376,
+ "items_considered": 23414,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -14815,6 +14815,38 @@
    "title": "التحالف: مقذوف حوثي يصيب محطة توليد الكهرباء في جازان"
   },
   {
+   "first_at": 1797616954000,
+   "id": "s1b371dbd22",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797616954000,
+     "id": "ac31707d8b75d",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5354284"
+    },
+    {
+     "at": 1797620568000,
+     "id": "raaba54632360",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/18/hormuz-shipping-iran-oil-attacks"
+    },
+    {
+     "at": 1797622302000,
+     "id": "a41624c1efc8f",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/news/2026/12/19/200-%d9%87%d8%ac%d9%88%d9%85-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d9%81%d8%aa-%d8%b3%d9%81%d9%86%d8%a7-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2-%d9%85%d9%86%d8%b0?traffic_source=rss"
+    }
+   ],
+   "last_at": 1797622302000,
+   "outlets": [
+    "الجزيرة نت",
+    "الشرق الأوسط",
+    "يورونيوز عربي"
+   ],
+   "title": "200 هجوم على الأقل على السفن في هرمز منذ بدء الحرب"
+  },
+  {
    "first_at": 1797615718000,
    "id": "s18abe5dfbe",
    "independent_outlets": 3,
@@ -23651,38 +23683,6 @@
     "شبكة تواصل الإخبارية"
    ],
    "title": "أسعار الخضار والفاكهة في أسواق الإسكندرية اليوم الجمعة 4 ديسمبر 2026"
-  },
-  {
-   "first_at": 1796331600000,
-   "id": "sad6be49bd4",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796331600000,
-     "id": "a41e0f7c0dc87",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOTmROazBfUkNNMmhUODVRTnNYNWZQa1hPMUFLV0E5aWhCSDhuSXRkWmRyb1BETkFFZHU4UmRpMk13amo5a1ZZUWQxczFYVHdTVnBLNmxHS0NLS05qM2dialN1RENxa1dWQ0c5ZFFyMEFOQXJ3WllJNGMta1BlOVRGYldkUWw2X0xKYl9UcVVLZEt1bkF6aEEwanBHaWJJOHVUeWtvdmdOZ2stTWR2YkRTTTN0endJLXhaSkZEVm9qSjJmMUVaQXhLUnJaVWVOTHRfR2Nhd0lsN3o0djgwWnhYX0Q0ZzNRRzBfVWtLX0RVYkV4UWYwRTBDNDNIZXpVQ2dpaW1kclhlektrdEVvZ0ZSZHFhbFZIVEx2N0ZZcG56VGJCdHQ0eVVVUXlzZUhwUGlCTUVkUlZQU3IyVDdrTmtsa3BUTjdWTmh3WkxLQ3A4cVdtMFUySHRKcDkyZ3dRaFFXclBOOFhBR0ZiR0xBYWhBQmRJRzdtNUt5aUVUMm15N2VtME4yTVA0UTlvbHQ2anVDMXRmWEtTTUh3dVg2dlQ3NFJ6OXNoRDVWWWx5T2hybjk1MkdrUnVKbXhCcF9IYlNkOUstR3N5Umc3LTJaVktrcjB5SzlIRzdlQmlmQVZn0gHYA0FVX3lxTE5QQk0wdG92MkdsOVMwakx0V0RTNERJbUtnRlNqaGVUdGlKTUpfYXlUb1g4LWxUWmtwSFhZMUpuTWphV21oLWkwcFV5cmZKY0Z4QVpiY0ZhbWNoX1M5aUhPZEJ0aHoyZ1R0SWh3Z0JLM1NsUXFWWHlXNmhRYmlNTmgzWlRtU3RPcENVamtaN3hYeEw1SEdFWXAweXluZTJSSFBiTFBkbldoOEtrYVg0RjFwbXFyVUk4d0h4dWNwd0xNM3R0SEFuWkRDN2pKTFh6Rm90TTlZRko2UENqUlBnMEQ4YUZwdVRyRHNIN0NYMzVsYnJOb251NER2RGxsVDJZOXJLdUh0bFJVSG03eUZHNkdZamt1MFRjMWU5bGYtWmdHVDNSbUx4MWpENVBwbk1WX0FOb1ZQNU8wSHN0ZGlqanV1OTh1TEdublQ2RnJCOXBMaTlRN0dMekZ3N3lNNmpWSUxTclRwcWloNDRTM2doNXUwZW5RaDZoZEg0clZkS0hTbmJwNmNUdlhtZXVJdFRvZ2pib242WEJycHdQakw5eFVZcGEzeV8xMWJjVUc1UUxEUFZCS1hCWktkVXB1dGo3ZzdFRTI5dDZ6eXdseC1jNTJwUEhJX3lnQnQ?oc=5"
-    },
-    {
-     "at": 1796335620000,
-     "id": "a35c321bf4e65",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VcTJzSUJwR2JjX2djdnVhV1ZhMjNZSHlDaWs3MHpJOWlNQS13Tm03S2tCWnNCblJFcTMxSTdjNUJxVGZDVzUyQ1lvZUFpaDZUTnRWY3Bn?oc=5"
-    },
-    {
-     "at": 1796386020000,
-     "id": "a2c49281502ad",
-     "outlet": "Masrawy",
-     "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOQnpldW9DTmJMbThNVnQ5SDJPWlM1LXJaN3BFbWRHZ1ZldGVaMkM0NnFnTEdxOVZUOEF2eGpDZ0w1b0VySGdzRkczbExMRHVxbWgyYlhNNENaTkVFbHZmcGU4aEc2TThVOWJIRlN6R0pfOGMwbDNQaGhUMUlmT1JIakk0N2wzN05sOXV4TzlJa3pzX0JfTFNjaGRUMjFkRkE5ekJvSzZXWEhjR2ZfYzFzSmljSnh5bVE0SDNBTmdTMXF1anl3bXdFSDM2eVN4SkI5T05VRWJBV3lVM3luemFaOVQ0dktNMDZqd2NTNW95bmU5anhSX0NfMTlJY1c2dlQ1ZEFIWVN5TVJGNzJOVEdtUGh0WURFNnJGVXlwVjhNbFh0QkJyMjJnSXhJaE02U1JKeFBNdWZaLW5Cd2pZLVp4RkxhTFMzZFlRa0xRY3FWNUt3dTRMTTlxMFZHTW9wTThabU1kNVcwaDNKTE1tQlJJSWNoVkl0OFFfUjJReVozSzJOWm9EcmgyZVh3NExDR3loSWJrZ2ppT1Zybm1vSDIwQTBHZFpUNlNadjFoS3hQd0ppaWxmY3lEdTFYVFMwNkp0d0ZiMmJLaVJpbXlFb05tMl9MMHBIUl9sMDFUOUdia2dndHlCR3BDVC16NGQxN0E2eGtaSFBmaFVtSHNERmozUXk5R2tGd9IBiwRBVV95cUxPQVZpa0xWZURsd2tlQ0Nsc2pXTVU0VE12R2VKWXZHeVFJcS1feHI1Q3dyNXZoRmZsZHNramluQXVHMGl1SUIxVHNtaDIyeXZ6UUdRTkVTZzJrRTgyRUtnV0xjZVcyZE1oYWtpVWZqRTRNV05jdWRabjVUUVJycmpfOHVOUmdjV3hXNnlxN09CeDZUVGlTTkpUdGh5andRaEg0d09BVmRWcEkxUkczbnZVWTFLYkVSRzhickMwZzRDMzZGU0l5S3g0elZZbWMzQm02NExuaDNULW9pVVJ4Y1VuSnd5b0VEQXRocjNVZnJLVnluTTJMeXFPQ3NXd0xPcC1zaXloc2dkR05DdzBzRXh1VEpXdFRUQU9USHYtTWRyRXlMdWNFVWp4RHVlSWRSMmhPOFk4TVRnSk1NbjR4QzQtb2pxeGE2LVNPbUptb3FUT0Ita3ZGRGFPbWF6S0lhU3pJcU1CekdVQndiVDQ3cFZfMjRFRm5mVzBGNUNmWVF3ZlhoXzgtbk42Z3hIVHRITThhZGpfeUg5UTVJaGdsVHAxb0s1TWMwT3d2Z3dNUy1ydm93ZGZINFFmT3BreUNGbE1TcFM0MHRueVVSQzhUM1cteE51VUk1azdYbFRBU1J5RElTTXktWWtHWWF0S3BTbVRjQ2NqRl80MXRLaEFIeVFvMndpQ3I3bHRua1hz?oc=5"
-    }
-   ],
-   "last_at": 1796386020000,
-   "outlets": [
-    "Masrawy",
-    "اليوم السابع",
-    "بوابة الأهرام"
-   ],
-   "title": "حميد الشاعري يشارك تووليت حفله مع الموسيقار ناير ناجي في قصر محمد علي باشا"
   }
  ]
 }
