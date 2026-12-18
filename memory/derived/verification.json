@@ -1,5 +1,5 @@
 {
- "flagged": 2,
+ "flagged": 3,
  "schema": 1,
  "stories": [
   {
@@ -1108,6 +1108,15 @@
    "label": "عدة جهات مستقلة (3 أو أكثر)",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
+   "story_id": "sd6f321a638",
+   "title": "الزيدي في جرف الصخر بعد انسحاب «الكتائب»"
+  },
+  {
+   "denial_mentioned_in": [],
+   "independent_outlets": 4,
+   "label": "عدة جهات مستقلة (3 أو أكثر)",
+   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
+   "number_conflicts": [],
    "story_id": "s234d51f901",
    "title": "محافظ الدقهلية يتابع انتظام سير العمل بمخبز المحافظة الكبير ومنافذ بيع الخبز المدعم بكافة المراكز"
   },
@@ -2084,13 +2093,15 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
-   "denial_mentioned_in": [],
+   "denial_mentioned_in": [
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhbDAyNnBzclh3WnEyc2JOTVd4Z000bEZWMGo5NGVTc1JPS0E3Q3pwT3BEUnJpUWxZd2MwdWtZYjRyTjB5?oc=5"
+   ],
    "independent_outlets": 3,
    "label": "عدة جهات مستقلة (3 أو أكثر)",
    "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
    "number_conflicts": [],
-   "story_id": "sd6f321a638",
-   "title": "الزيدي في جرف الصخر بعد انسحاب «الكتائب»"
+   "story_id": "sbc4ec584e2",
+   "title": "الإسكندرية تكشف حقيقة الهبوط الأرضي بنزلة كوبري بشاير الخير"
   },
   {
    "denial_mentioned_in": [],
@@ -4529,15 +4540,6 @@
    "number_conflicts": [],
    "story_id": "s7f9eff9dd4",
    "title": "الدولار يسجل أعلى مستوى في 21 شهراً بدعم توقعات رفع الفائدة الأميركية"
-  },
-  {
-   "denial_mentioned_in": [],
-   "independent_outlets": 3,
-   "label": "عدة جهات مستقلة (3 أو أكثر)",
-   "note": "عدد الجهات يعني كام جهة نشرت. لا يعني صحة الخبر.",
-   "number_conflicts": [],
-   "story_id": "sd06ba9e69c",
-   "title": "البنك المركزي المصري اليوم"
   }
  ]
 }

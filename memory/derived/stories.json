@@ -1,5 +1,5 @@
 {
- "items_considered": 22584,
+ "items_considered": 22646,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -1995,9 +1995,21 @@
      "id": "acf6bc590d53c",
      "outlet": "بوابة روز اليوسف",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xSkRucGFrb2ltZ3RCU2tfZGIwSll1WHIwMlg5Mm4wYmtsMzVpZjFsaEZKb1pZSTNmdk9laVNQRktZeHZKS1dQcGdwRW9hQQ?oc=5"
+    },
+    {
+     "at": 1797606960000,
+     "id": "r94bd72e151ca",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pbHZPWEZiRmpsVFltck8xdkhzeGNtRGdZUlNtUUVFUHJHU1VhQWpSZk5Gc3dpd0FiSEU5eUwzaElnb3M3RkUyNFRSNmFuX1ZHTzB1UGcwQ3lxMlVjWGJr?oc=5"
+    },
+    {
+     "at": 1797607680000,
+     "id": "aca52557eb1af",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByWklfQjR1UzFWMVBTZWtDSmZ1c2Y4SllIS3l6NkF1eDBxTmN3REc1bjVub3hZRG9rbm13NkFfbFlCc3E4Y19hX3oxWVlJOHQ5U0xDTDNuTTR2MmoyQ1JZ?oc=5"
     }
    ],
-   "last_at": 1797600397000,
+   "last_at": 1797607680000,
    "outlets": [
     "CNN الاقتصادية",
     "https://www.elzmannews.com/",
@@ -2299,9 +2311,15 @@
      "id": "adab2c86f79f7",
      "outlet": "جريدة المال",
      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQR0hTaTFUeWQ1emVTeHRXT2oxUnBHZ0FqSlpJSV9wT1M1NENFOEc5R1BTVl9MZ01FUmVPX0Vhc1psOEdraHE2dkVLaGNEdjlKOUViRTlXVzBvaXFiU2ZaUzM3WDBfMnVQZzFqNDMwY1NzTDhSQ2xjNVBrMUtUdUM4bGpCY0hncnpQeDl5dktSM2o3a1ljMzV4M3p1aWJDcFRXYWg2WEYzS2NVVGFUeUpBYndNLUtCeHpYN3czajhrdXpuQ0luYUdTQWRJaExkOHdXdEFNMmRJTGlHLTMxR2VDN3VzTnVLYWtFTzU5bGpPZkI3bTNMa3I2M0loRC1XbG80WEJETXhHMXBVNXVndnpUaFYwX09oWEV1bENLazFZNE9feFpWS0NQLTBwUnVCNV9ielFFWFhFM29RbWVVOGtXYlhURU95R09IU0wtOHQxZW9mQ1ktczdmOV8wS2NDZw?oc=5"
+    },
+    {
+     "at": 1797606064000,
+     "id": "ae2b6ee83258e",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQVnYyNEQ4ZGYzMW1IQkUzZXdCWm9mdm5KTGppZ1dXVGNibGsxU2V6dm9pcDkzNWJXdnZ1Z2JiSkZZRzIwQ2lZZUIwXzc5MUxnMWl1VjNUZGVBcHduMGRBT3VDc1dCdzhYa0pveERNeHN4Qlo3ejNhRVJlWFI2Y2g3TzdDcTJqTWY2Z014bEw5X1o0YWZsaDdVLUg2b2F6Szhrb2d2VlZyUEd5TFdVS0FEMkY1WXkzNW5CUElJci1jTDNWbFRqWDhBVVBpSEZvdGF4YlBBT3ZQaUItY1NLdVl4RGQ0ajl3VUhDVEVkUDlUTzhFYWw2MUVJc0RmR2NRQjk0RDNuMVdlcEtuWHJWNFdVTENENF9Kbk5QNDRzUjNXRk83aE4xcjVHa29Cb0dURC1uSmZ3?oc=5"
     }
    ],
-   "last_at": 1797602407000,
+   "last_at": 1797606064000,
    "outlets": [
     "Howl.Link",
     "https://www.elzmannews.com/",
@@ -9349,6 +9367,45 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797569162000,
+   "id": "sd6f321a638",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797569162000,
+     "id": "a2cac0595b1c7",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5354027"
+    },
+    {
+     "at": 1797591046000,
+     "id": "afc50ab291c8d",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/middle-east/1912182-%D8%A7%D9%83%D8%AA%D9%85%D8%A7%D9%84-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1"
+    },
+    {
+     "at": 1797593387000,
+     "id": "a6f64a004919e",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/news/2026/12/18/%d9%85%d9%86-%d8%a7%d9%86%d8%b3%d8%ad%d8%a7%d8%a8-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a6%d8%a8-%d8%a5%d9%84%d9%89-%d8%af%d8%ae%d9%88%d9%84-%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a?traffic_source=rss"
+    },
+    {
+     "at": 1797603767000,
+     "id": "r1feed9c66144",
+     "outlet": "سكاي نيوز عربية (يوتيوب)",
+     "url": "https://www.youtube.com/watch?v=20fE-H62nVM"
+    }
+   ],
+   "last_at": 1797603767000,
+   "outlets": [
+    "الجزيرة نت",
+    "الشرق الأوسط",
+    "سكاي نيوز عربية",
+    "سكاي نيوز عربية (يوتيوب)"
+   ],
+   "title": "الزيدي في جرف الصخر بعد انسحاب «الكتائب»"
+  },
+  {
    "first_at": 1797583781000,
    "id": "s234d51f901",
    "independent_outlets": 4,
@@ -14128,36 +14185,36 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
-   "first_at": 1797569162000,
-   "id": "sd6f321a638",
+   "first_at": 1797605400000,
+   "id": "sbc4ec584e2",
    "independent_outlets": 3,
    "items": [
     {
-     "at": 1797569162000,
-     "id": "a2cac0595b1c7",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5354027"
+     "at": 1797605400000,
+     "id": "a4267d5dc8b49",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YnRhVUNCWEd5VHdOcG5UYnNNRHI0NjFINHFHZXZkMnNuUDN3QzBFZlNxbGRIZVdDblJJd0k5aGdBSzRfZm0weU5TdlpQVHdxVEZERmNqT0hRekRKQkxN?oc=5"
     },
     {
-     "at": 1797591046000,
-     "id": "afc50ab291c8d",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/middle-east/1912182-%D8%A7%D9%83%D8%AA%D9%85%D8%A7%D9%84-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1"
+     "at": 1797605821000,
+     "id": "a21ef33ea8f19",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhbDAyNnBzclh3WnEyc2JOTVd4Z000bEZWMGo5NGVTc1JPS0E3Q3pwT3BEUnJpUWxZd2MwdWtZYjRyTjB5?oc=5"
     },
     {
-     "at": 1797603767000,
-     "id": "r1feed9c66144",
-     "outlet": "سكاي نيوز عربية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=20fE-H62nVM"
+     "at": 1797605832000,
+     "id": "r7a94c91a28cd",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQRUM5aVZKMVVKanhfRFBpckpxUUZ5ckprLU5tTGx3ZzViM2VXcGxkQjhZU1BOZUdJTUs1UGVhMU90VG9rbk9zZS1rQkc0ZURyYm91Y1Y1YmRMeklTYkliUXEtVXN2UjFhUjdpZGVCYzloRkt0ZWtOclZGai1KM25qWXkwVWl1NV8yUkdRckpPTklDbXprbS1qd2V5ZEJ6eEhZTlVGLVZtUFJrcU5kSTYwZHlvcDRkMmhHeVpIaUV2SVY3bHR2enk3YWdGamtCVmRiUnBWVmk2N3o0OUpHOG4tYWdrZEJLREtWUENCaHdTQlJrdWJWS2NWZ25hNWkxbXZBZFN3ZFp5cEVDUVRNTldOd29fUnNFQmozZHZoUlpYQW1FMndBX3RaM3gxcERsdXBlX2x5UjlBV1J5cDRXdlpJVzFyMlFSd3RDZndSU005eVZfekl6MVd1QnJDUDFya1N6ajZwcFE5MjVxV0toTEs1Tk5yU3NtYVk3ZDN6VGNBUngtUHl5NUE?oc=5"
     }
    ],
-   "last_at": 1797603767000,
+   "last_at": 1797605832000,
    "outlets": [
-    "الشرق الأوسط",
-    "سكاي نيوز عربية",
-    "سكاي نيوز عربية (يوتيوب)"
+    "المصري اليوم",
+    "جريدة الدستور",
+    "جريدة المال"
    ],
-   "title": "الزيدي في جرف الصخر بعد انسحاب «الكتائب»"
+   "title": "الإسكندرية تكشف حقيقة الهبوط الأرضي بنزلة كوبري بشاير الخير"
   },
   {
    "first_at": 1797570000000,
@@ -23356,38 +23413,6 @@
     "العربية"
    ],
    "title": "الدولار يسجل أعلى مستوى في 21 شهراً بدعم توقعات رفع الفائدة الأميركية"
-  },
-  {
-   "first_at": 1796334196000,
-   "id": "sd06ba9e69c",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796334196000,
-     "id": "a2e38b49e4fb1",
-     "outlet": "يلا بيزنس",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNWJuSmxTcGRQUXRFWjJ2Z0ZBMmc3X3UzeGVfWGJ6ZlEzek9tTXlERTVDNkhrdnhERHBsUnBMd1BtUFJrUzlnYXdMSEctbTB4MUNqY3RESFIxTVdNOV9XN1BxN2loQ09RSGh1ZGcyZ2E3Y1N2eHNCLVU4TXdBRlF6Ny1QNDlqaGc2QWY4VkNTazZyQ05ZTVhQS2pnQXdiRm5yYkpkYmNqbGJsdnE1TEgzaHZZaEJzN0NmMFNJS2F4bUdYaDRMN3hkRUw0eGRJcW1WbVBzWFFQSENRaGJHcEN5bkVYaG5hZktFQ0ZqNG5RdHZRb3pBNElRbGdraWZMN1daUjhfN2RkZ3pNbUY5?oc=5"
-    },
-    {
-     "at": 1796357851000,
-     "id": "a918443a7ae89",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHQ01xQk5MdXZoc2drQUpjNHdwYXlwUk5nV3Ixel80a0g0dElPRGRnbFFtdzlVeThwQUkybG5NUmNuR2tfLVQyVlpfSjZKTVh3dU9r?oc=5"
-    },
-    {
-     "at": 1796367600000,
-     "id": "a5efae333ce65",
-     "outlet": "جريدة المال",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSmtiX0tYZHBETXF1UXVETXJvbjlKYUh2YTFmMlNCay16TUM3ZXdhTUFPTjVnZzJzSllKRW1PT3VfYkZEQnVNYXZBeGdmMGlwN3I5dUhOSFh2ZWotMjYyUFg0eTd4TWhteGJoX2pKY1NERHlGQlRiSlN5ajZ3RWVXdzRybjZHWTNNOWZNejkwUW1XSFFweXl3ams0bUFBeG9WMUowNG16dlp1V1BjYllwSmhKYkFYNE9vazg2eVRQT1N4UVR1d2JqZkZUc093Z3ZJMEl0M2p0dUR5akJMV1ltdDFnTG4zZzU5VV9qQTVzZXRPN2JaQVZjc3JBTHp5S1RWR3hGXzlhb2d3RjJSYzZB?oc=5"
-    }
-   ],
-   "last_at": 1796367600000,
-   "outlets": [
-    "جريدة المال",
-    "شبكة تواصل الإخبارية",
-    "يلا بيزنس"
-   ],
-   "title": "البنك المركزي المصري اليوم"
   }
  ]
 }
