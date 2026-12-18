@@ -1,5 +1,5 @@
 {
- "items_considered": 21181,
+ "items_considered": 21213,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -3344,6 +3344,12 @@
     {
      "at": 1797537480000,
      "id": "ad912be681606",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVW5CeVg5azE4X2RCRmNGU0pQOU0tWWJDdWNvZW1WdDdFbzFieDNKOHJnOVZadUVmdE5Ha1NVM1pycWt5UlJzR0wxOVhudUtaSVVQZWlR?oc=5"
+    },
+    {
+     "at": 1797537480000,
+     "id": "rd912be681606",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVW5CeVg5azE4X2RCRmNGU0pQOU0tWWJDdWNvZW1WdDdFbzFieDNKOHJnOVZadUVmdE5Ha1NVM1pycWt5UlJzR0wxOVhudUtaSVVQZWlR?oc=5"
     },
