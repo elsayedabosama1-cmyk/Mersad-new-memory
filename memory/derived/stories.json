@@ -1,5 +1,5 @@
 {
- "items_considered": 22072,
+ "items_considered": 22139,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2534,6 +2534,12 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tQzhnNHl6N0h3UUtyaEdFYVdRc1V3WXdZRkdhNlJ3Y3J1TnZGMGxxVElaN2tnMjIwZUNoRlBUcVBaOTVTQTVHZjcxdU5tQllJdWZadjRtRFA4ZmV1SjhV?oc=5"
     },
     {
+     "at": 1797554760000,
+     "id": "ae18c9a23ad1b",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tQzhnNHl6N0h3UUtyaEdFYVdRc1V3WXdZRkdhNlJ3Y3J1TnZGMGxxVElaN2tnMjIwZUNoRlBUcVBaOTVTQTVHZjcxdU5tQllJdWZadjRtRFA4ZmV1SjhV?oc=5"
+    },
+    {
      "at": 1797559200000,
      "id": "r5f10c9a01bd6",
      "outlet": "اليوم السابع",
@@ -2604,9 +2610,15 @@
      "id": "r23136144c208",
      "outlet": "أهل مصر",
      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQaWQxN2FiUFVDTGM2SXlqMlFfVkNxUDZKc0JOekw4TWZxZFNlSnUyUFlzdWNYTENoTUpPZkdidFZYZ3VaS3hMVHNVcFV2VElNd3gtcXltRmFtdTRweEVSVHRaQnR3a2cyWHdIS3BTNXp1TW9OMkJrTGMwWGQxTjBNNjdQZDg3STZVNy15MV9aNFlwa1JRMVZfOTktNHBNUWRKY3lTMWlvTks4d0NEOTdhNHE0Y3dET2dLYzlLOFQtbFVRVk1iVFAyNHNOT1pfeW9teloyUFNZbm9YeERwNDNuVUk0aDdHbTlRbHZXa1VBNnBaWVluclRvbUY1WUU0SjVWRW5nYlIzWTV6SG95VGl4QTB3NDM5Yy1oSTBodmsycGpsYWV1LWdUd0ZRTkRubVBRc29FbG5XTmRYWGxhX19NQURjOUdsRWhmVnhLWUdST3Q2SHc3NnlOVEFNcEExY2psamR5VE9jcVF2cXMxajJiY2NxUTNsRUhmYUZMOUh5ZEtZeEtzMXM0ZExyUEFQVTd4eWRqTGJ2Z1dyX2Fn?oc=5"
+    },
+    {
+     "at": 1797592395000,
+     "id": "a6bcc2dfd33fe",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOFY1bXVHOWxlTk1iMFhnYTZTcXRxeWlWLUNTMnpqOWVOb2ItZ3dZUGNUQ2xRR2dBZjRDWTl3Mkpfc0g2Ml9EM01iZjZXYXRKajByb2k4WTNsY09ZVGoxQjZjMGtSWjhfcDd5bEEwTUp5Mi1ua0t0MUpVUkY2UXVJSDBZcjVHU1R0UzVzbjlHLVhXM1c5ajVoYlVoSFVFNGlRV0ZFVzdrWTV1cEpRdmxmTGlIZGlhVHBkTW1qeG1qRFk2YmMtT3FvS1hqZmlOOFpTNl81ckRGVGhoLTV2dlNtcmhTLXdERGtpaG9fT1BMNjJHUm5wa05CQmN4S3ZsQ1dUNUJybGREUV9aWnhEY1ZHTA?oc=5"
     }
    ],
-   "last_at": 1797587066000,
+   "last_at": 1797592395000,
    "outlets": [
     "Howl.Link",
     "https://www.elzmannews.com/",
@@ -3540,6 +3552,78 @@
     "شبكة تواصل الإخبارية"
    ],
    "title": "«كانوا على متن سفينة غرقت قبالة السواحل الكوبية».. «الخارجية» تُعيد 11 بحارًا مصريًا إلى أرض الوطن"
+  },
+  {
+   "first_at": 1797569104000,
+   "id": "sac787849a2",
+   "independent_outlets": 7,
+   "items": [
+    {
+     "at": 1797569104000,
+     "id": "a7797d3db398c",
+     "outlet": "بوابة أخبار اليوم الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPNk9oekZ1QkdYLTJlaGNIRGpqR19mb09KeExmdHVRQWFBWWZpMGJJNGcwNmRxQzFtRldmLVpHQTdoY3g0cjFHdWlFWHR5dV9xOE9BcE9YSTFGLWtnRWNFMWhHM0RnV0owT3lGeUNrQWQwMXF4bk5UVlF4UlhseVBBcHVqUkhISjRDWjlKeGZlUzFHWHJJNDFacU53ZXRreml5VWZGTE5VdWJXdkplVV83MFEyYkVzWVdHb2FmVVRUdC1MR21ldE05Nmh5OEF5bVBLdmxGNy0xQjBrbmlwV2o0TUkxazFVUVUyS2NKekpHWm5rVDFVSm5waHNGTU0wZEFhR2hYQ1hFWDd5OUw1LWJWYWtCTENRU0F4V1RWTzZ6TjdhWm5MSEFSSTM4WGdFSE4tSXhUalJBZjhISWVxYUVHLXBoZTlBb3hURnZhdktBdVNxYTZSZjM3Q1pyZVlQOUItTm9FckFVcklsdw?oc=5"
+    },
+    {
+     "at": 1797574989000,
+     "id": "a8f841a865e41",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxOcUlOTE1pSHZORVZNSlhYX1l0UXFQYnV1WWFZMGdQUUUtaFhtZUxwYnYzbWpoSHJxVHFTNk9Sajk4SU9iSWZ2eUozYTlES1dwN25KWDM5QU1BRjZwQTk2d3ZFdklWRHdRSExOWHBmdldBYkRuZ3hVTURIazhLN1BGUHZsR3locTFaTk5kSkZUcWFXU0VRMW9mdFlBQVo2UFVudW93UDVtMVppV3JKRVdydXd6eVoySjlaTG9HeldFLUwtTDA1WnBCV0IyVUlvQ0xlWnV6QUtkTmZycjJzRXFSOUx6N3BtX3NxNlBaVVRlR01IcFl2ZFFILUhrbTQxTWc3aU5oQnJXcVlYbnpoVHFjYkRVQkRXNlQ4LXZBNndtTFhTTkFTUWI0bklHZlhDb3VNSEp6cFFkV2ZBZ2hYUW9iM0psSS1ZNWVDRDNqck1lSF8ydUpmQTExaGRvSkZVYld6cm9iX1hfQUlvbncxRzI1SnZmQ0N1MUNYTTVBbWZpSXI5Zm0zNHIzUlhUams3WnVkQ19NTDVSSHJHTEYzOGtrcWM2VFdaRi1fTVA0Y2U1ckc2enpEa214eDZwREdKYkJ3Nm9RWFpGTjhEcWpRamxNckxKM3JqdTFJeEE3RVM0UzRzbGZ6V2hoNlUwQm0zNDkxemZiLVg5N3BWaHEzWDRSUHNkOGpzbW9JaWJsQldidGc5cHo4NmFrb1l0azRtSENSTzRBQmp2SVVxODVsTTFpNnFkcDlFYVhUZHpCQlpGd0hzYTJHTF9rWTJORQ?oc=5"
+    },
+    {
+     "at": 1797574989000,
+     "id": "a408ade1e04db",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNLXlRSF9UbHQteERrbE85MWtOelF5RXBEaGpQRExiZmdqNUZRYU5ZOWxPUTZUdkh3azFXeElLc0wtbmQtYjJMNzVXSjZfVWVJY0cwSlM0TGVWRWZBTl9rN0dlMFJDYUhGbTJPd3Q2Q2RkSkdSbWdtYVhFU2g5UFJ0dHFsTmdlT0IwUm85cGhNSjJYVTduTEtpd2tYYjRzZUJMUmR4MnRIY1JNWFRsRVRBX1dQU3FBNVkwcFJ0eEJDaWctdmpYa2FSVktiV2laUGhoel9PQ21EYVpGN0liTmd5LTJTdDFJQ01wWmZ3UlhZbmVLLXk5NlFMdVVlZGtLT285VjNpbXYyTEZ3Nzk4V1Z1dEJpZUxSQkZnUEV4eV9CS3psSV9ES1pMS0NEYWlRU0xkYzY2OVpkYm1PWU1Rb054WEc3OEhUUHA2TnRja242cjFYUUg5ZFJ0bExhNG5WbF9WNVFJUjNFNkNvQndzdUxwekpFSGJ0Z29hN29lUENOcFI2WnJHY2VFWGtXSjAtZ05xeEFfVFU4bXRZZjNIMGhqRlVDQkRmeVpqd2tEYzQxWjB0YW5LU0MzVHJDNFc4ZkFPVG4wSlRIQkpzX2hQT04wb25fMnBKMThCSWRCbFRJYkJCZ2NoVWhiQ2J3ZGJ0QjlqSkdfdnRpNGJRQXRNWU9LbF9aam93M3hWY3FjMUthVXp2T1ZTb3hnN1puYWxaVjNsTGN1ZV84a2lpTU03Y2pfX0Q3dWN0WW8yT1hNaTV5VTNmTEVvbUFQdVBnMU84WDByS25N?oc=5"
+    },
+    {
+     "at": 1797578881000,
+     "id": "a0ec6b12fe666",
+     "outlet": "أخبار الناس اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYb1BGMERwSDZNS1dXekdkMHRnYWM4cEhRM3RpRE85RTN5YWdqc2tkdXB4dENFLTdzUzFqa3llNlFiZ3h2MXRVc1FSRVRQVmlZSUQwUTU1NUdic1Z4bXc?oc=5"
+    },
+    {
+     "at": 1797580920000,
+     "id": "a0a656d85ea59",
+     "outlet": "صدى العرب",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaX1VwbW1yMUFwR21EbmFPUnJSZmRjbkZMMUlSNVBJUURVekxZRTBaVjFjOUtxMFhGaXJmdC1WX1R5RzZlVjM2aQ?oc=5"
+    },
+    {
+     "at": 1797582349000,
+     "id": "a100b343d3c43",
+     "outlet": "الأخبار المسائى",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQd0k4cVMwaV80OGZHTlIyQ2NfZVl6WkYxUUVFMXFMeERIUk1TcEFlTFVmUHg2M3Y3Qnh4V3BvTy1odVF6ZHFBQk1qWVF1dlpJRldkNmhZOG9DMHgtYTNhclVoYlRGcWhaQk5XWUF5Y1ZTSWVMZlFqVjNNaEljcFJ5TGZoWjRJalBlMVoxQzZXZmEwNXp4VTI4VFpkM090RXU0Uy1JbmdmZVBhMFZsanF4alAzT2RtcXhObHY4ZnZLNHZyNC1HMDE3Q2lZb3dWLUU0cmpMdXVvV0UzenBaTkVuMjdRZUpiZ3k1N2l6WmVDczZ3NjN5V2JkUzJIYW5IU1F6NXc4TENoRFZKZncyczhlRTkzZWVKZ2lTWFJPT0dHYjVvNHZJb3h4Z3hCN01wdVFHcXBXQmdhTENRbjV1YVJPanp2MVYwY2QxWF80OFE4NFJtWE1yend6Nlhn?oc=5"
+    },
+    {
+     "at": 1797587760000,
+     "id": "a09931dcba1ae",
+     "outlet": "المصدر",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1raDJTMlhXV19pangwc2RHVWtILXltRVVHeEgtcW41eWU4NE5Ed25RbjhNS2M2eXdFYTd4SGlmQ1pKejRJMlE?oc=5"
+    },
+    {
+     "at": 1797588965000,
+     "id": "a8e274254928c",
+     "outlet": "الأخبار المسائى",
+     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOQ08tcU5ERnFxeWNVekE4Wk5DZmx4U3luSEFYdzBPclBvX1dCWW1HQUp2a01FYjg0eXpXZFgwdzB6alUxNGJ1ZGJMQ1c2dUtraU5CS1RfSW1GaWg0U2pDdHRIR2tLcThqdzB0bzJWOGhJUzUtLTF2Z3BtOVpDUDRHOXZDdHlZTHVZX2FZcWhELWFqZXdlc2lxWFoybmQzaFRSaENWT1YySG1uUVRsYmxvZEQxWUlfU2kyZVpkN2FkZGVPMVhzS0hPa3Z6LUEtZWh1eVl6SmNRcXVzZWtUTlB1bjNQb05rcUdyNWYtSlpmS25aVGxoYm5FenhDZ1RESkxLZzB6U09LS0tpX2xQS2NESENJUkZGOE10UnpiazU2bFZXR21sZXRRNjZmVEliMGk1NkxZRW9VMzk3RTJrZkdBT3Y3cDliZWl6MjRKc3BHc0U4U3J2Nm55RWZZcmtmbk1PMnRoVVFsQ3MxOGVyb1E1VU4wcjk?oc=5"
+    },
+    {
+     "at": 1797590570000,
+     "id": "a1637eb22f978",
+     "outlet": "أهل مصر",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNT1RaU3lnQUxDQVB6SnNlajFOQ2k1d2l4d29vcFN3eDU4OWt4SjBRVjhiRGhxeXYxRTN0Y3AycFVxaEcxTkg0N1pnZkhDVGc1U0tiTHdhRllnVGlQRjVZdjJTQ2RMYTB3NGVVSTZmc3YyMFF6UEZfX25NRGNNR3dkcVdwdTdWRXRVRXVBUVRjbG5md0RkbktDZ29FNlFacERKdUpqM0NmUmZLZEtwem9ROXFYVm5yQ3BEeUNUOTRGTUNucGZUV2VjeTB3SWpGQVZ5TW9GTU1vU2lnem9QN2FoeHBibVhPcVdZWXY5UWFldmRoZ3Vqa2Z2STN2R0V0UVU4N1ZTQUwtSWhPWXQ5al9jdmg3YVdBTjRjb2k4YzU5Y3ItdUZqN0NDblAtemg2ZVZscDY5Ql9MSmxFRWgxM1B5d0RB?oc=5"
+    }
+   ],
+   "last_at": 1797590570000,
+   "outlets": [
+    "أخبار الناس اليوم",
+    "أهل مصر",
+    "الأخبار المسائى",
+    "المصدر",
+    "بوابة أخبار اليوم الإلكترونية",
+    "صدى العرب",
+    "مبتدا"
+   ],
+   "title": "تراجع عالمي 12 دولاراً.. أسعار الذهب اليوم الجمعة 18 ديسمبر"
   },
   {
    "first_at": 1797479940000,
@@ -5120,71 +5204,6 @@
    "title": "تقارير عن اتجاه مصر لتعيين عمرو أبو العينين رئيسًا تنفيذيًا لصندوقها السيادي"
   },
   {
-   "first_at": 1797569104000,
-   "id": "sac787849a2",
-   "independent_outlets": 6,
-   "items": [
-    {
-     "at": 1797569104000,
-     "id": "a7797d3db398c",
-     "outlet": "بوابة أخبار اليوم الإلكترونية",
-     "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPNk9oekZ1QkdYLTJlaGNIRGpqR19mb09KeExmdHVRQWFBWWZpMGJJNGcwNmRxQzFtRldmLVpHQTdoY3g0cjFHdWlFWHR5dV9xOE9BcE9YSTFGLWtnRWNFMWhHM0RnV0owT3lGeUNrQWQwMXF4bk5UVlF4UlhseVBBcHVqUkhISjRDWjlKeGZlUzFHWHJJNDFacU53ZXRreml5VWZGTE5VdWJXdkplVV83MFEyYkVzWVdHb2FmVVRUdC1MR21ldE05Nmh5OEF5bVBLdmxGNy0xQjBrbmlwV2o0TUkxazFVUVUyS2NKekpHWm5rVDFVSm5waHNGTU0wZEFhR2hYQ1hFWDd5OUw1LWJWYWtCTENRU0F4V1RWTzZ6TjdhWm5MSEFSSTM4WGdFSE4tSXhUalJBZjhISWVxYUVHLXBoZTlBb3hURnZhdktBdVNxYTZSZjM3Q1pyZVlQOUItTm9FckFVcklsdw?oc=5"
-    },
-    {
-     "at": 1797574989000,
-     "id": "a8f841a865e41",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxOcUlOTE1pSHZORVZNSlhYX1l0UXFQYnV1WWFZMGdQUUUtaFhtZUxwYnYzbWpoSHJxVHFTNk9Sajk4SU9iSWZ2eUozYTlES1dwN25KWDM5QU1BRjZwQTk2d3ZFdklWRHdRSExOWHBmdldBYkRuZ3hVTURIazhLN1BGUHZsR3locTFaTk5kSkZUcWFXU0VRMW9mdFlBQVo2UFVudW93UDVtMVppV3JKRVdydXd6eVoySjlaTG9HeldFLUwtTDA1WnBCV0IyVUlvQ0xlWnV6QUtkTmZycjJzRXFSOUx6N3BtX3NxNlBaVVRlR01IcFl2ZFFILUhrbTQxTWc3aU5oQnJXcVlYbnpoVHFjYkRVQkRXNlQ4LXZBNndtTFhTTkFTUWI0bklHZlhDb3VNSEp6cFFkV2ZBZ2hYUW9iM0psSS1ZNWVDRDNqck1lSF8ydUpmQTExaGRvSkZVYld6cm9iX1hfQUlvbncxRzI1SnZmQ0N1MUNYTTVBbWZpSXI5Zm0zNHIzUlhUams3WnVkQ19NTDVSSHJHTEYzOGtrcWM2VFdaRi1fTVA0Y2U1ckc2enpEa214eDZwREdKYkJ3Nm9RWFpGTjhEcWpRamxNckxKM3JqdTFJeEE3RVM0UzRzbGZ6V2hoNlUwQm0zNDkxemZiLVg5N3BWaHEzWDRSUHNkOGpzbW9JaWJsQldidGc5cHo4NmFrb1l0azRtSENSTzRBQmp2SVVxODVsTTFpNnFkcDlFYVhUZHpCQlpGd0hzYTJHTF9rWTJORQ?oc=5"
-    },
-    {
-     "at": 1797574989000,
-     "id": "a408ade1e04db",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNLXlRSF9UbHQteERrbE85MWtOelF5RXBEaGpQRExiZmdqNUZRYU5ZOWxPUTZUdkh3azFXeElLc0wtbmQtYjJMNzVXSjZfVWVJY0cwSlM0TGVWRWZBTl9rN0dlMFJDYUhGbTJPd3Q2Q2RkSkdSbWdtYVhFU2g5UFJ0dHFsTmdlT0IwUm85cGhNSjJYVTduTEtpd2tYYjRzZUJMUmR4MnRIY1JNWFRsRVRBX1dQU3FBNVkwcFJ0eEJDaWctdmpYa2FSVktiV2laUGhoel9PQ21EYVpGN0liTmd5LTJTdDFJQ01wWmZ3UlhZbmVLLXk5NlFMdVVlZGtLT285VjNpbXYyTEZ3Nzk4V1Z1dEJpZUxSQkZnUEV4eV9CS3psSV9ES1pMS0NEYWlRU0xkYzY2OVpkYm1PWU1Rb054WEc3OEhUUHA2TnRja242cjFYUUg5ZFJ0bExhNG5WbF9WNVFJUjNFNkNvQndzdUxwekpFSGJ0Z29hN29lUENOcFI2WnJHY2VFWGtXSjAtZ05xeEFfVFU4bXRZZjNIMGhqRlVDQkRmeVpqd2tEYzQxWjB0YW5LU0MzVHJDNFc4ZkFPVG4wSlRIQkpzX2hQT04wb25fMnBKMThCSWRCbFRJYkJCZ2NoVWhiQ2J3ZGJ0QjlqSkdfdnRpNGJRQXRNWU9LbF9aam93M3hWY3FjMUthVXp2T1ZTb3hnN1puYWxaVjNsTGN1ZV84a2lpTU03Y2pfX0Q3dWN0WW8yT1hNaTV5VTNmTEVvbUFQdVBnMU84WDByS25N?oc=5"
-    },
-    {
-     "at": 1797578881000,
-     "id": "a0ec6b12fe666",
-     "outlet": "أخبار الناس اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYb1BGMERwSDZNS1dXekdkMHRnYWM4cEhRM3RpRE85RTN5YWdqc2tkdXB4dENFLTdzUzFqa3llNlFiZ3h2MXRVc1FSRVRQVmlZSUQwUTU1NUdic1Z4bXc?oc=5"
-    },
-    {
-     "at": 1797580920000,
-     "id": "a0a656d85ea59",
-     "outlet": "صدى العرب",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaX1VwbW1yMUFwR21EbmFPUnJSZmRjbkZMMUlSNVBJUURVekxZRTBaVjFjOUtxMFhGaXJmdC1WX1R5RzZlVjM2aQ?oc=5"
-    },
-    {
-     "at": 1797582349000,
-     "id": "a100b343d3c43",
-     "outlet": "الأخبار المسائى",
-     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQd0k4cVMwaV80OGZHTlIyQ2NfZVl6WkYxUUVFMXFMeERIUk1TcEFlTFVmUHg2M3Y3Qnh4V3BvTy1odVF6ZHFBQk1qWVF1dlpJRldkNmhZOG9DMHgtYTNhclVoYlRGcWhaQk5XWUF5Y1ZTSWVMZlFqVjNNaEljcFJ5TGZoWjRJalBlMVoxQzZXZmEwNXp4VTI4VFpkM090RXU0Uy1JbmdmZVBhMFZsanF4alAzT2RtcXhObHY4ZnZLNHZyNC1HMDE3Q2lZb3dWLUU0cmpMdXVvV0UzenBaTkVuMjdRZUpiZ3k1N2l6WmVDczZ3NjN5V2JkUzJIYW5IU1F6NXc4TENoRFZKZncyczhlRTkzZWVKZ2lTWFJPT0dHYjVvNHZJb3h4Z3hCN01wdVFHcXBXQmdhTENRbjV1YVJPanp2MVYwY2QxWF80OFE4NFJtWE1yend6Nlhn?oc=5"
-    },
-    {
-     "at": 1797587760000,
-     "id": "a09931dcba1ae",
-     "outlet": "المصدر",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1raDJTMlhXV19pangwc2RHVWtILXltRVVHeEgtcW41eWU4NE5Ed25RbjhNS2M2eXdFYTd4SGlmQ1pKejRJMlE?oc=5"
-    },
-    {
-     "at": 1797588965000,
-     "id": "a8e274254928c",
-     "outlet": "الأخبار المسائى",
-     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOQ08tcU5ERnFxeWNVekE4Wk5DZmx4U3luSEFYdzBPclBvX1dCWW1HQUp2a01FYjg0eXpXZFgwdzB6alUxNGJ1ZGJMQ1c2dUtraU5CS1RfSW1GaWg0U2pDdHRIR2tLcThqdzB0bzJWOGhJUzUtLTF2Z3BtOVpDUDRHOXZDdHlZTHVZX2FZcWhELWFqZXdlc2lxWFoybmQzaFRSaENWT1YySG1uUVRsYmxvZEQxWUlfU2kyZVpkN2FkZGVPMVhzS0hPa3Z6LUEtZWh1eVl6SmNRcXVzZWtUTlB1bjNQb05rcUdyNWYtSlpmS25aVGxoYm5FenhDZ1RESkxLZzB6U09LS0tpX2xQS2NESENJUkZGOE10UnpiazU2bFZXR21sZXRRNjZmVEliMGk1NkxZRW9VMzk3RTJrZkdBT3Y3cDliZWl6MjRKc3BHc0U4U3J2Nm55RWZZcmtmbk1PMnRoVVFsQ3MxOGVyb1E1VU4wcjk?oc=5"
-    }
-   ],
-   "last_at": 1797588965000,
-   "outlets": [
-    "أخبار الناس اليوم",
-    "الأخبار المسائى",
-    "المصدر",
-    "بوابة أخبار اليوم الإلكترونية",
-    "صدى العرب",
-    "مبتدا"
-   ],
-   "title": "تراجع عالمي 12 دولاراً.. أسعار الذهب اليوم الجمعة 18 ديسمبر"
-  },
-  {
    "first_at": 1797454560000,
    "id": "sc66961698d",
    "independent_outlets": 6,
@@ -6736,6 +6755,52 @@
    "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ6 محافظات (تحديث)"
   },
   {
+   "first_at": 1797561141000,
+   "id": "s76cbfd587b",
+   "independent_outlets": 5,
+   "items": [
+    {
+     "at": 1797561141000,
+     "id": "ad59a1c315005",
+     "outlet": "مانكيش نت",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTVZwR2pYZ1hRSFJodE1uR3NweEFWSF90Wno1bi11dktIY244b1pQVFloZFEyNVA2dFFZTlVkTkhFeU92TklDeTc1UU5ONUxyTjltVGVHY0pSMUFURGtsaXUtTXZnRmc4U3BmeVRaY2VTaVlEbUh3azJkRmJRSnFyb184V1VRd0VWSmYwUlRUUHpmV21rMFBCY2VWeXc1YlhCRHg5SFB1UVIyb29fZjdsY1Qzc01EQVBMSW9wQ1B0bWZ5T21BWm5IRzZ5d2dLMXV3bzRaNGswY1B4Z1B6NXd5UlMzRkEwRG1qX0paZkZVRGdmX2U1b2h3UUlMYUl0Y0RKYjlCelVpWEZSMF9ORlFBYlVUMlVOWEszQ0VOSklULU5kXzNMR3RwUTlaUWpRVTUzTkJjblFONEVKNDRTbmc?oc=5"
+    },
+    {
+     "at": 1797561447000,
+     "id": "ae7de179714a5",
+     "outlet": "بوابة الزهراء الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZlRhZ3I0S0o2V1MtOFZyUkRzUGZDVFI3MWxiM1pqLUVfYjdyNXZKamduNklrM2ljZlduc2w4VmJFN2VrUHRlMDBvSzBPZjFWdEFTOEJRLWFla0VWZy1GNnpXRElka2VJSDZjOTlnMXpXUGxraGlKTzhvRGFlWDZ2blUwMVZ2Qi04TDFRWVVPSUdKeHNwRGR1a29XZGNwNjZWejc1anVFRjdJWEtWd2dHUFRyUFJFZ0NFb3E1ZmlsdTh4V1RJaXVwLTVLSTlzTFZRaUNQQnBTanItUFRobHV2SmtDU0tFazNzRFphN3NvSXpTVWZ2M3l5LXNPa1NGSVJIRUFrcVVFbmo4Ml9GeF93NXotaWZJcFkwRHM5dmc1MVRlS2YyV3FrUW5nNkxta3oxQk1QZkx3R0czQmhqNFhhUzRtcnlzQ2MzY1E?oc=5"
+    },
+    {
+     "at": 1797578641000,
+     "id": "a6502deac8bf9",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5aHZiNjU5SkVmLUtQLVh6ejgxRkRZZ0VkckZsVUg4MzVmMnZhMmNEQy1xUDlJbFN3ZTE4Z29xUW1PVDNH?oc=5"
+    },
+    {
+     "at": 1797587220000,
+     "id": "abcf7ed3769a7",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYm15RjlGQ1p4OTNaUTgxRHpwYVV2WVVsZWtVS1NQeVlkX2hmLVVZLVpJTFU4M0pwNktiUDVneG9rTml3a2dfWjF2M1dIWFFvVXVmVFZR?oc=5"
+    },
+    {
+     "at": 1797593100000,
+     "id": "a7256f2c49ce6",
+     "outlet": "لحظات نيوز",
+     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOS3o5d05ubTQ3Z2VEZzJSWkFfc2s3eVdsbXZLZjBEeDFWaEpsR2dVLTJmdUo5VHhrMU5lQzRTQjltZzZNaVNXTzNvNXJZREh5MGJEMk5yV1J1S3IwRGM1anFjUGNkLV92R2xCTlRIZ2g1QkxlOHFiZUFKMmZMSWQ0NURQZVpEV0M0eTZqc2F5ZDdnMDJGYnpicnlQbnE1Nm1Lb1F2NUttMWFQeUZCeGdBUVRNbTN3emphOHU3T0xmSml4bk01TkZGa1VmaXYwODRGSG9jQzFQcVZXR2tib2lQVUx6LVdPOU93ekw5VzRDYUUwRldrZXBkRXl5cDJORE4tMWZkVGZ2eThNV253VjZxaW56Yk1MZEpNNk4wVllObXlNbEoybHJNX0lqRWNtSEttNFdmT2FVaU5oYk9ndlByX1NsWm5mSkxjQ3NscmIxaFdHejdvSnJ5Smt5b0dXeVNMaFNLbnpuQXU2OVVaUnVlQ2E0TUY4elh3N25yXy1QaWRrNkdxYm5mcDdIUm5TX01iR0tBc3FJS3BmRGVCaEk1a3lubXZFYnZJUzBlSVBlUF8yTE0xMlhvNUx0WkMwN2xRdDViZ2c2WDFZeDV0U0J2YW43SXpya2E5cGFheTJSWW9PN18zR2Qxb2hoOEkweExHVENJZW0zODhXZ0g4RUJUem5taVptVlNYRmEwUDRLR0ZDbGtqV3FxNHRMRkV5RHNkVk81VEVFajltS3g4cnROUUJ2c3ROSmlaY2hrZktnM0VmeDB0am1V?oc=5"
+    }
+   ],
+   "last_at": 1797593100000,
+   "outlets": [
+    "بوابة الأهرام",
+    "بوابة الزهراء الإخبارية",
+    "جريدة الدستور",
+    "لحظات نيوز",
+    "مانكيش نت"
+   ],
+   "title": "الأهلي يواجه الأولمبي والزمالك يلتقي ألعاب دمنهور في دوري سوبر السلة"
+  },
+  {
    "first_at": 1797576390000,
    "id": "s5f666d0c8a",
    "independent_outlets": 5,
@@ -6832,6 +6897,64 @@
     "الهيئة الوطنية للإعلام"
    ],
    "title": "مجلس الأمن يكرّم الأمين العام المنتهية ولايته أنطونيو غوتيريش"
+  },
+  {
+   "first_at": 1797556335000,
+   "id": "s46d0336c95",
+   "independent_outlets": 5,
+   "items": [
+    {
+     "at": 1797556335000,
+     "id": "rea030308b5ee",
+     "outlet": "الوطن اليوم",
+     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdS1KVWhpRkF3Wk5GSE1HQjQzZGZDam51SmFPZ1ZWRnZ3N3N5ZnZnNzhuVlpLTHhYaEtDVXQxWlJWTEFQLTREM1dhQkRRSFdsYllFUndqYjFiTE9LM2cxc0lWMzBCM3F1SU5EMmI0TlFoVU5hV0RJRDZQelVwQzhNRmgzQmczbllwTDlwZTZKZ3VDMEl6NVBobW9Hc0ZfYW1KLS1sd2NXMUg0TEY0NFo4VnppYVg2akctenVhVUdORWlkM3N4MmJkSFBZNUhXSDJvRlVaaURZbUhxblJlSkJwVko1VENCbHJRQUI5R2JvdEtiWEtObzJIVXlRdXl6VlRzUG9FekxUMUM3bWVpUDZSWVoyazRSclAxZWpJekU5UW9xeC1QcHZtMlgyNDBJMWlZeTQzMHpGemdvdExVZVctWFRMc01pcXFHemJkb2RtZw?oc=5"
+    },
+    {
+     "at": 1797568297000,
+     "id": "af788518703dc",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQX0tRT2didGQwQzI3THJwdHg4T0w1NFZVeEVfbEJHTDMxSUZpdngzc252Y0prWTg3ejdjY1J3eHhGVGl0MVBtdDhaV19yb3ozbGVGWUpWMVRHLTV1aS0xNjhneUFvZy1IM3FFOWlvbEJMOE1xbjhrRmY2UG1QLVF0QjVIZk9HSGRCbkpILU1XS1lBZG94eXZDRWNybG5Yb3ZzNXVXN2xpdDdleDNldVBaVlMybFNhbjNOdUV4M1V5ckRDcWxodXNCLU10VEU5YXRVT3pZSElCR2RuNTNvSWhzdjBXbzVFVXRRMkF5c1dGWUxOdlN3TjJqVWZGaTg4ZXZCLWk3WmVYem4wYzNKR1BDNU9ELWVTQXZKZDJBcnFaSlNmTy1vX0s2Slc4YnMwVUlvWXVOY0JJdWZtbE1xa0UzT1o5YXVqSzNTaGNHS0hCdkl4bkhJUUxwNVJ5WWhnVHZvbFNhc20wZnFvaC13UFhoTkdITUE5ODlJWXBZQ0xhWWVwZ3pNOF9zWjhfd0NYSUMzRlBkeXNKTmlvbWpzSlhiUVA2eUtEYzRKQVdaSmVwZXFtYmtpZ2lOMFdFQVdnQ3BIVmJ1cHV1Wk9kNVZaVWNvVXVXS0huZkZSeUd3REp2VS1DaUlldVJ2VjQ2LXVKTVVrODZibUk3alhhcU9pX0lOVmFYZm43TDQzVU92VHg4dDZ6WjhIdUVrSUYxZllFQjJpLVdMM0dVMUxuS0tHMWlRWFFlYXZCUQ?oc=5"
+    },
+    {
+     "at": 1797570000000,
+     "id": "a56996759957c",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNaWF3YmZzSjJURFpkU3A5NzdsdEEzaTZCWjJtenNJSHVwdzJRRGlOTjl6TGxzRXhYY1YySGoxeGxNc2hicDZfMTd0bi1mLXFzdEtqVHdTTnUzbEhQVkpnV3RocVMyWnZmZWM0VmNObHFNemJMaDYzX1dCcWJjSG1rQXJRWkNQUGgwekJRUng1eWd2blVtMzZYc0E3MG1HZmRKRVF0VFRsNnhpcG5TckJCcldiT05BbldZc0x5Y0hGZkVOTVl6VmRrTndPVTZiVmpVQU5jLV9ZTUU4a1hPSlFOUE1QamRCTVFQS3F6bUg0a2RYQXByR1o3aWRxQ3VSSTh5S0N5MlczaVByajlaWkNDdFFYMy1ONmxKSnBZNW44c2V1ZUFLUWpIQk1zLWdnbkNhTDFxMlVSTGl3YThaWERSYThVZ1FRaWxJZ04tTTVPUHFYSnpwczQzd0ZnTklEeDd4UFFDaTVaNmtFU3JOY19rRDZBcEZHZWVvbkhUUVFKVDhySnh6MklHSGxfaFJGZWItVlVmSElzd3pZZ9IBlANBVV95cUxOYVFYc0JLN0wtT3o0bVRVdnNwVlVYalM2V24wbEYyZkJWaUR2OWpGR1dWRXdlQ2s1bTd0MG9vLUEtM2YwTmFfemlMdzZoVEFMQVR1NFFNZ3RnWGdfazBFSnpCSDFhV1FDQXFNOUFoTzdQcnptRVR0UHNGZzVkWHpLdWJUcGhucElCUWNndm14OWpYTVBSOGZtdmJtQVFmUlBnM2F3RUtDM2Y5RGN0Z293UHo2eExzZC04SnI4TF8wNzZ0UF9vRHgwY0lnQjdObFp0UUl2djVBeGFmTjhCSS1pYWFGMmh4b2ZYX1BHazBNOXVSRTlzOXJaSWFLd09PNHEwWXpDdXhfUTBGc0lBM2dZTHhWSUhYZ0hadXNEanFFVFhfTmJnQnFQMEkweFd2dDJnN2J0eEh4eDFXU0hzYTg2STBPQ2N6ZllZMWQyd0ZBT0VPNTZ6bmZOT1VRd2FUU19mU0UyQ0szMU14RkdrUGpsMk1pWUZJQ3NwNENVZmgtYkV1UWVHUnNjMjlpX01zZ0dqZExOVA?oc=5"
+    },
+    {
+     "at": 1797570000000,
+     "id": "a0fcb6fe6ae8d",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNaWF3YmZzSjJURFpkU3A5NzdsdEEzaTZCWjJtenNJSHVwdzJRRGlOTjl6TGxzRXhYY1YySGoxeGxNc2hicDZfMTd0bi1mLXFzdEtqVHdTTnUzbEhQVkpnV3RocVMyWnZmZWM0VmNObHFNemJMaDYzX1dCcWJjSG1rQXJRWkNQUGgwekJRUng1eWd2blVtMzZYc0E3MG1HZmRKRVF0VFRsNnhpcG5TckJCcldiT05BbldZc0x5Y0hGZkVOTVl6VmRrTndPVTZiVmpVQU5jLV9ZTUU4a1hPSlFOUE1QamRCTVFQS3F6bUg0a2RYQXByR1o3aWRxQ3VSSTh5S0N5MlczaVByajlaWkNDdFFYMy1ONmxKSnBZNW44c2V1ZUFLUWpIQk1zLWdnbkNhTDFxMlVSTGl3YThaWERSYThVZ1FRaWxJZ04tTTVPUHFYSnpwczQzd0ZnTklEeDd4UFFDaTVaNmtFU3JOY19rRDZBcEZHZWVvbkhUUVFKVDhySnh6MklHSGxfaFJGZWItVlVmSElzd3pZZw?oc=5"
+    },
+    {
+     "at": 1797577200000,
+     "id": "aba5d1e536863",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOcWVqRVYxU21CSFpOVlc5VnhfaFB5b2d1ZjlNM1hHRWtrc1NIbW1XUUtxZGFvWlBoeWxNM2xodmxacm5mU0pxNWsyaVRVQms5NWtKRTUySlBudll3cXJtNzlKLVd5Y01KUk1GR3ktZUwtc1FnWkRkVHBMMzNhbkZyRlJOSjl1ZlR5T25WUkxYLUJKV3VuQzhtdzlvaEpjaG9oYTBVblduaTU4SVFLdldIQjZIdU1RVEJGVnpiMlNkanF0YVdpdHdSQmZuektBUDV4ZWN2eVd4bVI1ZXNrcURuSmw1QXlodHFlaUt3U2JzLVBtdndaeERpTmMxUDhWU1FCZ1BVNkNuVDdzd3JJcEpoZW9lZklSMUpTZ2JwMEcxbmlqRTFyYlhjUTVuU1ZOSS1zWUYyU3FTcjdXWDk0WE9Hd3RTMFVwNlUwX3pGdTItUy1YeEEtLTgtdEtzY250Y3pTTHdXeVpadVh4UkxqREhTZU04Z1dFLXpBVkNzLTRvYmt2ZElXcXdDZlRfSWI4YVZzT2tnZXpVONIBkgNBVV95cUxOdG1lb0wtR2Zaa3NHMjREeHZlS0prckk4c2NnVVEwWnd2N2h5S2J2bFRaTU5rZ083OUNnT3RRUHYwR180bEpFbGRYdXM3TnJyMEw2dXpFdE1rVVdpRHZCSGZ0NEt4UnVTWHprMVNyeVVoWU9qMFRJT2Fpekt1ZFRxVHpobEhPalplRHRqVGNrSUlMU0FLa1ZMMnVmLXg4Z0JvaXJmREJSZEJmY2xGWWM4cW43MEgyMlhRVFlSaXotMUx0WmdCWlZNUnItTzRFUTBuS0F1b2JpeTFoaDcxbHFrT3kxUXlmMHNYYk1iN0dWSHpvMF9CX1dEX0VRRHY2c1hyWmRTSzFtZUgtLWpQUEV3OG13QjU0bGVVSV9tVWozdmlOWjZCQmJiQXlVT1MxbkkwU0hnZkR6eVB2b1RBUTVndzcyc3ItUHlad1dMN05Ra1BMSlAxamk3Q3FfN251VFhwV2IwbFJJOFBIbURaSGxTTFBVazRvcjh3V1R0OGtqdm43UzE5dFZ3S3dNRmJaVTItbGc?oc=5"
+    },
+    {
+     "at": 1797585705000,
+     "id": "ae61b9fda82bd",
+     "outlet": "www.elzmannews.com",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aODdJTXF1R2psc2dIdTd0UC1SZ0FDQUsySk1hbzlWVERMV1BJSzB3bVRDVmd4Q1RKLTlCNnFWdlFBT2xCeFhtQg?oc=5"
+    },
+    {
+     "at": 1797587239000,
+     "id": "a9fc87f1b1e01",
+     "outlet": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxORUtad3N2WEVxb1VDN3cwQ21uUEtyUHZDS0Y4NEpFQ0p0RFlqQ0R6aUplcmxDUklGUXl0Q2l2aVVDSXc3dm1SVFhfT2lkMmZ1VTBhc1lVYWpaZnRSWkF0d2NBU0RDN3dwVUpBYUNnYlMxVVBRclZpcTF1cjNxWVM4d3Y5ZXM4eUFzbktVVDY2dG1jNDI4X1hvSVh5UncwU1NucXIzbi1ZOEVqRzNkbGlITzRlU0IzSE4tNEFYOFI2dzg5MUFGcVJMeWJyVzdsb05CQTRSVDkyYVhlaU5tWHo2cnRxN3hlOEgxSVV6QlBIRXFQLWN2SGU5WjVPRlBSYVVoLUF2SmhLZi1qdTJsdk9kbjZOX3dHclh0ZnM2TWZIUW5CTzZkNlVSNUZoOFdBUU02YTRwaVJGc2w0cEFYNUp3THl6MFpjZDNjWmgw?oc=5"
+    }
+   ],
+   "last_at": 1797587239000,
+   "outlets": [
+    "www.elzmannews.com",
+    "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+    "الوطن اليوم",
+    "اليوم السابع",
+    "مبتدا"
+   ],
+   "title": "ارتفاع أسعار الذهب في مصر.. عيار 21 يسجل 5820 جنيهًا اليوم"
   },
   {
    "first_at": 1797519000000,
@@ -9062,94 +9185,49 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
-   "first_at": 1797556335000,
-   "id": "s46d0336c95",
+   "first_at": 1797506354000,
+   "id": "se9ed4bcd03",
    "independent_outlets": 4,
    "items": [
     {
-     "at": 1797556335000,
-     "id": "rea030308b5ee",
-     "outlet": "الوطن اليوم",
-     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdS1KVWhpRkF3Wk5GSE1HQjQzZGZDam51SmFPZ1ZWRnZ3N3N5ZnZnNzhuVlpLTHhYaEtDVXQxWlJWTEFQLTREM1dhQkRRSFdsYllFUndqYjFiTE9LM2cxc0lWMzBCM3F1SU5EMmI0TlFoVU5hV0RJRDZQelVwQzhNRmgzQmczbllwTDlwZTZKZ3VDMEl6NVBobW9Hc0ZfYW1KLS1sd2NXMUg0TEY0NFo4VnppYVg2akctenVhVUdORWlkM3N4MmJkSFBZNUhXSDJvRlVaaURZbUhxblJlSkJwVko1VENCbHJRQUI5R2JvdEtiWEtObzJIVXlRdXl6VlRzUG9FekxUMUM3bWVpUDZSWVoyazRSclAxZWpJekU5UW9xeC1QcHZtMlgyNDBJMWlZeTQzMHpGemdvdExVZVctWFRMc01pcXFHemJkb2RtZw?oc=5"
+     "at": 1797506354000,
+     "id": "rb62dede44d1c",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNWDUtZktQdnRiNENuaVFWa0pGVE5PNS1ISzhLbDRZbDRxMnc0d0R5UGZsQXV6a0xGRDFUdnYwOWxXMFhsc0JWU25ubWlSbGQ0RDludW91MkxvX2JNNWl1cDRDOU1LVkl5blVyUllrSFRlbXlCOEVhcWdackM4c3FBVVVyOVZ1aGgtd3cwNTNBNkJCaUlqOXFmMUp3UmJaOXpRVmphQ3RDcWFzUVJMaUlMaHpma0loaFh6RnF3Z0JJNENqZXNsaFctNnN1MVZSbU5UNlB2RTRBOHdxb2tTWDZOQV9lRkRQUnNTcDN3ZGw0SFFnUU5XbzhqcVJtd2JublNGdzVWRFBYbEQ5LUM5dzkyczlGM0JQTWEyMm5Gb0xLYWZnUDNwM2ZzQmRmcVNHakN0UDdzTmE2TWwxRVNzald6UHRLM3lxUFRkZFBObkt2ejkySng3eEROY0xRVFNnTmt3Uzl5VVM3YXVzOEFvVWo3V3FNblN1aGtSdE1sam53RE1BSl9yeUNxbnZGOVQ3TTZScm1Pdzhvc2Y1OHNjb01UM0dEU2ZXT1NBTlN2SlpsQzU0RzBGalQ0NFlaMnN1bnlrX0g4SEFGT0dBRjNYLTBWYlN2ZE8tenU2X2hJ?oc=5"
     },
     {
-     "at": 1797568297000,
-     "id": "af788518703dc",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQX0tRT2didGQwQzI3THJwdHg4T0w1NFZVeEVfbEJHTDMxSUZpdngzc252Y0prWTg3ejdjY1J3eHhGVGl0MVBtdDhaV19yb3ozbGVGWUpWMVRHLTV1aS0xNjhneUFvZy1IM3FFOWlvbEJMOE1xbjhrRmY2UG1QLVF0QjVIZk9HSGRCbkpILU1XS1lBZG94eXZDRWNybG5Yb3ZzNXVXN2xpdDdleDNldVBaVlMybFNhbjNOdUV4M1V5ckRDcWxodXNCLU10VEU5YXRVT3pZSElCR2RuNTNvSWhzdjBXbzVFVXRRMkF5c1dGWUxOdlN3TjJqVWZGaTg4ZXZCLWk3WmVYem4wYzNKR1BDNU9ELWVTQXZKZDJBcnFaSlNmTy1vX0s2Slc4YnMwVUlvWXVOY0JJdWZtbE1xa0UzT1o5YXVqSzNTaGNHS0hCdkl4bkhJUUxwNVJ5WWhnVHZvbFNhc20wZnFvaC13UFhoTkdITUE5ODlJWXBZQ0xhWWVwZ3pNOF9zWjhfd0NYSUMzRlBkeXNKTmlvbWpzSlhiUVA2eUtEYzRKQVdaSmVwZXFtYmtpZ2lOMFdFQVdnQ3BIVmJ1cHV1Wk9kNVZaVWNvVXVXS0huZkZSeUd3REp2VS1DaUlldVJ2VjQ2LXVKTVVrODZibUk3alhhcU9pX0lOVmFYZm43TDQzVU92VHg4dDZ6WjhIdUVrSUYxZllFQjJpLVdMM0dVMUxuS0tHMWlRWFFlYXZCUQ?oc=5"
+     "at": 1797506354000,
+     "id": "ab62dede44d1c",
+     "outlet": "الشرق بلومبرغ",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNWDUtZktQdnRiNENuaVFWa0pGVE5PNS1ISzhLbDRZbDRxMnc0d0R5UGZsQXV6a0xGRDFUdnYwOWxXMFhsc0JWU25ubWlSbGQ0RDludW91MkxvX2JNNWl1cDRDOU1LVkl5blVyUllrSFRlbXlCOEVhcWdackM4c3FBVVVyOVZ1aGgtd3cwNTNBNkJCaUlqOXFmMUp3UmJaOXpRVmphQ3RDcWFzUVJMaUlMaHpma0loaFh6RnF3Z0JJNENqZXNsaFctNnN1MVZSbU5UNlB2RTRBOHdxb2tTWDZOQV9lRkRQUnNTcDN3ZGw0SFFnUU5XbzhqcVJtd2JublNGdzVWRFBYbEQ5LUM5dzkyczlGM0JQTWEyMm5Gb0xLYWZnUDNwM2ZzQmRmcVNHakN0UDdzTmE2TWwxRVNzald6UHRLM3lxUFRkZFBObkt2ejkySng3eEROY0xRVFNnTmt3Uzl5VVM3YXVzOEFvVWo3V3FNblN1aGtSdE1sam53RE1BSl9yeUNxbnZGOVQ3TTZScm1Pdzhvc2Y1OHNjb01UM0dEU2ZXT1NBTlN2SlpsQzU0RzBGalQ0NFlaMnN1bnlrX0g4SEFGT0dBRjNYLTBWYlN2ZE8tenU2X2hJ?oc=5"
     },
     {
-     "at": 1797570000000,
-     "id": "a56996759957c",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNaWF3YmZzSjJURFpkU3A5NzdsdEEzaTZCWjJtenNJSHVwdzJRRGlOTjl6TGxzRXhYY1YySGoxeGxNc2hicDZfMTd0bi1mLXFzdEtqVHdTTnUzbEhQVkpnV3RocVMyWnZmZWM0VmNObHFNemJMaDYzX1dCcWJjSG1rQXJRWkNQUGgwekJRUng1eWd2blVtMzZYc0E3MG1HZmRKRVF0VFRsNnhpcG5TckJCcldiT05BbldZc0x5Y0hGZkVOTVl6VmRrTndPVTZiVmpVQU5jLV9ZTUU4a1hPSlFOUE1QamRCTVFQS3F6bUg0a2RYQXByR1o3aWRxQ3VSSTh5S0N5MlczaVByajlaWkNDdFFYMy1ONmxKSnBZNW44c2V1ZUFLUWpIQk1zLWdnbkNhTDFxMlVSTGl3YThaWERSYThVZ1FRaWxJZ04tTTVPUHFYSnpwczQzd0ZnTklEeDd4UFFDaTVaNmtFU3JOY19rRDZBcEZHZWVvbkhUUVFKVDhySnh6MklHSGxfaFJGZWItVlVmSElzd3pZZ9IBlANBVV95cUxOYVFYc0JLN0wtT3o0bVRVdnNwVlVYalM2V24wbEYyZkJWaUR2OWpGR1dWRXdlQ2s1bTd0MG9vLUEtM2YwTmFfemlMdzZoVEFMQVR1NFFNZ3RnWGdfazBFSnpCSDFhV1FDQXFNOUFoTzdQcnptRVR0UHNGZzVkWHpLdWJUcGhucElCUWNndm14OWpYTVBSOGZtdmJtQVFmUlBnM2F3RUtDM2Y5RGN0Z293UHo2eExzZC04SnI4TF8wNzZ0UF9vRHgwY0lnQjdObFp0UUl2djVBeGFmTjhCSS1pYWFGMmh4b2ZYX1BHazBNOXVSRTlzOXJaSWFLd09PNHEwWXpDdXhfUTBGc0lBM2dZTHhWSUhYZ0hadXNEanFFVFhfTmJnQnFQMEkweFd2dDJnN2J0eEh4eDFXU0hzYTg2STBPQ2N6ZllZMWQyd0ZBT0VPNTZ6bmZOT1VRd2FUU19mU0UyQ0szMU14RkdrUGpsMk1pWUZJQ3NwNENVZmgtYkV1UWVHUnNjMjlpX01zZ0dqZExOVA?oc=5"
+     "at": 1797508269000,
+     "id": "a1c4fc61f8f82",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/business/1911969-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%AA%D9%8A%D9%83-%D8%AA%D9%88%D9%83-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9"
     },
     {
-     "at": 1797570000000,
-     "id": "a0fcb6fe6ae8d",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNaWF3YmZzSjJURFpkU3A5NzdsdEEzaTZCWjJtenNJSHVwdzJRRGlOTjl6TGxzRXhYY1YySGoxeGxNc2hicDZfMTd0bi1mLXFzdEtqVHdTTnUzbEhQVkpnV3RocVMyWnZmZWM0VmNObHFNemJMaDYzX1dCcWJjSG1rQXJRWkNQUGgwekJRUng1eWd2blVtMzZYc0E3MG1HZmRKRVF0VFRsNnhpcG5TckJCcldiT05BbldZc0x5Y0hGZkVOTVl6VmRrTndPVTZiVmpVQU5jLV9ZTUU4a1hPSlFOUE1QamRCTVFQS3F6bUg0a2RYQXByR1o3aWRxQ3VSSTh5S0N5MlczaVByajlaWkNDdFFYMy1ONmxKSnBZNW44c2V1ZUFLUWpIQk1zLWdnbkNhTDFxMlVSTGl3YThaWERSYThVZ1FRaWxJZ04tTTVPUHFYSnpwczQzd0ZnTklEeDd4UFFDaTVaNmtFU3JOY19rRDZBcEZHZWVvbkhUUVFKVDhySnh6MklHSGxfaFJGZWItVlVmSElzd3pZZw?oc=5"
+     "at": 1797562662000,
+     "id": "a6b0a3f2cd65a",
+     "outlet": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVbHp2VHJncmVaOWVBRGYxLVhNYjhDLVFUZkxqaFJsV1d3Znh4R1h1NTE1V05zbl9KeExoekJOb0NFZWZoc2dHbU9WLVpwcWtpTzJJUEJaZkVKSkdBb1HSAWNBVV95cUxQZVVjT3M2SUVXb3VZVkRmd3RvZ3FGQnlLMkVkWGpsQTloR09jQWhNRTVhZzNCQm5sM1llaFpwNFRkeW1rVzFZdlI5Z1dKREhRLW9mTDdMSEZMZ1RjOEt6Vk9maEk?oc=5"
     },
     {
-     "at": 1797577200000,
-     "id": "aba5d1e536863",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOcWVqRVYxU21CSFpOVlc5VnhfaFB5b2d1ZjlNM1hHRWtrc1NIbW1XUUtxZGFvWlBoeWxNM2xodmxacm5mU0pxNWsyaVRVQms5NWtKRTUySlBudll3cXJtNzlKLVd5Y01KUk1GR3ktZUwtc1FnWkRkVHBMMzNhbkZyRlJOSjl1ZlR5T25WUkxYLUJKV3VuQzhtdzlvaEpjaG9oYTBVblduaTU4SVFLdldIQjZIdU1RVEJGVnpiMlNkanF0YVdpdHdSQmZuektBUDV4ZWN2eVd4bVI1ZXNrcURuSmw1QXlodHFlaUt3U2JzLVBtdndaeERpTmMxUDhWU1FCZ1BVNkNuVDdzd3JJcEpoZW9lZklSMUpTZ2JwMEcxbmlqRTFyYlhjUTVuU1ZOSS1zWUYyU3FTcjdXWDk0WE9Hd3RTMFVwNlUwX3pGdTItUy1YeEEtLTgtdEtzY250Y3pTTHdXeVpadVh4UkxqREhTZU04Z1dFLXpBVkNzLTRvYmt2ZElXcXdDZlRfSWI4YVZzT2tnZXpVONIBkgNBVV95cUxOdG1lb0wtR2Zaa3NHMjREeHZlS0prckk4c2NnVVEwWnd2N2h5S2J2bFRaTU5rZ083OUNnT3RRUHYwR180bEpFbGRYdXM3TnJyMEw2dXpFdE1rVVdpRHZCSGZ0NEt4UnVTWHprMVNyeVVoWU9qMFRJT2Fpekt1ZFRxVHpobEhPalplRHRqVGNrSUlMU0FLa1ZMMnVmLXg4Z0JvaXJmREJSZEJmY2xGWWM4cW43MEgyMlhRVFlSaXotMUx0WmdCWlZNUnItTzRFUTBuS0F1b2JpeTFoaDcxbHFrT3kxUXlmMHNYYk1iN0dWSHpvMF9CX1dEX0VRRHY2c1hyWmRTSzFtZUgtLWpQUEV3OG13QjU0bGVVSV9tVWozdmlOWjZCQmJiQXlVT1MxbkkwU0hnZkR6eVB2b1RBUTVndzcyc3ItUHlad1dMN05Ra1BMSlAxamk3Q3FfN251VFhwV2IwbFJJOFBIbURaSGxTTFBVazRvcjh3V1R0OGtqdm43UzE5dFZ3S3dNRmJaVTItbGc?oc=5"
-    },
-    {
-     "at": 1797587239000,
-     "id": "a9fc87f1b1e01",
-     "outlet": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxORUtad3N2WEVxb1VDN3cwQ21uUEtyUHZDS0Y4NEpFQ0p0RFlqQ0R6aUplcmxDUklGUXl0Q2l2aVVDSXc3dm1SVFhfT2lkMmZ1VTBhc1lVYWpaZnRSWkF0d2NBU0RDN3dwVUpBYUNnYlMxVVBRclZpcTF1cjNxWVM4d3Y5ZXM4eUFzbktVVDY2dG1jNDI4X1hvSVh5UncwU1NucXIzbi1ZOEVqRzNkbGlITzRlU0IzSE4tNEFYOFI2dzg5MUFGcVJMeWJyVzdsb05CQTRSVDkyYVhlaU5tWHo2cnRxN3hlOEgxSVV6QlBIRXFQLWN2SGU5WjVPRlBSYVVoLUF2SmhLZi1qdTJsdk9kbjZOX3dHclh0ZnM2TWZIUW5CTzZkNlVSNUZoOFdBUU02YTRwaVJGc2w0cEFYNUp3THl6MFpjZDNjWmgw?oc=5"
+     "at": 1797589319000,
+     "id": "r9ef4a6a77994",
+     "outlet": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVdMRE5CZnAzZDV4UTdzYTY3Umt1amNxbHlwV3NROVZOZHo0QVUtMEZqRmlZeHdCdV9IT1NIaGhSUmd0Rl85LWo5VDNLM25Icm9QbzhTSXgyZVlQSkJMUGQzSTVBYVJleTBTcmI1VTZKblFlUEtSWTh2Q2w2N1QxRGFRakxPWnFpOU1UanVQdS1xYmlZS19kdkZGMk5zWmp2YkdBX3MzQm5ZaVk?oc=5"
     }
    ],
-   "last_at": 1797587239000,
+   "last_at": 1797589319000,
    "outlets": [
-    "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-    "الوطن اليوم",
-    "اليوم السابع",
-    "مبتدا"
+    "BBC",
+    "i24NEWS",
+    "الشرق بلومبرغ",
+    "سكاي نيوز عربية"
    ],
-   "title": "ارتفاع أسعار الذهب في مصر.. عيار 21 يسجل 5820 جنيهًا اليوم"
-  },
-  {
-   "first_at": 1797561141000,
-   "id": "s76cbfd587b",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1797561141000,
-     "id": "ad59a1c315005",
-     "outlet": "مانكيش نت",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTVZwR2pYZ1hRSFJodE1uR3NweEFWSF90Wno1bi11dktIY244b1pQVFloZFEyNVA2dFFZTlVkTkhFeU92TklDeTc1UU5ONUxyTjltVGVHY0pSMUFURGtsaXUtTXZnRmc4U3BmeVRaY2VTaVlEbUh3azJkRmJRSnFyb184V1VRd0VWSmYwUlRUUHpmV21rMFBCY2VWeXc1YlhCRHg5SFB1UVIyb29fZjdsY1Qzc01EQVBMSW9wQ1B0bWZ5T21BWm5IRzZ5d2dLMXV3bzRaNGswY1B4Z1B6NXd5UlMzRkEwRG1qX0paZkZVRGdmX2U1b2h3UUlMYUl0Y0RKYjlCelVpWEZSMF9ORlFBYlVUMlVOWEszQ0VOSklULU5kXzNMR3RwUTlaUWpRVTUzTkJjblFONEVKNDRTbmc?oc=5"
-    },
-    {
-     "at": 1797561447000,
-     "id": "ae7de179714a5",
-     "outlet": "بوابة الزهراء الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZlRhZ3I0S0o2V1MtOFZyUkRzUGZDVFI3MWxiM1pqLUVfYjdyNXZKamduNklrM2ljZlduc2w4VmJFN2VrUHRlMDBvSzBPZjFWdEFTOEJRLWFla0VWZy1GNnpXRElka2VJSDZjOTlnMXpXUGxraGlKTzhvRGFlWDZ2blUwMVZ2Qi04TDFRWVVPSUdKeHNwRGR1a29XZGNwNjZWejc1anVFRjdJWEtWd2dHUFRyUFJFZ0NFb3E1ZmlsdTh4V1RJaXVwLTVLSTlzTFZRaUNQQnBTanItUFRobHV2SmtDU0tFazNzRFphN3NvSXpTVWZ2M3l5LXNPa1NGSVJIRUFrcVVFbmo4Ml9GeF93NXotaWZJcFkwRHM5dmc1MVRlS2YyV3FrUW5nNkxta3oxQk1QZkx3R0czQmhqNFhhUzRtcnlzQ2MzY1E?oc=5"
-    },
-    {
-     "at": 1797578641000,
-     "id": "a6502deac8bf9",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5aHZiNjU5SkVmLUtQLVh6ejgxRkRZZ0VkckZsVUg4MzVmMnZhMmNEQy1xUDlJbFN3ZTE4Z29xUW1PVDNH?oc=5"
-    },
-    {
-     "at": 1797587220000,
-     "id": "abcf7ed3769a7",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYm15RjlGQ1p4OTNaUTgxRHpwYVV2WVVsZWtVS1NQeVlkX2hmLVVZLVpJTFU4M0pwNktiUDVneG9rTml3a2dfWjF2M1dIWFFvVXVmVFZR?oc=5"
-    }
-   ],
-   "last_at": 1797587220000,
-   "outlets": [
-    "بوابة الأهرام",
-    "بوابة الزهراء الإخبارية",
-    "جريدة الدستور",
-    "مانكيش نت"
-   ],
-   "title": "الأهلي يواجه الأولمبي والزمالك يلتقي ألعاب دمنهور في دوري سوبر السلة"
+   "title": "1.9 مليار يورو.. أوروبا تفرض غرامة قياسية على \"تيك توك\" بسبب الإدمان"
   },
   {
    "first_at": 1797581760000,
@@ -13802,6 +13880,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797576900000,
+   "id": "sedf545c570",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797576900000,
+     "id": "a7efdc53afabd",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uQjdkM1RNajFPaXRSVVdLdno1RkZvZXNrZ3JpbjhhQzFPOWsybzRyRDdzaVlsbVFDU19lNnU3WmZMWXh4MlJYQXpWd1ZMa1BGS09oaUZWRmJvdDlDb1hr?oc=5"
+    },
+    {
+     "at": 1797587160000,
+     "id": "a3e9641b1670f",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Xb0lGTUpvblk3ZjBvd3ZBSVBRN2d5a01Ub29kWUhWZjhsTU5aVUhMbUZtVTZmVFhBb1BtVWs3NnVMQnZacC1adEliaktleXZ0T1loQnpn?oc=5"
+    },
+    {
+     "at": 1797590323000,
+     "id": "rb48dd83a37fa",
+     "outlet": "موقع الموقع",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMDBfWklOaVpvNUwtU1hCMjNsODlnUktDOHpqclFZeW53TklmR3ZZc0thcGRyZzFzSTlnb3lsbG1YRmlTUTFJU19OT1hBTnIxRmt6d2dQLTk2bXotQXF1azNNOWZJOG5DWHhLY3VuYVh5S2tfU2ZTNzltZHQ4VndINXAtTFZ6aUNUX1BoTDJ3eHdpX3Q2bDk0eXRQc0ZKQWVESlM1d2NMM3hXX3RCOHgyMUV2TXBOZVFLQjdSSjFYd0VEeVA2ckdBeXNzMUZmOXZqQWxfNXIzalNSbDRhdkNDN1Zsa3l5QkZBSjY3dFpHT1VCU3EwR09sRklnWU9MeUFEcVNfVlk5YmtuOFdBZWRCbTk4Qk1ObU1FTFRUMFJfbVVHR1BQSXJWVDNwaVkxRjBlY0pkTTFOd29RVzQ?oc=5"
+    }
+   ],
+   "last_at": 1797590323000,
+   "outlets": [
+    "المصري اليوم",
+    "بوابة الأهرام",
+    "موقع الموقع"
+   ],
+   "title": "مصرع 3 أشقاء وإصابة والدتهم.. انهيار منزل قديم على أسرة أثناء نومها بمنطقة النحال بقنا"
+  },
+  {
    "first_at": 1797536387000,
    "id": "sfadd1ada21",
    "independent_outlets": 3,
@@ -14004,44 +14114,6 @@
     "فرانس 24"
    ],
    "title": "«الحرس الثوري» يعلن تعرض أربع ناقلات لانفجارات في مضيق هرمز"
-  },
-  {
-   "first_at": 1797506354000,
-   "id": "se9ed4bcd03",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797506354000,
-     "id": "rb62dede44d1c",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNWDUtZktQdnRiNENuaVFWa0pGVE5PNS1ISzhLbDRZbDRxMnc0d0R5UGZsQXV6a0xGRDFUdnYwOWxXMFhsc0JWU25ubWlSbGQ0RDludW91MkxvX2JNNWl1cDRDOU1LVkl5blVyUllrSFRlbXlCOEVhcWdackM4c3FBVVVyOVZ1aGgtd3cwNTNBNkJCaUlqOXFmMUp3UmJaOXpRVmphQ3RDcWFzUVJMaUlMaHpma0loaFh6RnF3Z0JJNENqZXNsaFctNnN1MVZSbU5UNlB2RTRBOHdxb2tTWDZOQV9lRkRQUnNTcDN3ZGw0SFFnUU5XbzhqcVJtd2JublNGdzVWRFBYbEQ5LUM5dzkyczlGM0JQTWEyMm5Gb0xLYWZnUDNwM2ZzQmRmcVNHakN0UDdzTmE2TWwxRVNzald6UHRLM3lxUFRkZFBObkt2ejkySng3eEROY0xRVFNnTmt3Uzl5VVM3YXVzOEFvVWo3V3FNblN1aGtSdE1sam53RE1BSl9yeUNxbnZGOVQ3TTZScm1Pdzhvc2Y1OHNjb01UM0dEU2ZXT1NBTlN2SlpsQzU0RzBGalQ0NFlaMnN1bnlrX0g4SEFGT0dBRjNYLTBWYlN2ZE8tenU2X2hJ?oc=5"
-    },
-    {
-     "at": 1797506354000,
-     "id": "ab62dede44d1c",
-     "outlet": "الشرق بلومبرغ",
-     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNWDUtZktQdnRiNENuaVFWa0pGVE5PNS1ISzhLbDRZbDRxMnc0d0R5UGZsQXV6a0xGRDFUdnYwOWxXMFhsc0JWU25ubWlSbGQ0RDludW91MkxvX2JNNWl1cDRDOU1LVkl5blVyUllrSFRlbXlCOEVhcWdackM4c3FBVVVyOVZ1aGgtd3cwNTNBNkJCaUlqOXFmMUp3UmJaOXpRVmphQ3RDcWFzUVJMaUlMaHpma0loaFh6RnF3Z0JJNENqZXNsaFctNnN1MVZSbU5UNlB2RTRBOHdxb2tTWDZOQV9lRkRQUnNTcDN3ZGw0SFFnUU5XbzhqcVJtd2JublNGdzVWRFBYbEQ5LUM5dzkyczlGM0JQTWEyMm5Gb0xLYWZnUDNwM2ZzQmRmcVNHakN0UDdzTmE2TWwxRVNzald6UHRLM3lxUFRkZFBObkt2ejkySng3eEROY0xRVFNnTmt3Uzl5VVM3YXVzOEFvVWo3V3FNblN1aGtSdE1sam53RE1BSl9yeUNxbnZGOVQ3TTZScm1Pdzhvc2Y1OHNjb01UM0dEU2ZXT1NBTlN2SlpsQzU0RzBGalQ0NFlaMnN1bnlrX0g4SEFGT0dBRjNYLTBWYlN2ZE8tenU2X2hJ?oc=5"
-    },
-    {
-     "at": 1797508269000,
-     "id": "a1c4fc61f8f82",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/business/1911969-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%AA%D9%8A%D9%83-%D8%AA%D9%88%D9%83-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9"
-    },
-    {
-     "at": 1797562662000,
-     "id": "a6b0a3f2cd65a",
-     "outlet": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVbHp2VHJncmVaOWVBRGYxLVhNYjhDLVFUZkxqaFJsV1d3Znh4R1h1NTE1V05zbl9KeExoekJOb0NFZWZoc2dHbU9WLVpwcWtpTzJJUEJaZkVKSkdBb1HSAWNBVV95cUxQZVVjT3M2SUVXb3VZVkRmd3RvZ3FGQnlLMkVkWGpsQTloR09jQWhNRTVhZzNCQm5sM1llaFpwNFRkeW1rVzFZdlI5Z1dKREhRLW9mTDdMSEZMZ1RjOEt6Vk9maEk?oc=5"
-    }
-   ],
-   "last_at": 1797562662000,
-   "outlets": [
-    "BBC",
-    "الشرق بلومبرغ",
-    "سكاي نيوز عربية"
-   ],
-   "title": "1.9 مليار يورو.. أوروبا تفرض غرامة قياسية على \"تيك توك\" بسبب الإدمان"
   },
   {
    "first_at": 1797508638000,
@@ -23176,38 +23248,6 @@
     "موقع مصر الإخباري"
    ],
    "title": "«معلومات الوزراء» يطلق مجلة «صوت جيل Z» لتعزيز مشاركة الشباب في الحوار وصناعة القرار"
-  },
-  {
-   "first_at": 1796318574000,
-   "id": "sa6bddb1b9e",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796318574000,
-     "id": "aa8ca8bebb8ee",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqeDVLejFXRE13QUs4akVyRVdNdExOMElTRkw0cHltRUtqQ2RqUkctUUhDSXFWckp3eC1fd2xxNFp4eEN1cGs1WUJXd2kwTkcxaGRpVnhxcDJZYVRn?oc=5"
-    },
-    {
-     "at": 1796322660000,
-     "id": "a7a9747cec456",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPUi1PeThBSWhEQXZfb1hrUmRNdDJ4VENqam05S1hmVXNPX201ZmtoRUI5czJqMmtQUXZWaC0zdVFkOFhzUWFtVjZjZXQ2S3JvVDY5dXNFaF81d1NHZjZ0dzdBUi1RLWEtTlltTWczZVNRQWJVT1ZVbENMd3p0Nk5LMWNlWjdtaEhFMlNZdkw0OUU2b052M1hqNXhtZFgxVDNxaGdEVVN3aEZXWWdnb1l3N25uQWIxbkFPSWk2N2tac2gxa2dUaFV2MTZXb2hpZ3JiZ3lfTUdpanZMMWF6T3psY2pWTFBhdlUyakNNY0dUbUJkMTh3QkFzTmZMOUNpVjN6ZW1BRXA2dWFPSE9peWFJZ095X3NMQTREdUlYUGVvR1RNRFZTUFJ1b21oTVMyVWY0cU5LRzZBdWxGbk9pUEVKRXY4blVnX2owREFVcXFQcFFELUI2ZmpXdjhINVRReEV4bVZJLTdPbHpzcnRrRzJFVVR0Y0pvdTVUOHFYajNGLUt5c0hyRmhBRThvT2xRVjRxcU9ocm90Q21JRVU4VGdjOUJtN0VoczI0cThGbDR30gGoA0FVX3lxTE96azRUN3ZCUzctQVJweFhpSTlGc1R0WmUyUkQxdU9qNmlQa2o0RHpHWVd2V3ZIdzhYQmlheG9IMWVEYzJ1VWE4ZVZjcGdIb0lKRk1yY19nTEEwVGRPNEN3dlNtVG10UGNGcFMwcVZZRmstb2xucGozOXlITElJNzA3dFM0N0hwQi1mRjhzT1RtLUlYVnhoa1lqN201clBuNlBJNnZUSmxYNzRERzdMTHpnb2IwbXhBMV9ySUZCM2J5VXBRWThFSnd6ek1GNE50TndiNjJJdVlTTF81WGt5MjYzS2d3cWZscExnYVByODhiUmdUSEMySjYwRWpYbUx0UVBxcTVhcEJLSmFHVmxEY0tpc3FVRVdRMFE3N1VHdUR0Nk5SMXNjM0NtbG5GUWs4c1RyQXl6N1hIdlYwTW5sR0pMQ3hLeW9VWFdrelBuMGx5N0VqcWFKbnJPZk1lUEJSVnIxVFBWVG1HaDZtXzlUdGdiUFZuc29HWXU4TVU1eV83SUJGU0k1ZFpqQldUZXE0LUlua3B2RWk0MUxIdGJFTmlwT0ZvLTZzcEY?oc=5"
-    },
-    {
-     "at": 1796322816000,
-     "id": "a7656a44f32ba",
-     "outlet": "اوان مصر",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcll1dDJ1OXphbWdhVkFnVVdHSHoxMjZOLXVHZDZpdmFRc2xFZXZDUHFLOFl1Q2c2dklBRzlDUl9VdC1URVh6Z3JySVQ2ekxYUXRKUkJMOGpfaHBqdm9Xc3h1SjN0RFdVOEtlb1g2Vy0tZFViOUsxVnhZb2JOYWttaGFzX1p5QzBEUUc4RmtUNWwzaDBVZ2t4RDdHSGJIdFZEN2Ewd0ZTRTNlWi1UeFp6YTd1WFVkMi1rbWRLODBTRW5XRUg4UEU5RXpBeE1iSVVxYmh5TGMxcmJ0RXlhZHUxM2h3SnExaEs3LTNMVFhseEstTUQ1RW84TllFNWRaTjRRNm90M09uTnZ1VGUtZ1Fwa0hrdDZNZm9tc0VhMlctczhsalQ4UE9jSl9fV0U4RDNpaHBmbVd4TlJEOGgyVGJrYzR5eTBCMVlN?oc=5"
-    }
-   ],
-   "last_at": 1796322816000,
-   "outlets": [
-    "الوطن",
-    "اليوم السابع",
-    "اوان مصر"
-   ],
-   "title": "لجنة الحكام ترد على بيان الجونة: 4 أسباب تؤكد صحة هدف عدي الدباغ"
   }
  ]
 }
