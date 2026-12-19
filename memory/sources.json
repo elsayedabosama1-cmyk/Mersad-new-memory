@@ -3,10 +3,170 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "تحقيقات وتقارير",
+   "id": "src-581c5dbea6",
+   "mode": "auto",
+   "name": "رصيف22",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-f2e516bd41",
+   "mode": "auto",
+   "name": "جريدة المال",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "البورصة",
+   "id": "src-beb6f816e4",
+   "mode": "auto",
+   "name": "Pioneers Misr",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "ريل",
    "id": "src-fdf99e1b33",
    "mode": "auto",
    "name": "القاهرة الإخبارية (يوتيوب)",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "محافظات",
+   "id": "src-d02df9f796",
+   "mode": "auto",
+   "name": "elghad.news",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "تعليم",
+   "id": "src-a6d8d71f68",
+   "mode": "auto",
+   "name": "موقع في الجامعة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "سياسة وبرلمان",
+   "id": "src-e12060f2a6",
+   "mode": "auto",
+   "name": "تحيا مصر",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "مقالات",
+   "id": "src-72829e9534",
+   "mode": "auto",
+   "name": "أخبار الغد",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "src-0846d4e132",
+   "mode": "auto",
+   "name": "الجزيرة (يوتيوب)",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "شؤون إسرائيلية",
+   "id": "src-e4dcd9fd99",
+   "mode": "auto",
+   "name": "i24NEWS",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "شؤون إسرائيلية",
+   "id": "src-897500cc54",
+   "mode": "auto",
+   "name": "Copts United",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-c830933087",
+   "mode": "auto",
+   "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-811afa2769",
+   "mode": "auto",
+   "name": "FilGoal",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "سياسة وبرلمان",
+   "id": "src-d2c7131a3e",
+   "mode": "auto",
+   "name": "جريدة الدستور",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-5bfb1e6aa7",
+   "mode": "auto",
+   "name": "DW عربية",
    "ok_last_run": null
   },
   {
@@ -35,50 +195,18 @@
   },
   {
    "active": true,
+   "cat": "رياضة",
+   "id": "src-993fd65ef2",
+   "mode": "auto",
+   "name": "www.mltzm.com",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-d6a87359f5",
    "mode": "auto",
    "name": "الشرق بلومبرغ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-d2c7131a3e",
-   "mode": "auto",
-   "name": "جريدة الدستور",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
-   "mode": "auto",
-   "name": "الشرق الأوسط",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-f2e516bd41",
-   "mode": "auto",
-   "name": "جريدة المال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "ريل",
-   "id": "src-0846d4e132",
-   "mode": "auto",
-   "name": "الجزيرة (يوتيوب)",
    "ok_last_run": null
   },
   {
@@ -123,34 +251,10 @@
   },
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-3141b06f11",
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
    "mode": "auto",
-   "name": "المصري اليوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-c830933087",
-   "mode": "auto",
-   "name": "فرانس 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
-   "mode": "auto",
-   "name": "يورونيوز عربي",
+   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -187,22 +291,6 @@
   },
   {
    "active": true,
-   "cat": "محافظات",
-   "id": "src-d02df9f796",
-   "mode": "auto",
-   "name": "elghad.news",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "شؤون إسرائيلية",
-   "id": "src-e4dcd9fd99",
-   "mode": "auto",
-   "name": "i24NEWS",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "شؤون إسرائيلية",
    "id": "src-0c3232ca96",
    "mode": "auto",
@@ -211,18 +299,10 @@
   },
   {
    "active": true,
-   "cat": "مقالات",
-   "id": "src-72829e9534",
-   "mode": "auto",
-   "name": "أخبار الغد",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "البورصة",
-   "id": "src-993fd65ef2",
+   "id": "src-0c25ee9d4e",
    "mode": "auto",
-   "name": "www.mltzm.com",
+   "name": "الاقتصادي نيوز",
    "ok_last_run": null
   },
   {
@@ -299,6 +379,14 @@
   },
   {
    "active": true,
+   "cat": "محافظات",
+   "id": "src-51ae2bdb0e",
+   "mode": "auto",
+   "name": "صحيفة الوئام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "حوادث وقضايا",
    "id": "src-caea83cd2d",
    "mode": "auto",
@@ -335,14 +423,6 @@
    "id": "src-c71e2a3239",
    "mode": "auto",
    "name": "الوطن سبورت",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-811afa2769",
-   "mode": "auto",
-   "name": "FilGoal",
    "ok_last_run": null
   },
   {
@@ -419,10 +499,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-9970632f55",
+   "cat": "صحة",
+   "id": "src-f5e0681997",
    "mode": "auto",
-   "name": "العربية",
+   "name": "جريدة الديار",
    "ok_last_run": null
   },
   {
@@ -431,14 +511,6 @@
    "id": "src-4d55fe1dda",
    "mode": "auto",
    "name": "جريدة القدس",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "تحقيقات وتقارير",
-   "id": "src-581c5dbea6",
-   "mode": "auto",
-   "name": "رصيف22",
    "ok_last_run": null
   },
   {
@@ -455,14 +527,6 @@
    "id": "src-2280e092aa",
    "mode": "auto",
    "name": "studio.dostor.org",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-897500cc54",
-   "mode": "auto",
-   "name": "Copts United",
    "ok_last_run": null
   },
   {
@@ -507,10 +571,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-5bfb1e6aa7",
+   "cat": "صحة",
+   "id": "src-ba362ea6bb",
    "mode": "auto",
-   "name": "DW عربية",
+   "name": "Kechpresse",
    "ok_last_run": null
   },
   {
@@ -527,14 +591,6 @@
    "id": "src-39cfa28036",
    "mode": "auto",
    "name": "Agenzia Nova",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
-   "mode": "auto",
-   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -595,6 +651,30 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "ريل",
+   "id": "src-4253cec3f2",
+   "mode": "auto",
+   "name": "MBC مصر (يوتيوب)",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-72df2493e3",
+   "mode": "auto",
+   "name": "www.amad.ps",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "رياضة",
    "id": "src-1b9474660c",
    "mode": "auto",
@@ -619,14 +699,6 @@
   },
   {
    "active": true,
-   "cat": "ريل",
-   "id": "src-4253cec3f2",
-   "mode": "auto",
-   "name": "MBC مصر (يوتيوب)",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-b282acfaaf",
    "mode": "auto",
@@ -643,26 +715,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "شؤون دولية",
    "id": "src-cc0e3dcff9",
    "mode": "auto",
    "name": "وكالة الأنباء العمانية (العمانية)",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "سياسة وبرلمان",
-   "id": "src-e12060f2a6",
-   "mode": "auto",
-   "name": "تحيا مصر",
    "ok_last_run": null
   },
   {
@@ -675,10 +731,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-156501fe47",
+   "cat": "أخبار عربية",
+   "id": "src-6da74243cb",
    "mode": "auto",
-   "name": "جريدة البورصة",
+   "name": "ARABNEWS24.CA",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-71b130baea",
+   "mode": "auto",
+   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -715,14 +779,6 @@
   },
   {
    "active": true,
-   "cat": "مقالات",
-   "id": "src-51ae2bdb0e",
-   "mode": "auto",
-   "name": "صحيفة الوئام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "شؤون دولية",
    "id": "src-cfba4d1b58",
    "mode": "auto",
@@ -735,6 +791,14 @@
    "id": "src-c279c18b7f",
    "mode": "auto",
    "name": "عربي21",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "تكنولوجيا",
+   "id": "src-c8911ce672",
+   "mode": "auto",
+   "name": "جريدة العدد الاول",
    "ok_last_run": null
   },
   {
@@ -803,14 +867,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-2dc8cd6109",
-   "mode": "auto",
-   "name": "جريدة الشرق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "شؤون دولية",
    "id": "src-339676767a",
    "mode": "auto",
@@ -851,30 +907,6 @@
   },
   {
    "active": true,
-   "cat": "شؤون دولية",
-   "id": "src-36d84677e0",
-   "mode": "auto",
-   "name": "Hespress",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-8a021948bb",
-   "mode": "auto",
-   "name": "الكويت بوست",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "سياسة وبرلمان",
-   "id": "src-1d57a17a6d",
-   "mode": "auto",
-   "name": "برلمانى",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "رياضة",
    "id": "src-3f4a07ea15",
    "mode": "auto",
@@ -883,26 +915,10 @@
   },
   {
    "active": true,
-   "cat": "البورصة",
-   "id": "src-ca03018bde",
-   "mode": "auto",
-   "name": "صحيفة مال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "صحة",
    "id": "src-16e8ea89b6",
    "mode": "auto",
    "name": "بوابة الوفد الإلكترونية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -1036,14 +1052,6 @@
   {
    "active": true,
    "cat": "صحة",
-   "id": "src-ba362ea6bb",
-   "mode": "auto",
-   "name": "Kechpresse",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
    "id": "src-82da67b211",
    "mode": "auto",
    "name": "Facebook",
@@ -1063,6 +1071,14 @@
    "id": "src-afecb6133c",
    "mode": "auto",
    "name": "إيجي إن 16 ديسمبر 2026؛ اليوم السابع 16 ديسمبر 2026؛ الهيئة العامة للاستعلامات 16 ديسمبر 2026؛ مباشر 16 ديسمبر 2026",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-ca03018bde",
+   "mode": "auto",
+   "name": "صحيفة مال",
    "ok_last_run": null
   },
   {
