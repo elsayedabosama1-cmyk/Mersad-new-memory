@@ -3,6 +3,46 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-156501fe47",
+   "mode": "auto",
+   "name": "جريدة البورصة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-c830933087",
+   "mode": "auto",
+   "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "شؤون دولية",
+   "id": "src-613d6cb854",
+   "mode": "auto",
+   "name": "سانا",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "محافظات",
    "id": "src-097f7f47a1",
    "mode": "auto",
@@ -31,6 +71,22 @@
    "id": "src-9fe83a08ee",
    "mode": "auto",
    "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-c73392d728",
+   "mode": "auto",
+   "name": "بوابة الأهرام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-82da67b211",
+   "mode": "auto",
+   "name": "Facebook",
    "ok_last_run": null
   },
   {
@@ -67,6 +123,14 @@
   },
   {
    "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-7909c6eff4",
+   "mode": "auto",
+   "name": "البوابة نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "سياسة وبرلمان",
    "id": "src-45eae413ec",
    "mode": "auto",
@@ -87,30 +151,6 @@
    "id": "src-2c3490d28e",
    "mode": "auto",
    "name": "بوابة دار المعارف",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-c830933087",
-   "mode": "auto",
-   "name": "فرانس 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-3141b06f11",
-   "mode": "auto",
-   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -331,6 +371,14 @@
   },
   {
    "active": true,
+   "cat": "شؤون دولية",
+   "id": "src-339676767a",
+   "mode": "auto",
+   "name": "NHKニュース",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-e9acd41863",
    "mode": "auto",
@@ -367,14 +415,6 @@
    "id": "src-fbd758bae0",
    "mode": "auto",
    "name": "بترونيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "شؤون دولية",
-   "id": "src-613d6cb854",
-   "mode": "auto",
-   "name": "سانا",
    "ok_last_run": null
   },
   {
@@ -563,26 +603,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-2280e092aa",
-   "mode": "auto",
-   "name": "studio.dostor.org",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "شؤون دولية",
    "id": "src-e089e56804",
    "mode": "auto",
    "name": "Reuters",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "شؤون دولية",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -811,14 +835,6 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-7bc633574e",
-   "mode": "auto",
-   "name": "أقرأ 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "صحة",
    "id": "src-dcdf767753",
    "mode": "auto",
@@ -915,14 +931,6 @@
   },
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-7a466b92db",
-   "mode": "auto",
-   "name": "المصدر",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "صحة",
    "id": "src-a77dbe370d",
    "mode": "auto",
@@ -947,6 +955,14 @@
   },
   {
    "active": true,
+   "cat": "تكنولوجيا",
+   "id": "src-7bc633574e",
+   "mode": "auto",
+   "name": "أقرأ 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "صحة",
    "id": "src-2b2f6ea3a4",
    "mode": "auto",
@@ -959,14 +975,6 @@
    "id": "src-ba362ea6bb",
    "mode": "auto",
    "name": "Kechpresse",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-82da67b211",
-   "mode": "auto",
-   "name": "Facebook",
    "ok_last_run": null
   },
   {
@@ -1095,14 +1103,6 @@
    "id": "src-34a3b15ceb",
    "mode": "auto",
    "name": "الحق والضلال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "تكنولوجيا",
-   "id": "src-7909c6eff4",
-   "mode": "auto",
-   "name": "البوابة نيوز",
    "ok_last_run": null
   },
   {
