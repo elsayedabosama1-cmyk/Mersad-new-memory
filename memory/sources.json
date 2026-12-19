@@ -12,9 +12,9 @@
   {
    "active": true,
    "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "id": "src-cc671674a7",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
@@ -28,9 +28,17 @@
   {
    "active": true,
    "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "id": "src-9fe83a08ee",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -51,10 +59,10 @@
   },
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-3141b06f11",
+   "cat": "محافظات",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -63,14 +71,6 @@
    "id": "src-eb3dadc736",
    "mode": "auto",
    "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -187,6 +187,14 @@
   },
   {
    "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-b282acfaaf",
+   "mode": "auto",
+   "name": "بوابة أخبار اليوم الإلكترونية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "رياضة",
    "id": "src-811afa2769",
    "mode": "auto",
@@ -251,10 +259,26 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-c830933087",
    "mode": "auto",
    "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-2280e092aa",
+   "mode": "auto",
+   "name": "studio.dostor.org",
    "ok_last_run": null
   },
   {
@@ -327,14 +351,6 @@
    "id": "src-897500cc54",
    "mode": "auto",
    "name": "Copts United",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -455,14 +471,6 @@
    "id": "src-81c99eb19b",
    "mode": "auto",
    "name": "الزمالك اليوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-b282acfaaf",
-   "mode": "auto",
-   "name": "بوابة أخبار اليوم الإلكترونية",
    "ok_last_run": null
   },
   {
@@ -603,14 +611,6 @@
   },
   {
    "active": true,
-   "cat": "شؤون دولية",
-   "id": "src-9f4ff5e202",
-   "mode": "auto",
-   "name": "France 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-993fd65ef2",
    "mode": "auto",
@@ -631,6 +631,14 @@
    "id": "src-a278a603c8",
    "mode": "auto",
    "name": "البورصة نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-9af8e58b7e",
+   "mode": "auto",
+   "name": "جريدة الأهالي المصرية",
    "ok_last_run": null
   },
   {
