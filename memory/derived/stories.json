@@ -1,5 +1,5 @@
 {
- "items_considered": 24659,
+ "items_considered": 24735,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -211,9 +211,15 @@
      "id": "ae2399a785c28",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcXRHbVdsZnRKNmg2dnFhUWpMNVB3d3loRU92bXRDVGp5TjlNVmhPUUhXcG1NRUwyZVBJejUtNGRxdUtCX0JUY3ZyWm55a0psdVcwcGZR?oc=5"
+    },
+    {
+     "at": 1797683760000,
+     "id": "r123405353224",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43cnpWX2Y2WEhnWG94b0oyMjZ0ZExJX05HdTlxWFNadVdGV3lwUU5aUEVXMm03TXBYaE5FSHZyQ2pDMVRHa0Nz?oc=5"
     }
    ],
-   "last_at": 1797679860000,
+   "last_at": 1797683760000,
    "outlets": [
     "Copts United",
     "https://www.elzmannews.com/",
@@ -3288,6 +3294,12 @@
     {
      "at": 1797646200000,
      "id": "rf71f4ccbb0b2",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hVG9rMFd4WTV1NWYwVzhhbU1WUGdkYndsemJXcEtuOExuamU2c3lLd3ROVElqSmx5WFFDWE13Y1NZUzRyYzFEM0FoSUxsRU1QSUtGS1VDbkg3QTY1VlNz?oc=5"
+    },
+    {
+     "at": 1797646200000,
+     "id": "af71f4ccbb0b2",
      "outlet": "المصري اليوم",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hVG9rMFd4WTV1NWYwVzhhbU1WUGdkYndsemJXcEtuOExuamU2c3lLd3ROVElqSmx5WFFDWE13Y1NZUzRyYzFEM0FoSUxsRU1QSUtGS1VDbkg3QTY1VlNz?oc=5"
     },
@@ -10407,6 +10419,45 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797627369000,
+   "id": "sdab2673837",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797627369000,
+     "id": "a40b412d8e1d1",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261218-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%82%D8%B1-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%86%D8%AC%D8%A7%D8%A9-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%D8%A7%D8%AA-%D8%AD%D8%AC%D8%A8-%D8%A7%D9%84%D8%AB%D9%82%D8%A9"
+    },
+    {
+     "at": 1797667990000,
+     "id": "ac6be8cd2ad85",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/19/2014569"
+    },
+    {
+     "at": 1797669322000,
+     "id": "a97082d35d688",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/19/france-has-a-budget-for-2027-sebastien-lecornus-winning-bet"
+    },
+    {
+     "at": 1797685235000,
+     "id": "r99eb2da666c9",
+     "outlet": "القاهرة الإخبارية (يوتيوب)",
+     "url": "https://www.youtube.com/shorts/ovVne6FfsCo"
+    }
+   ],
+   "last_at": 1797685235000,
+   "outlets": [
+    "البورصة نيوز",
+    "القاهرة الإخبارية (يوتيوب)",
+    "فرانس 24",
+    "يورونيوز عربي"
+   ],
+   "title": "🔴 فرنسا: الحكومة تقر ميزانية 2027 بعد نجاتها من جميع اقتراحات حجب الثقة"
+  },
+  {
    "first_at": 1797616642000,
    "id": "s4bd7f675b3",
    "independent_outlets": 4,
@@ -15915,38 +15966,6 @@
     "بوابة الشروق"
    ],
    "title": "مصر تبدأ صياغة وثيقتها الوطنية للتكيف مع التغيرات المناخية.. وإنجاز 70%"
-  },
-  {
-   "first_at": 1797627369000,
-   "id": "sdab2673837",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797627369000,
-     "id": "a40b412d8e1d1",
-     "outlet": "فرانس 24",
-     "url": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261218-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%82%D8%B1-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%86%D8%AC%D8%A7%D8%A9-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%D8%A7%D8%AA-%D8%AD%D8%AC%D8%A8-%D8%A7%D9%84%D8%AB%D9%82%D8%A9"
-    },
-    {
-     "at": 1797667990000,
-     "id": "ac6be8cd2ad85",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/19/2014569"
-    },
-    {
-     "at": 1797669322000,
-     "id": "a97082d35d688",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/2026/12/19/france-has-a-budget-for-2027-sebastien-lecornus-winning-bet"
-    }
-   ],
-   "last_at": 1797669322000,
-   "outlets": [
-    "البورصة نيوز",
-    "فرانس 24",
-    "يورونيوز عربي"
-   ],
-   "title": "🔴 فرنسا: الحكومة تقر ميزانية 2027 بعد نجاتها من جميع اقتراحات حجب الثقة"
   },
   {
    "first_at": 1797627300000,
