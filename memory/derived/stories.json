@@ -1,5 +1,5 @@
 {
- "items_considered": 23414,
+ "items_considered": 23451,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2282,6 +2282,12 @@
     {
      "at": 1797618420000,
      "id": "aa04776524dfb",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdGkxaHBzR09kVGZ6MkhKOUppMmwzMGVDYjVhWi1LdXRnTFFGNmwzalZ2dXJqbDRad2I3VmpkMmZ1dHRfUlpLWlFtWWpBSVd0SXBRTlh3?oc=5"
+    },
+    {
+     "at": 1797618420000,
+     "id": "ra04776524dfb",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdGkxaHBzR09kVGZ6MkhKOUppMmwzMGVDYjVhWi1LdXRnTFFGNmwzalZ2dXJqbDRad2I3VmpkMmZ1dHRfUlpLWlFtWWpBSVd0SXBRTlh3?oc=5"
     },
@@ -14719,6 +14725,50 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797631200000,
+   "id": "sbb1fec18d1",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797631200000,
+     "id": "r8303a225e340",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNczVHeTVGQTduQmdBemN0WjlUamZueFNxQVNDcWtTbW1HbURndnJJNUY2XzI5ZDNsNzZjQXpYVWJxdTBEMUc2V1FpSmlZU2NqVm5BczZtQ2sxd0NOUnRkcXAwNno2cHhxSk1DWW1jVGM1WGFTcktXdE1EZkczanZMSHNvUjRJRnZOQ25WOXBYaGtybEpSVVNBa2JIb0R6SXp1UXh3R2FHdGVBUXBYTXBHdjJjWkNOMHI0T3RILXRPZUx6M0hSamJoU3dPcW1UYUgwMkJLNVhtVzlnQ0dGaFJlb09rQmdGUVlsM1BTZ29nUFJma1JUbWM4Q01JalJkWnNwZ2VDSVRVOW9aa0RocVVYNU1iR1RhdjNldHZqaEFycFRlV3pRTnVRVk5UY0lRM0FqVG52dFVlcTRyOTNXUGhkV0FiZ2pzV3c4am9CRzB1cXhueFEzUWRvUXctVE9wVlRCUEtKZzdnQmVDWlY5dmZ2TzFQZXdyc0JpbnlQdjBEZDNOYjdyNUZGTG9aVjBVampMYVE2LThkVFU3V3l1WHRmOHk1WTVUSm5Qbm1sQzdPV0gyUHlSZTZR0gGyA0FVX3lxTFBiQVBLSi1pZW5kQ2VWekd3TnlULXQ1V0NSM0NvN3VCOHh6ZzhRbWdWcWZfb0lqS0pmTGZZVDN6U3NMTXpOWkczeFluTjVROTloQkJtVXBmMV9STWQ4MHpmNE5QSVlmMDhQdFBXaDR1TTNUYVhyR2VvWnVUbVEzRUJiOHdaY3ZZT2FyQmRiTGloUGFMeUE5RGxONVkzUk9CdnphVUdOdDg4Z2xfMmczVzA0UTN4NWJoZHVPb05GYWVNYnprZ3BteDFwclBxMnZmdGM3NDh2MXNNaTE0VVAyc201U3VGX0ZwaWx2cVZGWUZqODNFV2FXOW1QY1NROTFVMkUtWUJhUE1YY0FHSDBxT3hLZ0VYUUticG0wVGUzdVZCNTNJSmtjWmJOTXMtcVNvR2UxTlhlVnhjeFB1ZTZ2TXR6TWxsZk5NRU1CZHFEY1J5OXdLQ20zR3RJLV9waGpsX1BxS1hNN0xaNkVZY1pNMUtqUXFQOTctZ3ljN1pvZ3o2VDFzMktlRW1BWHBlQkVUYW0wS3NuQnBfeVk0NTl5UUJKMnBvZ0xUdUVsbHVYaFI4MHhB?oc=5"
+    },
+    {
+     "at": 1797631200000,
+     "id": "re6dbd963dcb3",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQOVNSVkZZdEFqWnJQT1pmZ2xSd1hJQkRkR0JjR1FjcDlkaWFkNGhQMUViZUwtcGd6U1NDcnNtWm40QWdHS3ZINy1NTXl0enJmVDAtM1BkZzZOXzhkU1ZKV1V0WExKUmNudVowWUNrZmkzT0FZZmxaM1VRc2RxT3lDY2RuSGEtV3o1dThLS3U4d2xyWFpjbFZGdlNxQkJtS2xTbDBIaF9sRG1MOTFQb0tDTXFaSk1MclZtT3J5THl2b3RVdVU5anBPMXVBcXdEWFIxMjRSTG5QLWFXVGxEMDRoeWdlT3JPaXc0c05uZURvR3pydkhLOVRnYVctOFBaaExCMEd3d1hlZFNJZVIwaXVsVmhzNGtpeDNLaXZzZmdzUjh5QklfeDVpR19KWHFPdU5sM3dJaGJ2NGtRaWdZX3VqMk1uRWNvMHAtQUhqbmhxMS1zamZxVWJ6b3dPZnJkUEs2VFFrdk1jOXV1R0hJQWRNekQ2THNpTWRBdWVFUUprMzdZLUN1NkZGUTdQWkRNN0Q0dERfeWt0S2NpRFhFVWdFQmRpTUNQWnJfNkRaQkZrYUo4Z0tvNjh3bVY4ZVJCY1NQbXRtaHFza0k1Zw?oc=5"
+    },
+    {
+     "at": 1797634800000,
+     "id": "a2907f2cd741f",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOT3dTbndwbTNJN0xWcDJGS0h5WHREbW5FaG9WUjZfa3JZV3JtVGNpR2VWeGdLVzZuSXhRWFFfckZTZGhnc3UtdHZLaVkyT05BX2hPRFlnTzJhRXVubGZnYXhuaC1kNU9NUUQ5UFlERTNUSlgydDkzRzV5UVEyMXFqQXBwTzlOUjI1ano3b0J3U2Y3ZUVLQnZHcXdUTnpRdUxWQzRWRVpxV0JiZG9VTEtWUEE1SmtmUDF0M1FyY01MZXZxeE5LS3FYdkl6a2tPc1dGanQ1YmdSY0ZHbkdVcWptNk0yQTQ5UnczS09UbFdoNVhFN1pwNUNnM0Zsa3FUWmxmcE1rVjJkOEpCLUZIdzNSSW9RalpYUk1Yd0JOLWx5UEZsLUVzdmE3WDhpdGpxMm51TFNZaUZFeXZRTmhRVFdKS1ZTWXNTcnJzS24ycHdOX00tWFBkNWNwSHF2Y0ZKUWJTUUc4dUJqNXZTNmVMR3EyUE1uR1FQTGvSAfICQVVfeXFMTWNqSlRsTVI4NXJGaURudWwtWFNmUVU1UzRqdGQ2U3ViZFFwZEVBU1FDR3plSENVa2xZVTNJTzVvMTl6TXl5UXBGT18wRDl2dDMxYlppSjAwVm5BT3c3NUlQcGV3VUVrT1RLRUFUcGpuVmx0U2hEV1ZBTGRNSldxTy16SGpwOVE1dHpveUh0VGkwQjBjVUFkRVRETENqN0owTk5zOG5BUklRZ1FnRlR4YXpLcXF1VW5sVXRVRTlFTTZDbG4tZHZzdUVUWTNndjhVbld4cE50ck1MWmtnSkdyczByZWNBd3NhT2VLdTNhemdYSjRLMnNJQ3N6TDdnYjBCTFMzWWtMdlY3dk96bnJCcUxCVXlzUFQ5TnJkUlM5UXYzQ1c3MzktSDRZLVJnZjNiU1NESEdHX0hKNnRWamREWi10VWktU0NRVUhUQ0RsS1J6U0FHOVBxZjdobGphVWxhX25wVklZOFJCUmZuWkc3NEQwQQ?oc=5"
+    },
+    {
+     "at": 1797634800000,
+     "id": "r91d05d34ba92",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iTXZuVGwycGhYQUtybDU2RnNKSURvVkp2a1RDVVpKamdmMzZPR1RuZDJHS1RidlI2RE9zUmZjTlB0OVJMR3Bv?oc=5"
+    },
+    {
+     "at": 1797636540000,
+     "id": "r1cc93f99cf2f",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwcFFIM3hPR19fdW16NV9rdVZzVll3UjY1cVFiQ0oyVmpwa1FiNmc0RGh6YkEydHBGRDRTc1hhYVJIeGhaeDBmVWozWnV2SXA2eFpMQnFNaU1JSEx6Zndr?oc=5"
+    }
+   ],
+   "last_at": 1797636540000,
+   "outlets": [
+    "المصري اليوم",
+    "اليوم السابع",
+    "صدى البلد"
+   ],
+   "title": "سعر الدولار مقابل الجنيه اليوم السبت 19 ديسمبر 2026.. اعرف الأسعار فى 8 بنوك"
+  },
+  {
    "first_at": 1797592063000,
    "id": "s9cf7b305a5",
    "independent_outlets": 3,
@@ -23639,50 +23689,6 @@
     "اليوم السابع"
    ],
    "title": "بعد انقطاع 15 عاما.. رحلات مصر للطيران تهبط لأول مرة بمطار دمشق الدولى"
-  },
-  {
-   "first_at": 1796364060000,
-   "id": "sb2f5236369",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796364060000,
-     "id": "a4d4c43633e65",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51N3BCUUxWT0pvald2aUdtU3VtV1ZFTDRtVHBZdEVvZWVtOXp6YnFKSy1WQmhmWGNNRXFxc3JvVXAtZHZ1MkRXWG9vZEZZc0E2T2pBakpzZzlDS240V2JF?oc=5"
-    },
-    {
-     "at": 1796364453000,
-     "id": "a570da99f5ce2",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GOHNVNlJmdC1BbUFEYlNXa29kZ3Rya2ZpbmNXZzRFWVg2WTQ0SWNXZ2w3UEJqRnZHUGpzVjJtdlNZeHNPcWgyeFRiSkltMERsOEUw?oc=5"
-    },
-    {
-     "at": 1796365577000,
-     "id": "a577c5f759e40",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OMTJ0ak5oS3ZpSUR4RVI5MmgySk82cjlMb1gySkFUYy1qUHpNUWpqV0pzdnJYNUlSZjh6RTJCQXhwR1JiR2ZDdVFuREtRV1pyTGM0?oc=5"
-    },
-    {
-     "at": 1796370175000,
-     "id": "ab04647eb8c7a",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UTUFZUS1IcjJFYmVHNGpLeGluU0ZZYjFMa3JNcnluY01taDNaOXhoR2RsaW40dHZQRUM5blphVlhCZDlU?oc=5"
-    },
-    {
-     "at": 1796387738000,
-     "id": "a52f1f2af3d1e",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE11QkRXYlROUGhQVmpOdXZBdnlPSHlpbmxvZ3RpNDNuakpxZjE5dFR4WWxpaE5paGplZTdJNFlyclpzSExW?oc=5"
-    }
-   ],
-   "last_at": 1796387738000,
-   "outlets": [
-    "المصري اليوم",
-    "جريدة الدستور",
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "أسعار الخضار والفاكهة في أسواق الإسكندرية اليوم الجمعة 4 ديسمبر 2026"
   }
  ]
 }
