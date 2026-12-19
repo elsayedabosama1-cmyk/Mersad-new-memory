@@ -3,18 +3,18 @@
  "sources": [
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
+   "cat": "رياضة",
+   "id": "src-811afa2769",
    "mode": "auto",
-   "name": "Masrawy",
+   "name": "FilGoal",
    "ok_last_run": null
   },
   {
@@ -23,6 +23,38 @@
    "id": "src-cc671674a7",
    "mode": "auto",
    "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-1c07652d31",
+   "mode": "auto",
+   "name": "فيتو",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-77c4873ff9",
+   "mode": "auto",
+   "name": "الهيئة العامة للاستعلامات",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -43,10 +75,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "cat": "أسعار الذهب",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-71b130baea",
+   "mode": "auto",
+   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -60,25 +100,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-f2e516bd41",
    "mode": "auto",
    "name": "جريدة المال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-811afa2769",
-   "mode": "auto",
-   "name": "FilGoal",
    "ok_last_run": null
   },
   {
@@ -95,6 +119,22 @@
    "id": "src-3141b06f11",
    "mode": "auto",
    "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-82da67b211",
+   "mode": "auto",
+   "name": "Facebook",
    "ok_last_run": null
   },
   {
@@ -131,26 +171,10 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-a278a603c8",
    "mode": "auto",
    "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -183,14 +207,6 @@
    "id": "src-213a906160",
    "mode": "auto",
    "name": "BBC",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-097f7f47a1",
-   "mode": "auto",
-   "name": "الهيئة الوطنية للإعلام",
    "ok_last_run": null
   },
   {
@@ -247,14 +263,6 @@
    "id": "src-56344a832e",
    "mode": "auto",
    "name": "إكسترا نيوز (يوتيوب)",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-1c07652d31",
-   "mode": "auto",
-   "name": "فيتو",
    "ok_last_run": null
   },
   {
@@ -587,6 +595,14 @@
   },
   {
    "active": true,
+   "cat": "صحة",
+   "id": "src-097f7f47a1",
+   "mode": "auto",
+   "name": "الهيئة الوطنية للإعلام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "تكنولوجيا",
    "id": "src-7bc633574e",
    "mode": "auto",
@@ -623,14 +639,6 @@
    "id": "src-ba362ea6bb",
    "mode": "auto",
    "name": "Kechpresse",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-82da67b211",
-   "mode": "auto",
-   "name": "Facebook",
    "ok_last_run": null
   },
   {
@@ -751,14 +759,6 @@
    "id": "src-b05a2c187e",
    "mode": "auto",
    "name": "البنك المركزي المصري؛ اليوم السابع 11 ديسمبر 2026؛ وطني 16 ديسمبر 2026؛ اقتصاد بلس 15 ديسمبر 2026؛ بيان صندوق النقد الدولي 12 ديسمبر 2026",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-3ab1212802",
-   "mode": "auto",
-   "name": "أمد للإعلام",
    "ok_last_run": null
   },
   {

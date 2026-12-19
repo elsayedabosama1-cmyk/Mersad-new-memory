@@ -1,5 +1,5 @@
 {
- "items_considered": 25087,
+ "items_considered": 25111,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -3452,9 +3452,15 @@
      "id": "a961b8f3be76b",
      "outlet": "المصري اليوم",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNXhhN3hjWkFHejlBS0JVR0lOMVVmekFMaG4wT252RWJ3MFZ4VnNEUURNS3JlVGlVQTZKWXgtaHBXcnhwMDBwTWlxU0UxZ2c1czVwb3R5OXhVZm1tWmlZ?oc=5"
+    },
+    {
+     "at": 1797703200000,
+     "id": "a474f9ec9598e",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPNzJiRU5rY1VGVnV3Z0Zvc2gwWGxnX1pTaE1oZnA0WDhVNGlDbnhRc08xSkZGb2RkVmNVajFDMTJUVW5EdmNoMkNFTmg4N1ljcVduSHZnMUdjVFVBVVFPQ3FqampVT3JmSTV0WGRHRm1wVVFYd19PRldRSmJhRHlzRDVMRkNwdlpWZTRLMmhKdlVzQ2NGekNkWTZXUlpmRkszM1RqajM0aTF1SU9BY1hySUl0Q0FKTnJXYWdTZ0RjaHZvMF9fQkJMZW1QT2xOSGUwR0VEbVJZeFdVVjFHRkhRZUNjaU5yZGNYa2FoaXpSTDBXcEJoa0sxNnBVV3VyTDBsMWMtN2Q4eTFZU29ZRlVDMWVjcDg1OGRvdUZHT2xsRTJuYW1ua1ZDNGw0MmZxVUNSc0hZYTNnX0tsMWVrbFd1VXlGNExxakJrY3ZYVmhMeGhZT1JNVnB4NlVaYWl2WFNfOHl1Z0tSZmttUlNnaU0zOG130gHsAkFVX3lxTFBJY3VOVzNUY2VodVBMdTNxb3cwRVk3MlE2VnU5VmpiV0xaQmhlZTNfSFotWElqTW9kOFFPalpreGNQZ0t4V0pJQ3VJTU5UaFVweTQ3OEE5RnRkbkhzTGFDbEZ6Um1paGVsdXpZY2swR2ZCWXpHMUd6RDRJLXY4dXJLQUtyT20yYzQwNG9RZmhwN3FtdFkxV2xPbXpVUDgxMzEweHpsbFN5MVF6ZjItdllkanFCTEdvenpkbjFGSEt3TGV1Q1RmVWVrVkxKTEd0aU9tR1dkcnE3VTdfRE5FdWlXbGY1cmFZSHJTbFlkd1hkZmg4Y3FseEprRWFpMTBSZGRTU0liOWV2TDROSkF0TVVMV3pSTzZCU0Z0S0wxVXBEMUtQOGlEVThnRnRRTE9laS1kUHMyOElTSlJEOXkzQ2RYcXFtWGpGNEc2U1pmTnY2MU9jWWdxcUFBX19BZERrWTZUd3lLYUl6N09JSTY?oc=5"
     }
    ],
-   "last_at": 1797694260000,
+   "last_at": 1797703200000,
    "outlets": [
     "أهل مصر",
     "البوابة نيوز",
@@ -15936,6 +15942,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797622560000,
+   "id": "sdc808d6eac",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797622560000,
+     "id": "a0ed5e5562419",
+     "outlet": "الهيئة الوطنية للإعلام",
+     "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOTWhWWnRkZWdMejBfaV9COFRTYzBsWnhwZmVOR2Qya1hpN0xwTWRJMUdyME05SUR3bkdyeWYyd0ZuV21scmtSdnljZEhURUZCYzJEWlZpUVV2SjlyV3N3bTNSc3NFd2xuc3Zic2NBRDgxbk1KaVdiUEI2VVVhWGR4Q1F5VElCNnJ3RllJV2czVWtISjkwaHpaa0s3bXUxV3M4UTR4clFaUW1ibE41ME54Yk9yNnBpMFRQTlRubWw3RzJ2TEFTclhWQjJKRTFfWUlYWnhqTWpfMVp6RTM5T2ZiQ2YyeHUyU0JNTnZrUXVuMnQ5VGZpWk5YLXZoajFLQmFtLWlHY0dIY2xRc0VLME5TQnNsNWhLVW9fVjdINS1HY0tkVlZKekFLZWxVN1ZwSnBwaU50bEtPYlpuUF9KRWZJZkpCYzd2bWlIdzJlVVVmVVFMeXZ2OGZDdzQ4aVdVTlZxQ1YtdTdJZmRfSUE3X2hCRzlmYng2RG9vV3NpckdBM182bHNmZXBpQjMzc2t0bVc5OEhsWnZmQVp2NWt2clVmWGdFWW5QQ21pRjU1ZXBZTWtmZW45SklKZHljaHViLW1EZHVOYld6eGEzVWZsUTlCUFFSZDNFZ3ZfU1pEU2JSQ2w4bTlMV2U3eXQtQkY3V3hmUldVVUNEc0JEbW1RNS00LTVMUzVPYzlHekhHRjFTR3hNYURXV2h4YmY4MWRFSE9aamxMMGZXMDd5bnBDX3FTSzhvLUJpV2FnWHhoME5PeDhYMElwT0RDOXVR?oc=5"
+    },
+    {
+     "at": 1797681180000,
+     "id": "a311587219b1f",
+     "outlet": "annahar.com",
+     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNRmtYWDRCX3ZzeEcwUUs5bGN3UjgwREUzbVprZ2VSU2NyMHJMSFFiakIyWDdFcVl5cHlvZ2ZSdU44UlFscy02emVDS2FEMEo0OTEzYTd6UHBpTGJ4Sm5pZkNUVjNsM3RvbmdGME1OSl9jZnBmVWhZZVhLUTBuQm4yTUFyQmpOOWozbmY0eGxkVEQyWDhEUzJydC1hZHo3aC1fRWxUQVIyUlVENGpGTEM3VUFGT3dPWUNVY2V5ZWJRY3k3MmE2aDhmVURxbi12MTdFOFdrVXlvbkU0U1hOSXhqd242RF90dE1TaXdUNVcycFRCNm4wZXpiM1l5d2tVYWFqYk9KYW9SdVpzbk9KQTItYXhDdm9wUlJfS1NhN2NsQWVBSEZKUjQ5RC0zYThwZjJhUFBfQTliWFFKRXgydGY2RlU1a3hvX2xkdFpYUVB4N2MycVdkYUl6R3RPQ3R3aGR1X1JkcUpYeVRmdThCMTZkWmhNUDRERHI5RDN0SjRHWUhlaHloNlBNVkM0WmJEaDU0MW1nTnBuQnN1S3lLd1c3MS13MFk3bWoyd0Z2bjZRQzQ3dkp1U0JjMW8xZlVESkxGbmN3TlBIMGpJY25OdFc2d2JaUQ?oc=5"
+    },
+    {
+     "at": 1797704337000,
+     "id": "ac4f29fe5af06",
+     "outlet": "الهيئة العامة للاستعلامات",
+     "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxPNGo3WEU4cEJLU2dNa05hbkpJYUFEVG10aGVpaXRxTF9OMXNnRm5NelJQRXlMT0o1LUdhNWZxVXNra042VzEwblBaTFlHQ2R0TjVyVUlEOWpwaXhuNWNxbjRIendQVWVlTGVuM0JndXFHNGREU2lLZkViMXZPRXZURUkwSWwyNnN5ekxoT18xd2lrYlIwdm9hcllLY0JDajV0XzlYX2dWcVZ0V1oyZWZnNXJfTFBFZUVCam1PUUxZR3NfWnhWaC1fTWVmWDlUYV9kdmp0R1VSdFd3czVpRV9XQlVRcng5bFVmcklZaExuOHJYSWdHazViSHVUYWgwR3pPX0NJbjR2NU9EbnFUamNDR3hiSXlJMUZDa3dTNmllQjRlMUo5ZzlGQ21JUmktcFppRXVzZXNIMHhod1UySnhVZGFnMHJpdFBiLV9IeDFNbzNaZ0hDb0ZlWVhqeEkwaEhSNWctTGxRaEtiUEhVOThUamp2NWthWUJRblZfVUhiZFF2aFZVdmxuUE91WGkxa282UU5KdzJvMEYtaDI2RC1pVVhDRkM3a25Bb0lvaDZXaVFWdzFuUmkxZGVicWdab1JmZ3dnbkFDbFpFOUk4ajVRNGZvMGpGVzdlRjNLUnlJbGl5bFZWQTJTUjJSdWNjak96eEtXU3JyT003YkdTWGRyaWdSdnpmN3JKaGZOSnhBQ2tGczh5clZ6eDlOV1BrWC1mOEVrR3ZEbXkyZkh4MDRuVmhjekZXX0FfYWxYSTByRTh1NkdZVExRVFNBeFBWZ3BfMHBVZmtjUFZqS0N2d1VwbWVCSlV4ejVrUEtDejBUMzkwWDVkOEpuNDBrTFRkQjhGQXAtbjJjb3VMNnEtY1o1WUo3VjNfclBjeTVhUkZVdmlvT0xrQ1dZUDlmTHh6NkZwTVlEZUJRbGpaSUYzQVZSZWJWaGY5d1JZanlfaE1SYWFCby11QjhtY05PY3NhT3NTNzRVeEZoVHg2ZHU1bU1Gb0dqVU5iTVp5bUtaQnNTUzU5NlRYaXBYUHpJeHdDMmFaeG12c0VqcWFxNHE5Vmc?oc=5"
+    }
+   ],
+   "last_at": 1797704337000,
+   "outlets": [
+    "annahar.com",
+    "الهيئة العامة للاستعلامات",
+    "الهيئة الوطنية للإعلام"
+   ],
+   "title": "مصر للطيران للشحن الجوي تعزز أسطولها بطائرتين جديدتين من طراز إيرباص A330-200P"
+  },
+  {
    "first_at": 1797677107000,
    "id": "s3fdb3be8f1",
    "independent_outlets": 3,
@@ -15966,6 +16004,38 @@
     "جريدة المال"
    ],
    "title": "الذهب في مصر يخسر 135 جنيها خلال أسبوع.. والعالمي يتراجع 2.2%"
+  },
+  {
+   "first_at": 1797603607000,
+   "id": "s8a011b23e2",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797603607000,
+     "id": "ae59bd3e7fbf3",
+     "outlet": "بوابة مصر الجديدة",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNLW9FaUdBVHFYQVZZZng5QURlREFvTGhLWHRiTHloX1Myel9rVUU1ejZDUmczTll2dE9jSktReFFyUmdWa2ZKWjRHdG5JRFJDWWc5MHp2bkJ3OE9QdnF2a2hzbHFKdGp0UlFYYl9tc2U5a0NHUl9QRjRKRFZHRWwxTm95MFVQUFp2Mkw1SWdzVUk5NUR5WjFJUlZLQ3lnRFlLNVhfSnBxdDBVcVhFNFhEYmdCaFFIQ2Fjbm0wUnctdmZ1ai03Yldtdl9iMERicm9pb3VKcDZQaVRWQzNGdlV6NGliSzRSdnlrYTFyYnVpckVXX3RZSlhLM2VJZnZHOUdMUmx1YW5zYWtHWWJoeTNkaEhGQURRc3J5QjF3Q0NhTnJld0Z6eDhFSGtEbEJKY1Z0YW1sUWZxTHdXbVpwWGsyVHpSakNtcERvd1BmSm5kZFVVUWplMGo0cmZIOWhLZ2hrb25BYm1YQTcwOVUyZjVBSg?oc=5"
+    },
+    {
+     "at": 1797613838000,
+     "id": "aaea5b8d19900",
+     "outlet": "بوابة الشروق",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWl95MFN5RmxzT05QRUxHNzgwbDI1OTdza1NMTnNUOVl4T3pCRzU1WjdWNGJQanpla3VXLUsyS3dqM2Z2bkxPUGJwRXhuVk5FeUJHRTU0Vm53YTRMM1dyTnBWa1J3Zzl1YjVrckRiUUc1MUJaeTUtdDcya3lHLXlrM01KNTNVRUNzR0ZGN2VZV0FSUnNXT3hubVlzcUVINTh2a2xxYkpJWQ?oc=5"
+    },
+    {
+     "at": 1797702744000,
+     "id": "a0e1ae22b00b6",
+     "outlet": "Kooora",
+     "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPbnFranNrTmlhYlJxS2xoZFc2U1VMQk00WFRLdmcyT0xCazZGMGE0NHhiTkxvV3pyS2FSdWlFRGpLWUpyTTJ5SUhEN0h6LXpmSE5rUUFQM0x6ZWxqUTRUS3NJR1pNeUdoQUFoTE9LTUo0RUQyNmtHakt3UlNRcEpab1A4Ty1GVWJsLTNLeVhORUVQNlZwblpOSGFFbFFId1hwSmctWmlmMjBmdjFOMURRaXpaOFRaUjNteUxVemNnUGpRanVsZE1EZkluY0x3U2hMTEdkSjBjV1ZhOF9HRWVGRENRTEFCVmZiQ2t2OXRMLWI2VXFMREdBb2VRX1NCeVFIUlBkUEN4TTd2RXZkSDBobUYyaGNnS085d3hudDhVb1haLUFvS3JEWnRnbHZyaXpUMGNKR0lKZ21RYUFaSXdRRTVaUXQ2QUs3cHVfaDdpMjdid3VWQW1ZRGxZRWp1UXF5OW9JWDNES1lNa3dGOUYwbjJEZ0diT1g1S2pQcHl6UktFWG81WTRVNk5EZlNkcWhycjE0NUxhZkF6dUNhZ0t6WUc1YlVVRjlxTktWWXR5YlFoRTJGeXREcDFBZFkwczVSd09ZcXZ0bUpQX3dOX3VPaldmNmp5UUNfWDd0eXMtTGdVeHJNeHVrU0dkamJLNHZjOUlOU1pJazYzeXBaemhJQ1ZjeEVJMGgwQ2xJYm9GbzBFU19Ocl9rZDBEYkhKZkxiUkFmMkc1TVBfYzgtTW95SWJSVFg2NHhNbG5uTnQtVmVaU0JmanBXYW1VTjNndW5zY3E5UEtvcGlYdw?oc=5"
+    }
+   ],
+   "last_at": 1797702744000,
+   "outlets": [
+    "Kooora",
+    "بوابة الشروق",
+    "بوابة مصر الجديدة"
+   ],
+   "title": "مدرب القادسية يتحدى الأهلي قبل السوبر السعودي"
   },
   {
    "first_at": 1797700380000,
@@ -16042,6 +16112,38 @@
     "اليوم السابع"
    ],
    "title": "ما القنوات الناقلة لمباراة الزمالك ويانج أفريكانز في دوري أبطال أفريقيا 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟"
+  },
+  {
+   "first_at": 1797632395000,
+   "id": "sbf574b6c35",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797632395000,
+     "id": "a801e2ab9a99c",
+     "outlet": "سكاي نيوز عربية",
+     "url": "https://www.skynewsarabia.com/world/1912288-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA"
+    },
+    {
+     "at": 1797685327000,
+     "id": "a96b788a866cd",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/19/trump-threatens-troop-withdrawal-south-korea-kim-jong-un-meeting"
+    },
+    {
+     "at": 1797696660000,
+     "id": "aa3869641e022",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kYXdLeXd0bXgwcW9tMWRfWlcwVlF1MGc2a2laVXIzUUFJZWIyc2FvVUVEYlV3dUZpZUFORFZMSjBJZ0tZQV9uOEd0UjVGU2dsdnlzNUt3Vm1La0JRa1hV?oc=5"
+    }
+   ],
+   "last_at": 1797696660000,
+   "outlets": [
+    "بوابة الأهرام",
+    "سكاي نيوز عربية",
+    "يورونيوز عربي"
+   ],
+   "title": "ترامب يهدد كوريا الجنوبية: الدفع أو سحب القوات"
   },
   {
    "first_at": 1797652800000,
@@ -24240,126 +24342,6 @@
     "يورونيوز عربي"
    ],
    "title": "ترامب يستبعد حضور بوتين قمة مجموعة العشرين في فلوريدا"
-  },
-  {
-   "first_at": 1796393593000,
-   "id": "sa7dafbd82d",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796393593000,
-     "id": "a87aa2f67bf03",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/middle-east/1909061-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D9%82%D8%B7-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D9%84%D8%AD%D9%8A%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7"
-    },
-    {
-     "at": 1796398859000,
-     "id": "a92c8e2b73723",
-     "outlet": "الجزيرة (يوتيوب)",
-     "url": "https://www.youtube.com/shorts/k78sp4LX8E4"
-    },
-    {
-     "at": 1796402357000,
-     "id": "abbe7920dce4a",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/middle-east/1909085-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D8%B1%D9%88%D8%AD%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D9%84%D8%AD%D9%8A%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7"
-    },
-    {
-     "at": 1796428078000,
-     "id": "ace195bfcd46f",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5349200"
-    }
-   ],
-   "last_at": 1796428078000,
-   "outlets": [
-    "الجزيرة (يوتيوب)",
-    "الشرق الأوسط",
-    "سكاي نيوز عربية"
-   ],
-   "title": "مسيرة إسرائيلية تسقط بنيران مسلحين في جنوب سوريا"
-  },
-  {
-   "first_at": 1796421600000,
-   "id": "s39c43f7ba4",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796421600000,
-     "id": "ad3d2d1317306",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPSWw4eGtCLW5WYkFZZkJENVlhX2d2cmFQTGNhS21pU2Y0TWUtX1ExcGJfYUFhX0RJWnpJVTlPZzRPSjViU0syMkppZ2xqYkRLUy1TYWFSM19wWUhyc09UcUN3MEdDb2wycmdBcnh5cm5nZG9XY0xLY0FWUG1sMEtENGpwZ3hRaS1CM2tNZm80a1Z5QXJPLVFKT1RsYlhzSXVxRmhNNFZqbWhPS0dydzJLZDVEcWVoLV9NcGczblU0UkMzQS16QURBd3ZxQzZjQTZOaFNIaEppdnJvMkpMeUpPWDE0eEZfU0xXY0g4M2Rvck44anZfYk1Xb1VUU3lsR2RYdHZ0NzJBZEZCZ3JjaGNUWlRtM0hMX016Z1RJVXRfdVB2cUJPWjlMaTd1enBZOG5obHJWLWpKYzUwWXp1NjJxWXM3ajFCS0ItY1RlRUdHOFRERkszd0gtM1hGU2dWcWtfSDFwU3FVaUIxU21DdS1GZW16eDlOLWJZQmlOa215R1E1NVRJRzFlUTIzdDJyVjBRM182TXNUUHd5djFCbU5VQ1hfaW9jLU9XOWtEaHpWN0tQOTYxaGtXQ0dQal_SAbcDQVVfeXFMT1BVU0xBYXNneUg5TXZjM3AtWThNc0phbUo4S3pnMnRYNVR4S0NwanFPM3pZY29iaTg1dzdOQ1VxdkdPT1c5czFzcjEtSXNOeS0wcDExbWNmc2taTC1YakJxVHJyN1Y2R1dLV1A3Z0tzZUlWVGplZzRNUmZmbTZLR1k3eFdTRVZnakpMWm9UcEotdUFSVEpTYWZlSTZISUs3NUdNRWpKMExzSjNwaXhiOXdJTHMzSWZuWlpKV05vRnAwdm9MY2dpTHcwWW5LZ1VWYmcxY29jN2lxYnhTS0gzVE1MaEczVXdCYWlKMmQ1dkNvSkUwVDVTV3RtM3NxOHdtQVJfc3pfd1RpSlhNcWdRcXpHV3dMcmpuNDl1UzNpcjRFR1JEYUlHQUVyNGVHdG1mZ0FRMnFfNUpPaW1fTWhod0dfaFhvVVphNlQxVm5YVWw0TUsxdGItaHFxS0o4NWtKNmpDZkR6Q2VQMGYzRkF5b1IyTmlmM1VLbW44X2gzSVlyS1lUSmdtQzFCWEtjZDN1QnBDYUppdzNFSUk2MlZFdWJuYnI4d2JCcGdiYjBtMjJ6dnpvLWRyOA?oc=5"
-    },
-    {
-     "at": 1796423005000,
-     "id": "a5395a35adf9f",
-     "outlet": "بوابة الزهراء الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVzBsOS00MjRsNm1oQ19hTG4xYTVnT1hQTHUzRFNRNnhNYWVCai11blRPMmlZWmc5c20zeTRkMXlqdTEyWHdrTm9TanhBSkV4LVVGSXVDSWdsLXJYcmQ3ZFBpY1V1cmo0QjB6S3F0WUNaQnpNdzhTcmFVYzB0ZnZYdk1nR0ZaYW1RQWptS25lRWdJM2k0ZzQtdDY2UG1QdEYyY1VoajI1RjZSQW1VSF9jY1Y4RHdlMUtZQXdGUF9MWHNTSXhlMVZPUktTVFlIT3BzeFNYV1VBRFU3TzkzZzJpU05KbUFNYTRoT2pUeHYxX1czOEhmOWlDMmdNbFV2OHdsVnpTN21iVzlXQnVYWE54U3ZhaXVZLUVQX2ZwdXJ1Z0ZDVzl0U3U0MlNaaFVPSG5xXzF4WA?oc=5"
-    },
-    {
-     "at": 1796427532000,
-     "id": "a52ec2796b105",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLNFJTSC0xLXN1Sm9heVVpM01rbFpJeXlOUHYxVFYzeXlZdTM5UE1PZVU0d2toZTU3ZUtCUkMycGJVSTh4?oc=5"
-    }
-   ],
-   "last_at": 1796427532000,
-   "outlets": [
-    "اليوم السابع",
-    "بوابة الزهراء الإخبارية",
-    "جريدة الدستور"
-   ],
-   "title": "حالة الطقس اليوم السبت 5 ديسمبر 2026.. أمطار متفاوتة الشدة"
-  },
-  {
-   "first_at": 1796337180000,
-   "id": "s419dba92fb",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796337180000,
-     "id": "a0f08c3171ea6",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlXzdNcWhUTU9UZU1yVGRKWGVlcE9VOEMyRndhR3FrNldKYzl6VVhqRjVFRXdKclo3UmVuUVNjc21meEdoVjdONFloNFRyWWtudXF3?oc=5"
-    },
-    {
-     "at": 1796380164000,
-     "id": "ab08e1b73b04b",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GZTh2UDNJWkdiZlhSVmhJVHRlb3ZkMTNOcUFVR0V4TWJQV0lGMEIwVFBTa0s2d1RibjZxNjh1Rkc5TWJIZ25BMk85ZmJsWTgyNlYw?oc=5"
-    },
-    {
-     "at": 1796387760000,
-     "id": "a2ad13f764408",
-     "outlet": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hbzFoWGEtVkpPZFNQbWZ1bWNwNmJBLThjZlVwZXdtNTgzV3IyeXZMY2o4bjMwME1JdlVSVXVyaEZqUU1iak9xNlNxUGNzM3d0bEFSSFBzRnNOY1NrSEhJNjdLaHl4QUVqUEE2dHMxRQ?oc=5"
-    },
-    {
-     "at": 1796399314000,
-     "id": "a81de042b176e",
-     "outlet": "العين الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PbUtGdGJzNlZiR3U3NGZJdlQ0QWVMZTdqME1qUHlUaWdwNEZNV05naDNHMm53cW9yTnBLWGJhSjYzUXJSRUR6WFpKcFA5VEZWY2Vna194QnpDdm1Fa2hGNjRoLWx4LUJiNGpmdg?oc=5"
-    },
-    {
-     "at": 1796412031000,
-     "id": "af2308484dd45",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxWmZZbERoOHF0RERmWV9ZVGlLVUhQYUtJUFRKZ2NfMlFjbXJfRFh2UXhpOG5UTVlvajhMWEw1cHlJUzdnajF4dXJSU2xNSll1cHlr?oc=5"
-    },
-    {
-     "at": 1796426195000,
-     "id": "a5d3dbaf13fcc",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fWXZabDBkUGVGdmU4aTZqTWl3WGVYZnBUM1U1MGd0eGppQjRiZ19hdjNxVWpQZGg5Z1U0YzlYWmxxTDNsRWNISlh4TEhFMWNST3JR?oc=5"
-    }
-   ],
-   "last_at": 1796426195000,
-   "outlets": [
-    "Investing.com",
-    "العين الإخبارية",
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "سعر الذهب في مصر اليوم الاثنين 16 نوفمبر 2026.. عيار 21 يواصل التراجع"
   }
  ]
 }
