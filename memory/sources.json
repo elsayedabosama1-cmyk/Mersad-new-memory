@@ -3,6 +3,46 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-8332ceba5c",
+   "mode": "auto",
+   "name": "www.winwin.com",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-c73392d728",
+   "mode": "auto",
+   "name": "بوابة الأهرام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-eb3dadc736",
    "mode": "auto",
@@ -19,18 +59,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
-   "mode": "auto",
-   "name": "الشرق الأوسط",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "Masrawy",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -52,17 +84,17 @@
   {
    "active": true,
    "cat": "رياضة",
-   "id": "src-61fae57e27",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
    "mode": "auto",
-   "name": "يلاكورة",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -79,22 +111,6 @@
    "id": "src-c830933087",
    "mode": "auto",
    "name": "فرانس 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -135,14 +151,6 @@
    "id": "src-9970632f55",
    "mode": "auto",
    "name": "العربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
-   "mode": "auto",
-   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -207,14 +215,6 @@
    "id": "src-3fd34478f8",
    "mode": "auto",
    "name": "يورونيوز عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-d2c7131a3e",
-   "mode": "auto",
-   "name": "جريدة الدستور",
    "ok_last_run": null
   },
   {
@@ -759,30 +759,6 @@
    "id": "src-3ab1212802",
    "mode": "auto",
    "name": "أمد للإعلام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-77c4873ff9",
-   "mode": "auto",
-   "name": "الهيئة العامة للاستعلامات",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-2c93ce5867",
-   "mode": "auto",
-   "name": "موقع بصراحة الإخباري",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-34a3b15ceb",
-   "mode": "auto",
-   "name": "الحق والضلال",
    "ok_last_run": null
   },
   {
