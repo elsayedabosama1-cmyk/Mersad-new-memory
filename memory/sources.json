@@ -3,6 +3,14 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-4d26cd8dce",
    "mode": "auto",
@@ -28,14 +36,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-f2e516bd41",
    "mode": "auto",
    "name": "جريدة المال",
@@ -51,18 +51,26 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-5bfb1e6aa7",
+   "cat": "رياضة",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "DW عربية",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "يلاكورة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-5bfb1e6aa7",
+   "mode": "auto",
+   "name": "DW عربية",
    "ok_last_run": null
   },
   {
@@ -140,6 +148,14 @@
   {
    "active": true,
    "cat": "أخبار مصر",
+   "id": "src-2280e092aa",
+   "mode": "auto",
+   "name": "studio.dostor.org",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
    "id": "src-243e3cb37e",
    "mode": "auto",
    "name": "الجزيرة نت",
@@ -151,14 +167,6 @@
    "id": "src-d47e348e25",
    "mode": "auto",
    "name": "365Scores",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
-   "mode": "auto",
-   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -227,22 +235,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-f4364ca3cf",
-   "mode": "auto",
-   "name": "وزارة التضامن الاجتماعي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-82da67b211",
-   "mode": "auto",
-   "name": "Facebook",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ريل",
    "id": "src-fdf99e1b33",
    "mode": "auto",
@@ -287,14 +279,6 @@
    "id": "src-e3b8a340ee",
    "mode": "auto",
    "name": "الشرق للأخبار (يوتيوب)",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-56feb4c255",
-   "mode": "auto",
-   "name": "كورة بلس",
    "ok_last_run": null
   },
   {
@@ -643,6 +627,14 @@
   },
   {
    "active": true,
+   "cat": "صحة",
+   "id": "src-82da67b211",
+   "mode": "auto",
+   "name": "Facebook",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "تحقيقات وتقارير",
    "id": "src-903ddaa02e",
    "mode": "auto",
@@ -791,14 +783,6 @@
    "id": "src-34a3b15ceb",
    "mode": "auto",
    "name": "الحق والضلال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "ثقافة وفن",
-   "id": "src-01f2db83c5",
-   "mode": "auto",
-   "name": "Animation Magazine",
    "ok_last_run": null
   },
   {
