@@ -1,5 +1,5 @@
 {
- "items_considered": 24882,
+ "items_considered": 24907,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -15902,6 +15902,12 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHcFJBSHVuVWI1UmhNeUtwWVl4a25WQ0xRUG1iU0dWeURlOFAwN2pGQkJlWVUtRC02V2pEeGJhX2ppbDVNUjZWWUxMVVNDd2NfUEp4Wk54VGlMaTMyUmhn?oc=5"
     },
     {
+     "at": 1797680700000,
+     "id": "a097405f1fcac",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fUU8wNU5RejZpOTZxOS05TmJ6VnJJV0JQREtyMDBKRlJSNVo3cTZWcmhQcGRmdXVzODAxUFd1cUtic0JBb19sckFLSkZSMGZaUV9KM3dOVzJMYzFYQkNB?oc=5"
+    },
+    {
      "at": 1797688800000,
      "id": "a6c1f2354800b",
      "outlet": "اليوم السابع",
@@ -15979,6 +15985,38 @@
     "صدى البلد"
    ],
    "title": "«النواب» يستعد لمناقشة أول تشريع خاص لدعم استمرارية وتمويل «الشركات العائلية»"
+  },
+  {
+   "first_at": 1797526347000,
+   "id": "s1cf9de3a44",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797526347000,
+     "id": "raf9706b6c6d0",
+     "outlet": "UN News",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RUTc4UWxWYVRSUGFfUjBzYUJteFR2SlFBRGotYU1JQjRsV1EtMHJURW01aWpjTGJiNGtvT1JlYnRwcXdYVVZ2MmEtVk9iTE9Cbjg3dlkybw?oc=5"
+    },
+    {
+     "at": 1797655181000,
+     "id": "rd245782ff79e",
+     "outlet": "https://www.sabanew.net/",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00ZUVGaldLWndrUFNxYjFBZWJrR0g3dEQ2U2lvcXZfT3N2VUlOdWx4M2ZOU1o4MjQyeXM5d2UyYTcxWUlGbEk1OUllZGY3Zjcy?oc=5"
+    },
+    {
+     "at": 1797681600000,
+     "id": "af0f55f4d5571",
+     "outlet": "أخبار الأمم المتحدة",
+     "url": "https://news.un.org/feed/view/ar/story/2026/12/1145906"
+    }
+   ],
+   "last_at": 1797681600000,
+   "outlets": [
+    "UN News",
+    "https://www.sabanew.net/",
+    "أخبار الأمم المتحدة"
+   ],
+   "title": "مجلس الأمن يمدد ولاية بعثة الأوندوف، وأعضاؤه يستنكرون مقتل حفظة سلام في الجولان"
   },
   {
    "first_at": 1797662866000,
@@ -24303,38 +24341,6 @@
     "جريدة العدد الاول"
    ],
    "title": "قطر: 75 دولة تؤيد إعلان الدوحة لحماية الوساطة في النزاعات المسلحة"
-  },
-  {
-   "first_at": 1796410922000,
-   "id": "s2ffd61563a",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796410922000,
-     "id": "afb6ae6659225",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5349117"
-    },
-    {
-     "at": 1796415575000,
-     "id": "a7fe021a775c8",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVl3cEtmWUdDZjBoY091a21DaDY1OUU3aVhTbFFyb3FtS1hoMWc4RGoxdXpoUkVfSEtFRHBYbTVEcm0xWkt2Z0xTTG9MQllPamx2bEtYTjhGazRZRFhyOUxzcm9rLUVBblhPWmc0VlZRWTRHaWMyaUtuRHRZVHpBSkd3NmZJSEdsWVhFUWdERlZWaXJ6REVBcUc1VkVIWVhibTVidGxSYw?oc=5"
-    },
-    {
-     "at": 1796418111000,
-     "id": "a9eb48089ecbb",
-     "outlet": "i24NEWS",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZkY4SDV6azg2alNXVElzb0RhV052eGtVSlpQOTBRLTkwX2EyZFZYRTJVVGgzU0M3TTdmRVJUY3dKOW8tUmpTLW9SZURpbVBFZEplUi12S3VOWGs0UmZmVEJwRk5ybmttNExJOWt1OGYyVFcwX3dtQ3Z3LXBDVVBja01NRXF4eWRHOWoxMVlOcmUzVU5MLWg0ZEhGcHlFZXU3X254T0J0TkZyc0NOQm5YaTQzSkZLNkdsYzhmTTRoU1dzRWJCWV8yVllhNGc?oc=5"
-    }
-   ],
-   "last_at": 1796418111000,
-   "outlets": [
-    "i24NEWS",
-    "الشرق الأوسط",
-    "بوابة الشروق"
-   ],
-   "title": "الحكم على جون بولتون مستشار الأمن القومي الأميركي السابق بالسجن لمدة 6 أشهر"
   }
  ]
 }
