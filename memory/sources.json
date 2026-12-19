@@ -11,6 +11,22 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-c73392d728",
+   "mode": "auto",
+   "name": "بوابة الأهرام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-eb3dadc736",
    "mode": "auto",
@@ -20,9 +36,25 @@
   {
    "active": true,
    "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
    "id": "src-3141b06f11",
    "mode": "auto",
    "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-5bfb1e6aa7",
+   "mode": "auto",
+   "name": "DW عربية",
    "ok_last_run": null
   },
   {
@@ -67,14 +99,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "رياضة",
    "id": "src-811afa2769",
    "mode": "auto",
@@ -91,10 +115,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
    "mode": "auto",
-   "name": "Masrawy",
+   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -107,18 +131,10 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
+   "cat": "أخبار مصر",
    "id": "src-61fae57e27",
    "mode": "auto",
    "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -127,14 +143,6 @@
    "id": "src-5af80ac0d7",
    "mode": "auto",
    "name": "العربي الجديد",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-5bfb1e6aa7",
-   "mode": "auto",
-   "name": "DW عربية",
    "ok_last_run": null
   },
   {
@@ -159,14 +167,6 @@
    "id": "src-f91f7fcc33",
    "mode": "auto",
    "name": "مركز الاهرام للدراسات السياسية والاستراتيجية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -227,6 +227,14 @@
   },
   {
    "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-1c07652d31",
+   "mode": "auto",
+   "name": "فيتو",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-b9db629d72",
    "mode": "auto",
@@ -259,22 +267,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-865f9b8f91",
-   "mode": "auto",
-   "name": "annahar.com",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-1c07652d31",
-   "mode": "auto",
-   "name": "فيتو",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ريل",
    "id": "src-e3b8a340ee",
    "mode": "auto",
@@ -287,14 +279,6 @@
    "id": "src-56feb4c255",
    "mode": "auto",
    "name": "كورة بلس",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-0c50f95937",
-   "mode": "auto",
-   "name": "عين ليبيا",
    "ok_last_run": null
   },
   {
