@@ -1,5 +1,5 @@
 {
- "items_considered": 25706,
+ "items_considered": 25735,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -8157,6 +8157,52 @@
    "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ6 محافظات (تحديث)"
   },
   {
+   "first_at": 1797740309000,
+   "id": "s7508541016",
+   "independent_outlets": 5,
+   "items": [
+    {
+     "at": 1797740309000,
+     "id": "a439bf65dea90",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOZ0pjcXJaNzlXTk5kb2ZDZU9MeFoxZFg2N2Q3aXFHUE1OOUZjNXE5emh0UXc0MXZ1Nzc4MU9fdGplXzBtOUR1UDBmX01UQVZGLWJKcENaVmNNUExZUEkyTkw0em5zcnc3Y1N1djJwbFZVMjUzU0pBMF9CcHNKRTl5b3prN0x3b21OcTVNTk52UnBGamVGTGxXckRsekwyWHJxdVhEa2Rmd1dlY3NjQWhsRnNsX01nNk5sWThVV3FibG1yQU5JZmJPWmtDZWhxR1FwTUh0cks2cHNFYlQxdnhhZUFBZzhRTDFuMGhsTWhBZmpGX2VJa3ZDbEdtelpzMTBEWG15SExYVUlhVWZZZG1yVTJmWmo2U0M0OXFYc0ljTzROTmNKSEE3VzZuemMzb21ncXZEZVFiSnk4cVJXZHZPbkFGWC1Ld3RoVm1aUHZWb3BsY25mOTFIRUUxM1QxaDc2NzFkeVBHRWFTNXItMUlLZXNUU2VNYVVScEltZDREcUlKSVdrTUtJZjRiaFpnNUN0LVJCZDVfRUJ2V2xTdEpWbEhPQXZmVWRkZjFtaXozMWk1UXdfSFRmWDZkY1lBSVlnRmJMLUgzUm5EWmM?oc=5"
+    },
+    {
+     "at": 1797741165000,
+     "id": "ac671235ca591",
+     "outlet": "سي نيوز",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRlpONEp4LWlvYU1ZQkJ5d1g2M05Rbnk2Vm1TZVdzLU1jbldQYS0wWHk1cmRtd29XSDlka2Z0OGUtdjNwc1dJZnh4dElDLVdfYnluWDBVSFJvNWZQNjNFVHFuRE5Ea0VKWm9SVUZzZmZkRTRTRWZ2dXh2a2FOS2N5aFVTUzRTVXVVMklPZjNFSWtDblktVFJ3NFFrR0xKbWE1bzR1Sk13S3NreEFuaHpETC1qUmpFSnVIdThPOVcwMDExSVdHbnFJM0JhNjNKMWJKbjlJWThPMGpOZGdXZE9yejllNHNRbENsZVFOQUhzTHA1bXJwdVp0UWhfbUYyTzRKb3c0N01icG15NnVu?oc=5"
+    },
+    {
+     "at": 1797742920000,
+     "id": "a558936536b24",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKNjJaMlVGM3BBYmhCc2xLQjQ0eWJBaVkxejAtQnQ4bWFqY24xeVl3RDBBMFk0amMwdmhhT0ZyX3FvZVJJNE1WMHNzWW9uVWpoQ2pZU3pB?oc=5"
+    },
+    {
+     "at": 1797743672000,
+     "id": "af4b2896f2448",
+     "outlet": "جريدة الطريق",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JdmIxR0lwQmYzSzc3cm1CWHoyQmVrSTg0bE0zamw3dFZGby1lUEZWYlhHYWg1Nnh3N2VzcExnVnBpd0Zn?oc=5"
+    },
+    {
+     "at": 1797745271000,
+     "id": "a4e321472d67b",
+     "outlet": "بوابة روز اليوسف",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Yd25VOXgxenZRR3I0UTdXU01pSlBoQXdIRGFkOXpneWFTUXNJc2FyRGg2SVZOOExlTVVFMldFdmRiWnY4M18wZl9wWTI5QQ?oc=5"
+    }
+   ],
+   "last_at": 1797745271000,
+   "outlets": [
+    "بوابة الأهرام",
+    "بوابة روز اليوسف",
+    "جريدة الطريق",
+    "سي نيوز",
+    "مبتدا"
+   ],
+   "title": "أسعار الذهب اليوم الأحد 20 ديسمبر 2026 في مصر.. عيار 21 يسجل 5800 جنيه"
+  },
+  {
    "first_at": 1797663002000,
    "id": "sd6cc2f2f98",
    "independent_outlets": 5,
@@ -10619,45 +10665,6 @@
     "وكالة Mea News"
    ],
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
-  },
-  {
-   "first_at": 1797740309000,
-   "id": "s7508541016",
-   "independent_outlets": 4,
-   "items": [
-    {
-     "at": 1797740309000,
-     "id": "a439bf65dea90",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOZ0pjcXJaNzlXTk5kb2ZDZU9MeFoxZFg2N2Q3aXFHUE1OOUZjNXE5emh0UXc0MXZ1Nzc4MU9fdGplXzBtOUR1UDBmX01UQVZGLWJKcENaVmNNUExZUEkyTkw0em5zcnc3Y1N1djJwbFZVMjUzU0pBMF9CcHNKRTl5b3prN0x3b21OcTVNTk52UnBGamVGTGxXckRsekwyWHJxdVhEa2Rmd1dlY3NjQWhsRnNsX01nNk5sWThVV3FibG1yQU5JZmJPWmtDZWhxR1FwTUh0cks2cHNFYlQxdnhhZUFBZzhRTDFuMGhsTWhBZmpGX2VJa3ZDbEdtelpzMTBEWG15SExYVUlhVWZZZG1yVTJmWmo2U0M0OXFYc0ljTzROTmNKSEE3VzZuemMzb21ncXZEZVFiSnk4cVJXZHZPbkFGWC1Ld3RoVm1aUHZWb3BsY25mOTFIRUUxM1QxaDc2NzFkeVBHRWFTNXItMUlLZXNUU2VNYVVScEltZDREcUlKSVdrTUtJZjRiaFpnNUN0LVJCZDVfRUJ2V2xTdEpWbEhPQXZmVWRkZjFtaXozMWk1UXdfSFRmWDZkY1lBSVlnRmJMLUgzUm5EWmM?oc=5"
-    },
-    {
-     "at": 1797741165000,
-     "id": "ac671235ca591",
-     "outlet": "سي نيوز",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRlpONEp4LWlvYU1ZQkJ5d1g2M05Rbnk2Vm1TZVdzLU1jbldQYS0wWHk1cmRtd29XSDlka2Z0OGUtdjNwc1dJZnh4dElDLVdfYnluWDBVSFJvNWZQNjNFVHFuRE5Ea0VKWm9SVUZzZmZkRTRTRWZ2dXh2a2FOS2N5aFVTUzRTVXVVMklPZjNFSWtDblktVFJ3NFFrR0xKbWE1bzR1Sk13S3NreEFuaHpETC1qUmpFSnVIdThPOVcwMDExSVdHbnFJM0JhNjNKMWJKbjlJWThPMGpOZGdXZE9yejllNHNRbENsZVFOQUhzTHA1bXJwdVp0UWhfbUYyTzRKb3c0N01icG15NnVu?oc=5"
-    },
-    {
-     "at": 1797742920000,
-     "id": "a558936536b24",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKNjJaMlVGM3BBYmhCc2xLQjQ0eWJBaVkxejAtQnQ4bWFqY24xeVl3RDBBMFk0amMwdmhhT0ZyX3FvZVJJNE1WMHNzWW9uVWpoQ2pZU3pB?oc=5"
-    },
-    {
-     "at": 1797743672000,
-     "id": "af4b2896f2448",
-     "outlet": "جريدة الطريق",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JdmIxR0lwQmYzSzc3cm1CWHoyQmVrSTg0bE0zamw3dFZGby1lUEZWYlhHYWg1Nnh3N2VzcExnVnBpd0Zn?oc=5"
-    }
-   ],
-   "last_at": 1797743672000,
-   "outlets": [
-    "بوابة الأهرام",
-    "جريدة الطريق",
-    "سي نيوز",
-    "مبتدا"
-   ],
-   "title": "أسعار الذهب اليوم الأحد 20 ديسمبر 2026 في مصر.. عيار 21 يسجل 5800 جنيه"
   },
   {
    "first_at": 1797702382000,
@@ -16286,6 +16293,44 @@
     "بوابة الشروق"
    ],
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
+  },
+  {
+   "first_at": 1797670240000,
+   "id": "s94a82da400",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797670240000,
+     "id": "aef567a9fc9d9",
+     "outlet": "بوابة دار المعارف",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYVHNZdGZKR1QzbTR2ZVFRQkczQmY2aHRkVHBlQXBJcGJyaHhTaXpNWl9ENlRNS0xuZV81eWs0cGRrYk5uN3VkTFR3d0R0dTVJNkE?oc=5"
+    },
+    {
+     "at": 1797674400000,
+     "id": "r250368e322c0",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNRGd5UkxicV9BbHNoR2FDQlFybk5FWldDNG5TT2dYNzFxalVld1poMGxLQWJ3YjZiQUJWMzhCNnZ2OXRZZDhyb1JpUS15b1k2WXRuSFZhbW1aM2cyd0M5VGgtWlYyMTJiQWVkRmNoWXVRRkNlMUlBS1E1LUQ3eS0zTzlGZ212TXNLM01KWi1XdHlxcEY2bW9YOHdLVDNWMGo4dEpRUUpxSlduUkdvNm9Pb2JmVzdQR0YzaHIteHc3THYxRGpsckc5b05tRGwwTlNXSEd3R3g2dEtZX2Q0REZrUzNnZ0JGMkxzU1VvdmlReDFHa3g4X3VYTDJyeGxJb19SdjFwVi04UlZLaEphNTJHNk1HdG9LMzhTWnpwVVotcHB2cGVFWDNUOUtOcGI5S0k4WnZ2THI4SDIxclNLMnFGMmRQWDlrbWZjNU9QSzM1VGU3UW8zYXNuUlVjUU5vYXdQNUozTlpaWnlMZGU3ZTN1Q0NteHVzOW82R1pyancxYzRHSXd2WnpETXFER08xeXNCbHMxRGZXWWs0eXAwS1dTS0d6azNUVVJTRVBwUTEwVFQwYXVDbVFyQkxjS2cyVXB2R0Zsa2ZfWVFWeUJCeTY2bmVnZC1PY3RUTklwcmdKNmVTQnR3RlgtVV9QcWRnNEFFVmt3aGtEV0xBVER5X0R6aEVybmF1Tlhqd1ZfSTRRU083YlJDNHF3dC1wSlgtS1RSVmhSTlpR0gGgBEFVX3lxTE95TWRkNW1ORkl5RXV4bHE3bVJjakFLNjkzdXE2UGZyZGJxQVllaEdGSHdJS1lXVk9xektSZnJoOGh3SUNDeFdoT1I5UlJueEszWVVFZWdmNW05YTZtT1FhbmJrdHhiR1ZDNGpBbFpEb1VlNDNWNER5d3ZHYWVtTUNRN3oyU2RsUkhibjVoUXowUEM0Z1JvcERUb3pqRlN4ZlQtdHhyaDBHNzBvLXRoYXkzX1ZkMndKVUNDdVF1bXRLNmJIVXdNcDAwQkp5MFBTQ3AtcGcxaEpESVNfNkNiMG9kMElmRkxXU0xFNXZUZjZ5bUlBSjJDeDFGTDJBdnByUUNVOUZESjJRX3NndUpkd29fQU04X09LLW1sOXVrdjliaXczcTNGSHNsd19iQlh0U054cnloN3hkZTI1bS1GUmVXR1p3U0dRbjZET1dvSV9qeHhmVG5qdXRrQWc4VXRPa04xNnM5MlRMYUo4Mjh3TmFpZUZ5c3dCZnBYaXpONEhTWGRrQ2lFOTk5ZnJiMjUzYlg5NnJfS3pHTmtuV1ltOXUxRDFQdkdRMzFMVU1GMWpwNS1XNGlUa0tESUNPQlR5NVlualM1REZzeUNYUmxxeHlETl9QYnIwUUVuOUNjbWpKeldaWHV1VURtTG9MZjJpMnpWbG5aWFNOemh0NjFzR2JTYmJwWi1xa3JZeWJEZ0R2NmtGRVJkb2otc0JqczBBMTA?oc=5"
+    },
+    {
+     "at": 1797674400000,
+     "id": "a250368e322c0",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNRGd5UkxicV9BbHNoR2FDQlFybk5FWldDNG5TT2dYNzFxalVld1poMGxLQWJ3YjZiQUJWMzhCNnZ2OXRZZDhyb1JpUS15b1k2WXRuSFZhbW1aM2cyd0M5VGgtWlYyMTJiQWVkRmNoWXVRRkNlMUlBS1E1LUQ3eS0zTzlGZ212TXNLM01KWi1XdHlxcEY2bW9YOHdLVDNWMGo4dEpRUUpxSlduUkdvNm9Pb2JmVzdQR0YzaHIteHc3THYxRGpsckc5b05tRGwwTlNXSEd3R3g2dEtZX2Q0REZrUzNnZ0JGMkxzU1VvdmlReDFHa3g4X3VYTDJyeGxJb19SdjFwVi04UlZLaEphNTJHNk1HdG9LMzhTWnpwVVotcHB2cGVFWDNUOUtOcGI5S0k4WnZ2THI4SDIxclNLMnFGMmRQWDlrbWZjNU9QSzM1VGU3UW8zYXNuUlVjUU5vYXdQNUozTlpaWnlMZGU3ZTN1Q0NteHVzOW82R1pyancxYzRHSXd2WnpETXFER08xeXNCbHMxRGZXWWs0eXAwS1dTS0d6azNUVVJTRVBwUTEwVFQwYXVDbVFyQkxjS2cyVXB2R0Zsa2ZfWVFWeUJCeTY2bmVnZC1PY3RUTklwcmdKNmVTQnR3RlgtVV9QcWRnNEFFVmt3aGtEV0xBVER5X0R6aEVybmF1Tlhqd1ZfSTRRU083YlJDNHF3dC1wSlgtS1RSVmhSTlpR0gGgBEFVX3lxTE95TWRkNW1ORkl5RXV4bHE3bVJjakFLNjkzdXE2UGZyZGJxQVllaEdGSHdJS1lXVk9xektSZnJoOGh3SUNDeFdoT1I5UlJueEszWVVFZWdmNW05YTZtT1FhbmJrdHhiR1ZDNGpBbFpEb1VlNDNWNER5d3ZHYWVtTUNRN3oyU2RsUkhibjVoUXowUEM0Z1JvcERUb3pqRlN4ZlQtdHhyaDBHNzBvLXRoYXkzX1ZkMndKVUNDdVF1bXRLNmJIVXdNcDAwQkp5MFBTQ3AtcGcxaEpESVNfNkNiMG9kMElmRkxXU0xFNXZUZjZ5bUlBSjJDeDFGTDJBdnByUUNVOUZESjJRX3NndUpkd29fQU04X09LLW1sOXVrdjliaXczcTNGSHNsd19iQlh0U054cnloN3hkZTI1bS1GUmVXR1p3U0dRbjZET1dvSV9qeHhmVG5qdXRrQWc4VXRPa04xNnM5MlRMYUo4Mjh3TmFpZUZ5c3dCZnBYaXpONEhTWGRrQ2lFOTk5ZnJiMjUzYlg5NnJfS3pHTmtuV1ltOXUxRDFQdkdRMzFMVU1GMWpwNS1XNGlUa0tESUNPQlR5NVlualM1REZzeUNYUmxxeHlETl9QYnIwUUVuOUNjbWpKeldaWHV1VURtTG9MZjJpMnpWbG5aWFNOemh0NjFzR2JTYmJwWi1xa3JZeWJEZ0R2NmtGRVJkb2otc0JqczBBMTA?oc=5"
+    },
+    {
+     "at": 1797745320000,
+     "id": "a60604f535920",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55aEZydnlmZ3F6bG9uaC15SEVKWTNDLXVaUk5JRXhqZ2w5RlFaSkkzRmlaSm5jbk1KX2FBUEhZUmlXRWdIZTRIWXJTc2tGWWdvajJNdjRndVdFY1E1T2lZ?oc=5"
+    }
+   ],
+   "last_at": 1797745320000,
+   "outlets": [
+    "المصري اليوم",
+    "اليوم السابع",
+    "بوابة دار المعارف"
+   ],
+   "title": "استقرار سعر الدولار أمام الجنيه اليوم"
   },
   {
    "first_at": 1797717600000,
@@ -24490,44 +24535,6 @@
     "جريدة المال"
    ],
    "title": "ضبط صانع محتوى بتهمة نشر فيديوهات خادشة للحياء بالإسكندرية"
-  },
-  {
-   "first_at": 1796427950000,
-   "id": "sa296288143",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796427950000,
-     "id": "ad8513709f3c7",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Tmh0RHYzdEtvSzM3LXR6N1FSZE8wYnEzWWxFVWliSXhGd3FKcDlfYnNZMVJkOVpaUklJS0Y0NmxIejUwbVBlanpuTFZDbjlMbjR6dmwwNlNZdy0y?oc=5"
-    },
-    {
-     "at": 1796428162000,
-     "id": "acad0783bf187",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/middle-east/1909133-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84-%D8%A5%D9%81-16-%D8%B3%D9%82%D8%B7%D8%AA-%D8%A8%D8%AE%D9%8A%D8%B1"
-    },
-    {
-     "at": 1796450099000,
-     "id": "a1f0b977b750b",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/world/1909155-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A8%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D8%B1%D8%A8%D9%85%D8%A7-%D8%A3%D8%B3%D9%82%D8%B7%D8%AA"
-    },
-    {
-     "at": 1796454885000,
-     "id": "a61b99abc8c14",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/shorts/bjOQpDQf7X0"
-    }
-   ],
-   "last_at": 1796454885000,
-   "outlets": [
-    "القاهرة الإخبارية (يوتيوب)",
-    "الوطن",
-    "سكاي نيوز عربية"
-   ],
-   "title": "ترامب: الطيار الذي كان على متن مقاتلة إف 16 بخير"
   }
  ]
 }
