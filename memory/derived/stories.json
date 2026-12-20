@@ -1,5 +1,5 @@
 {
- "items_considered": 25489,
+ "items_considered": 25513,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -16344,6 +16344,50 @@
    "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية في منطقة جازان بالسعودية"
   },
   {
+   "first_at": 1797573600000,
+   "id": "s119df186dc",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797573600000,
+     "id": "a0b379ab36ef4",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SSHVKeXFWN2p6ZGdrQkN0OVRndmd4bS1PSWVtMUE4d003MTBuQW92UDdrMkxlUFpXcm9tbV83R1Z0OURUdFpR?oc=5"
+    },
+    {
+     "at": 1797679980000,
+     "id": "r14bece27fc2c",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QQjR3UF80YXFBWmpLUzJwT3RKTnVCUEJlMUR3V2FjQ0NmeHNtSEd2WnlUMnBKNEE0ZEpSeFZ4dGZ6X3NUSzl4all1SHNlZGtOdFl6d29uZDlGYkl6MHVB?oc=5"
+    },
+    {
+     "at": 1797693567000,
+     "id": "a670ca9295aff",
+     "outlet": "شبكة رؤية الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOLTM2WENKeGh1allyYktxZlA4SFhPZHZMS2ZwbUlHVmY0WWJqRUlPa3VXN1hEUTI0cE1SMTJFeDYxQTVNR3pSdkNNY3lLbWZqR1hvaUJsMURHTzlqRy0tckxiWUYtdFh6bDBDdVpVdDUtbk9meTVHOUtNZFpWWktNcE1PdXlILUp1YUxiTGlxeW81VnZTZFdkNG5WOENyekQ4SzJQWEN3azRyM2wxRWFMOWp4VWlZOHhuYVdCVE4zUmFMeW9YaGh1X1FFWDFnNi1DZk1PeUFteXljREVQUXZLYkRsbXFVNlRRQUcxYzNUSGl5S1FvaWZFOU5vbWdnOGd2a0ZaZHBadUJkWVlWUEV2VERlaldSd1hpMkNicmtQX3QtLW1vZ2NLQnRHa3p3SDRlRW1Hc2ZacU9CVGlvd2VNUWwxV3E?oc=5"
+    },
+    {
+     "at": 1797700920000,
+     "id": "ab93d4d03a859",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Nam5sR181WGMyMlJXdW13VkdQVFBrSDlDLXZpZnUtOEE5X2F0TENWaXJIalVHazNTRm9vdWtXV0NhTTBETklR?oc=5"
+    },
+    {
+     "at": 1797717600000,
+     "id": "a679a0f6e5eb6",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qVm1scE5IUDRjUVZ1c1RSQktFbDJyVjkxdUg2S2MyZjlEOVFEMXFIYWJBM2F2eWtvb3VRTWtkSEdZNHNvT2Iw?oc=5"
+    }
+   ],
+   "last_at": 1797717600000,
+   "outlets": [
+    "المصري اليوم",
+    "شبكة رؤية الإخبارية",
+    "صدى البلد"
+   ],
+   "title": "سعر عيار 21 في الصاغة الآن"
+  },
+  {
    "first_at": 1797705660000,
    "id": "sc31a6e6c59",
    "independent_outlets": 3,
@@ -24428,38 +24472,6 @@
     "الجزيرة نت"
    ],
    "title": "أمير قطر وترمب يبحثان خفض التوتر الإقليمي وضمان حرية الملاحة"
-  },
-  {
-   "first_at": 1796425804000,
-   "id": "s8c569ae314",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796425804000,
-     "id": "aa95991c06148",
-     "outlet": "الجزيرة نت",
-     "url": "https://www.aljazeera.net/news/2026/12/5/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a8%d8%b1%d8%a7%d8%b2%d9%8a%d9%84%d9%8a-%d9%8a%d8%b9%d8%b1%d8%a8-%d8%b9%d9%86-%d8%b3%d8%b9%d8%a7%d8%af%d8%aa%d9%87?traffic_source=rss"
-    },
-    {
-     "at": 1796426018000,
-     "id": "a3fb8ac702323",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5349188"
-    },
-    {
-     "at": 1796447101000,
-     "id": "a263e274d61fd",
-     "outlet": "سكاي نيوز عربية",
-     "url": "https://www.skynewsarabia.com/world/1909153-%D8%AF%D8%A7-%D8%B3%D9%8A%D9%84%D9%81%D8%A7-%D9%8A%D8%B9%D8%B1%D8%A8-%D8%B3%D8%B9%D8%A7%D8%AF%D8%AA%D9%87-%D8%A8%D9%87%D8%B2%D8%A7%D8%A6%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9"
-    }
-   ],
-   "last_at": 1796447101000,
-   "outlets": [
-    "الجزيرة نت",
-    "الشرق الأوسط",
-    "سكاي نيوز عربية"
-   ],
-   "title": "الرئيس البرازيلي يعرب عن \"سعادته\" بهزائم ترمب ونتنياهو الانتخابية"
   }
  ]
 }
