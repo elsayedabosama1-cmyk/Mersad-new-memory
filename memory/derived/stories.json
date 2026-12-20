@@ -1,12 +1,12 @@
 {
- "items_considered": 26203,
+ "items_considered": 26229,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
   {
    "first_at": 1797715260000,
    "id": "sc562361335",
-   "independent_outlets": 23,
+   "independent_outlets": 24,
    "items": [
     {
      "at": 1797715260000,
@@ -213,6 +213,12 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pY1JwV1NvQUZHN0p4aTlPdzhoWmIyR0t2N29MOTNsTVVDTDNEc2JUN2dFUktkNWpKRVVrYXp5V25pMWVmSmRlYXFySC1JRzc5Q3p6S3lB?oc=5"
     },
     {
+     "at": 1797762107000,
+     "id": "a1540e40157c9",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOcW1xWWhXNU93ZUJURTFDaW9tQm82R1NNdjdhbUJQdU9VMFNidmxTYVFld1RVMDVhNU5pbmxLdFVWbXR2N0VueUFpTl9hOVVoOEEtcFhqd3pWQWVRdzNnTXVaaVN4d05JMG1TUmF3bzJfVnBLTjJ1WEdLVlU0MVc3Qzd6MlQ2cVBYY1BUdEZjdDM4QzB6TE1zeXBsOWFlWFRTdlVWQnlZS3h1SXZlVW9TTHdiTEpJQktBSlhiLXZsajJ4T29qSnp2bEtPMUowY0Rzalo1WFJVT1NzZVFHVHVDempZYktVX0JUaEQ3S0R6dFpESnBvdmY3WEFRbTN6YUkzY01oVDdqQkVHQlRzanNfV2g1N29EdGpYTVdNQjBTZlZHeEE3eEVmV0RSZm50RVJ3anBZaEdNU243am5DZ1Q0b2RZc1lrdENyTUFzcWNNdVlnQWh6S0Z1VUVKaWNTYjdXb2dWVmtn?oc=5"
+    },
+    {
      "at": 1797765060000,
      "id": "a3bdf6ddc02f3",
      "outlet": "بوابة الأهرام",
@@ -237,6 +243,7 @@
     "بوابة دار المعارف",
     "بوابة دار الهلال",
     "جريدة الطريق",
+    "جريدة المال",
     "سي نيوز",
     "صحيفة اخبارنا",
     "صحيفة الخليج",
