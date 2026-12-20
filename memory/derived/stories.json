@@ -1,5 +1,5 @@
 {
- "items_considered": 26288,
+ "items_considered": 26323,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -223,9 +223,15 @@
      "id": "a3bdf6ddc02f3",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMmFYbmI1SGRvXzVzbnJ6aTJyeE5fWWNzOU5OSllkOHVnelZhaFZDMVY3bXUzc01fSVMzMmZITGxVSlY5UHVrN0loU2E0ZVcxNG9TdjJB?oc=5"
+    },
+    {
+     "at": 1797772310000,
+     "id": "a2ed86058f49e",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ1ljVmdMMTVYdEhjd2dnQnVTdlQtNVViTWVBTUtQa1dPRmdXTmJmZ09WOURoZi0tM2pjZUdTVGpnMTVjZ2FMNjJOd1puWGRsYTQxRUttSHlkMGhudW1iVmltUFo2akJfcDc3MmlVdGdSUDQ5RWNFcHVjVXZuanJEUE5ka3UwcU8xajZzNk9zdnAxc2VQVnBUQU9EdGZhYkRGam5KU2pQRXBXbGd2Vk5yMGpJaGhPZEJ0M1d2ZFpwVTZaYXM0VDc1Ni1jODZDa2Y4NW9vVnRUMC15ck9BOWcxak5TalZlLXg5YXVUaTR2dnd1Y21CTHJkbQ?oc=5"
     }
    ],
-   "last_at": 1797765060000,
+   "last_at": 1797772310000,
    "outlets": [
     "FilGoal",
     "Kooora",
@@ -11098,6 +11104,45 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797730200000,
+   "id": "s1482986d52",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797730200000,
+     "id": "a6c7f20e3fb70",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxORnMyWmlXaUxUUEh2WFFIWnI3bDRVcG5FVkZNY1RCSUFLbWRkd0hGckZnLWp4ZE5pRDROTk9Ec0lsTVBqdldXT1d5azkxTVFZaWtpbWthM3MwXzFXZkFmbV9fSjRmRE05dUJGcFA5QTAzNmdHTUIwNjEtWjNCeGFIc3dCS25JdU9aQUxmeFlMU0RLQktJRnYxT214MDJ6bEVqWDFESUxWQW9zSVRjV1VQckg5WS10c3JpUGN5bjBWb3NLbWVnVFlXd05HZ3hxVjVYUXFJdXZhcUdua1RXcVFKNmVfQ21xV0U1QWlJZUMxVWppWi1ZZ0JRakhtSXJFdm1fUjhLVU8tSUVDcjVBTE1NZ3NaQ0hpODRac2Z4V205a29sRkwxMW01R0swNGRWWjd6aVBIdmZYOTVGVGxuTDlCakVXcU5SSDdkQV9aWWt3bzk2aVhrNDFIMS12Y2xOSGlvVGdQNlpzZ3BrOTd5LWFtaEFkZWZ1anFPa1BjSHg2N1owNzFienZyb2ZzajI5Q1c5dHNSaFpRSWFyeDhiSy1JRUFlNXdMLUk5VHZHUjZhTjg4VGdHelVzSzNhT1A0RlZSWXdFYXBtMmJnQUNqcnR2aWxreERDZEZPM2RDbzhLT05Zb0pOMWFaYmx0OGNhRGpQUHfSAewDQVVfeXFMTXhRSFFheGh1VEo3MmUwemdSMUk3eUpVTzVscTFjenR2WGJBZFBIWkxpZ3hVQ1BZenN5eEsza1F6cldGOC1MZkxJT1JNbjJjeDVEWGNBQlFhM1hHaUx5RHRxM2E0MUN6RWlPNWV2Z0tBX0hYYV9nX1BPcEdHSVpwVWF0clJLTHo5MTZuT2tUQU1VaU5maXZtQ0xON1NBN2l5U0pOdVFFS1J3TDJCR2xFaVJtdlhoYlZFdlJLNFVVeXFjNjZ4MW5sSFdBYjlYV2ozdThBTnRXNndOZkdXdzMtSlZpY29za3VRaGtYSU5mWWl5Vkk5VW9QLXZTSVVzMzN4RHdqRWRxLU5GcUlhUURib1F1VlkxUHE4dHRxWmFVcDhLUVFEdlZXbWhwRGh4NlFDQmgwYTA2WnVJa3UtazhoNTVpYXBCcHRhTTRhdkl6ZW5ZQWt2aXlqV3B2TUl6ckxBOHZDblAzS3BkN21QRHVZdldtM3RUT3R1RG9wS1BmdG1XWUZXZ1JpbjlHNU12SVNSUWdEano4SlNGcjNsc2xVTXBIZldacW5IU1RjNTdUTWo1dTVqNXp2VmFJLXV6T0YwQ0xsUlk1UTFYQlVHSWluQlUxbkRwcFVYQ3BhcGlmTHJSZGEyaERpRnNzWVJs?oc=5"
+    },
+    {
+     "at": 1797735856000,
+     "id": "a8846d87519e7",
+     "outlet": "مانكيش نت",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOd2lLa1hjZTF1VEdTc0lxZ3FaajYzTFQ1Y0pHRG5JXzBULW5TTmk2czIwY3BYc0c1TDVmbVpfUkw4QklEc3dsMTNBMFVPeU9Rb3VfUXFCU01LNmFsYXNzTnh5Rm1mR3k4WWhQaVhEcWdpTjFra2pnSzZyTzhQOV9pOUhXZmg2NjZvYlZTWl9oZkdIS200R2NubFRlbW5UWFE4cnNwaWZCSWtHWkFBNkN6emdFMFlQYzlaQ1V4Um5kRzFiZkNNREIydlpaZjJKUmIxWGVDbTBFU1hGbHpoQ2Jkc0VXS2VTanpYWER0QVBxendWRGRCdUpqU0t3T2d5bnBfX0N4TWVyaS1lUVFxV2ZLMV9icWpINHYxOVRGLUZrc1o5cFlpaW50UVZCQ3dhbmhPcklMZWZKYTNoQTQ?oc=5"
+    },
+    {
+     "at": 1797753180000,
+     "id": "a01a22b28cf62",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82WW5YTTlfXzdLTGxNZldhTEg2VXcxOEZfSjdJb2pGTWl0dXhCeER4dGp2ZmpXUXFjRVo0SzRNaW9ILTFuRVdR?oc=5"
+    },
+    {
+     "at": 1797771780000,
+     "id": "ab99fa42beca4",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uaDZ2WllPSzZqX3RQbXBVc3Q0aUVUZ2RMc1RueTRJaDAxZGpIQnRPQWFCSzZra3FQdHhxRHlOeDFXUjBRcFg3RlphUW1qcEJHY1pHYzZn?oc=5"
+    }
+   ],
+   "last_at": 1797771780000,
+   "outlets": [
+    "اليوم السابع",
+    "بوابة الأهرام",
+    "صدى البلد",
+    "مانكيش نت"
+   ],
+   "title": "جدول ترتيب الدوري المصري قبل انطلاق الجولة الـ12.. بيراميدز فى الصدارة"
+  },
+  {
    "first_at": 1797752174000,
    "id": "s7876f0eb38",
    "independent_outlets": 4,
@@ -16968,38 +17013,6 @@
     "سكاي نيوز عربية"
    ],
    "title": "روسيا تستهدف سفينة وقاطرتين تنقلان شحنات للقوات الأوكرانية"
-  },
-  {
-   "first_at": 1797730200000,
-   "id": "s1482986d52",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797730200000,
-     "id": "a6c7f20e3fb70",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxORnMyWmlXaUxUUEh2WFFIWnI3bDRVcG5FVkZNY1RCSUFLbWRkd0hGckZnLWp4ZE5pRDROTk9Ec0lsTVBqdldXT1d5azkxTVFZaWtpbWthM3MwXzFXZkFmbV9fSjRmRE05dUJGcFA5QTAzNmdHTUIwNjEtWjNCeGFIc3dCS25JdU9aQUxmeFlMU0RLQktJRnYxT214MDJ6bEVqWDFESUxWQW9zSVRjV1VQckg5WS10c3JpUGN5bjBWb3NLbWVnVFlXd05HZ3hxVjVYUXFJdXZhcUdua1RXcVFKNmVfQ21xV0U1QWlJZUMxVWppWi1ZZ0JRakhtSXJFdm1fUjhLVU8tSUVDcjVBTE1NZ3NaQ0hpODRac2Z4V205a29sRkwxMW01R0swNGRWWjd6aVBIdmZYOTVGVGxuTDlCakVXcU5SSDdkQV9aWWt3bzk2aVhrNDFIMS12Y2xOSGlvVGdQNlpzZ3BrOTd5LWFtaEFkZWZ1anFPa1BjSHg2N1owNzFienZyb2ZzajI5Q1c5dHNSaFpRSWFyeDhiSy1JRUFlNXdMLUk5VHZHUjZhTjg4VGdHelVzSzNhT1A0RlZSWXdFYXBtMmJnQUNqcnR2aWxreERDZEZPM2RDbzhLT05Zb0pOMWFaYmx0OGNhRGpQUHfSAewDQVVfeXFMTXhRSFFheGh1VEo3MmUwemdSMUk3eUpVTzVscTFjenR2WGJBZFBIWkxpZ3hVQ1BZenN5eEsza1F6cldGOC1MZkxJT1JNbjJjeDVEWGNBQlFhM1hHaUx5RHRxM2E0MUN6RWlPNWV2Z0tBX0hYYV9nX1BPcEdHSVpwVWF0clJLTHo5MTZuT2tUQU1VaU5maXZtQ0xON1NBN2l5U0pOdVFFS1J3TDJCR2xFaVJtdlhoYlZFdlJLNFVVeXFjNjZ4MW5sSFdBYjlYV2ozdThBTnRXNndOZkdXdzMtSlZpY29za3VRaGtYSU5mWWl5Vkk5VW9QLXZTSVVzMzN4RHdqRWRxLU5GcUlhUURib1F1VlkxUHE4dHRxWmFVcDhLUVFEdlZXbWhwRGh4NlFDQmgwYTA2WnVJa3UtazhoNTVpYXBCcHRhTTRhdkl6ZW5ZQWt2aXlqV3B2TUl6ckxBOHZDblAzS3BkN21QRHVZdldtM3RUT3R1RG9wS1BmdG1XWUZXZ1JpbjlHNU12SVNSUWdEano4SlNGcjNsc2xVTXBIZldacW5IU1RjNTdUTWo1dTVqNXp2VmFJLXV6T0YwQ0xsUlk1UTFYQlVHSWluQlUxbkRwcFVYQ3BhcGlmTHJSZGEyaERpRnNzWVJs?oc=5"
-    },
-    {
-     "at": 1797735856000,
-     "id": "a8846d87519e7",
-     "outlet": "مانكيش نت",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOd2lLa1hjZTF1VEdTc0lxZ3FaajYzTFQ1Y0pHRG5JXzBULW5TTmk2czIwY3BYc0c1TDVmbVpfUkw4QklEc3dsMTNBMFVPeU9Rb3VfUXFCU01LNmFsYXNzTnh5Rm1mR3k4WWhQaVhEcWdpTjFra2pnSzZyTzhQOV9pOUhXZmg2NjZvYlZTWl9oZkdIS200R2NubFRlbW5UWFE4cnNwaWZCSWtHWkFBNkN6emdFMFlQYzlaQ1V4Um5kRzFiZkNNREIydlpaZjJKUmIxWGVDbTBFU1hGbHpoQ2Jkc0VXS2VTanpYWER0QVBxendWRGRCdUpqU0t3T2d5bnBfX0N4TWVyaS1lUVFxV2ZLMV9icWpINHYxOVRGLUZrc1o5cFlpaW50UVZCQ3dhbmhPcklMZWZKYTNoQTQ?oc=5"
-    },
-    {
-     "at": 1797753180000,
-     "id": "a01a22b28cf62",
-     "outlet": "صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82WW5YTTlfXzdLTGxNZldhTEg2VXcxOEZfSjdJb2pGTWl0dXhCeER4dGp2ZmpXUXFjRVo0SzRNaW9ILTFuRVdR?oc=5"
-    }
-   ],
-   "last_at": 1797753180000,
-   "outlets": [
-    "اليوم السابع",
-    "صدى البلد",
-    "مانكيش نت"
-   ],
-   "title": "جدول ترتيب الدوري المصري قبل انطلاق الجولة الـ12.. بيراميدز فى الصدارة"
   },
   {
    "first_at": 1797724800000,
