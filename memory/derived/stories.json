@@ -1,5 +1,5 @@
 {
- "items_considered": 25347,
+ "items_considered": 25397,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -215,6 +215,12 @@
     {
      "at": 1797683760000,
      "id": "r123405353224",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43cnpWX2Y2WEhnWG94b0oyMjZ0ZExJX05HdTlxWFNadVdGV3lwUU5aUEVXMm03TXBYaE5FSHZyQ2pDMVRHa0Nz?oc=5"
+    },
+    {
+     "at": 1797683760000,
+     "id": "a123405353224",
      "outlet": "صدى البلد",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43cnpWX2Y2WEhnWG94b0oyMjZ0ZExJX05HdTlxWFNadVdGV3lwUU5aUEVXMm03TXBYaE5FSHZyQ2pDMVRHa0Nz?oc=5"
     },
@@ -2743,6 +2749,12 @@
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSDA3bi1ueWtSenlMTWlIeDNLcUt3UHlSN0xvVTVuTndUR25NN1YzcllWR253d2Y0MUhaNjJuX29FN0xpQ2tZcmY2dy1idWoyUE1QcUF0aS1hOVhpTEF2SlpwZEpwUGQzbjViT2RiWGc1eUJXN28xdlVSVTF1ZzRsT2FwU2RROG9NVlFNN1JGa0NPdWp3MHRmVnVNel8zWFdKUzhoNFFhNnJsb0dMS2pIT1RRei11VTVhaUdfZlk1ZWNESGlvRzZTT1I4TTVCSDgtMkZ6WTJDTEJTOUFXcEVpUHI1bVpHM25rYjVJVkxVbVRXU0dPcVhCSnhoWUxSUXFjYTNCOFVKbTdvWlhjUzhqNktuU2xsa2xaSzJxYVJR?oc=5"
     },
     {
+     "at": 1797685165000,
+     "id": "aa130eb071062",
+     "outlet": "جريدة المال",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSDA3bi1ueWtSenlMTWlIeDNLcUt3UHlSN0xvVTVuTndUR25NN1YzcllWR253d2Y0MUhaNjJuX29FN0xpQ2tZcmY2dy1idWoyUE1QcUF0aS1hOVhpTEF2SlpwZEpwUGQzbjViT2RiWGc1eUJXN28xdlVSVTF1ZzRsT2FwU2RROG9NVlFNN1JGa0NPdWp3MHRmVnVNel8zWFdKUzhoNFFhNnJsb0dMS2pIT1RRei11VTVhaUdfZlk1ZWNESGlvRzZTT1I4TTVCSDgtMkZ6WTJDTEJTOUFXcEVpUHI1bVpHM25rYjVJVkxVbVRXU0dPcVhCSnhoWUxSUXFjYTNCOFVKbTdvWlhjUzhqNktuU2xsa2xaSzJxYVJR?oc=5"
+    },
+    {
      "at": 1797696334000,
      "id": "a4905f574b2f2",
      "outlet": "بوابة دار المعارف",
@@ -2759,9 +2771,15 @@
      "id": "a17ad1160fbeb",
      "outlet": "اليوم السابع",
      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPMFZxWS00Q24yb3BvRnA1ZlVqakRnZ04wbXpLMk9GLUI4TGRBVkpKN3cwMHZITXpncHI1VTdEaXV4V3Bhbkd3LWxlY3U4ZzZDaEk2X0lvN2xJLUxhZEZlakpoekpHVHpITzVYYTFXSDNSbVNJWm5hUER6RlJSdDNUUExGdmVLaVROWUYxZW5mN1RrcnpwUUowQnc2VEZxenIwczFLSWJUSjAtSEQ0dlQtQU1jelIyaFRwYVozbDJhOU00N2czZ295Q3B3Mjh0S0dHbDhtMGRmVXpyWXozamNsVlhSVzhFOXZlSXRlMDhIMDk0Y3p3cnZ4YXNTOHdfVy1xYjY0ZmlhWnNOaHFiUTdVN1E3WmtyaWp5c25uT2tUVWkwaG8wdGNjY0p4WVVkZm90b2tZZEZCUGhBM2tOa2NkaWttYUlsQW44aXNTMTctV0ZlZmhYaHBVRzVHUTF2N3d5WU40Z0Vzd2xBRnlDNnNsZVFtSFI5UC1SeUpmUUZscUJ0d2tTRFVXLU1pTDM0a2FNWVJnTnRfRWV4MUl4Rm9acWJtdXlXUmQzM0sxWXFFT3pmOVFZYVdPTHhlckxBVTFCeFJrd0hQRmZBc3dCOTVUVXh30gHMA0FVX3lxTE9xNUtBaGRYWGN1Z3NMSEd0UmdnYTVycThhZktwdElsa0Y0MkNqd0hDbzZKakNldjBnbE1PdzVTZzNscjJtLTMzWTAwVDVBaXkxRG4tWFp2N3ZfVlRyVDZ1RXBOR2RXbXlQNXlJOVQ3SmV5bFp5TUNQX2dNUks3OWdLX3JLVUs3ZFRTcDdMT3BWVUlKMWlwNkNuaDlRd2VadFRuZ0ZqMlJVZmR4SWlJaUkxZXAxemhESWFrTm1pa1RubzBjTVV2VVhkTVFJcU43WDJtN2x5NG5sOFExdjgxa2h4cUtlUzl4T3l3ZWEwa0xQS3JQVGh1eFh4SkpLQ0lnbERSNTN3YXZTSWNES1lQY3JCU1dheWFUc2cyY1hJX0s2RHFSa0lzSzNZUGV3cVhKbS1ZMzFfVHNsbmt0eXI3LW1XWlA1aDZtVXVIRWpQMnJuSllkMkxMREhxSUxzZ0pLNFExYWluZV9zM2J0OGpwTEtiWVJTNktFeG1UbDZMRDBIc2ZHSTM5SG9lX3VwLUdEalZmRnZ2VUh4d2FTY051UGxhRXo3WThidjdDUzVqXzJvT0wzVXZKMUJBaWdPN1k0NHRHR2xaakE4b1E0NFY?oc=5"
+    },
+    {
+     "at": 1797721200000,
+     "id": "a7b6c2045af5b",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOT3ZCeDZqTEM5YzN3aTY2QlRrVTJwYzVGem9EYUo2Ym1LTHMxMEdTMzZSWVNteGdheUpsTXZaRkxidFBIbkZzMFJyRFcwbEtuZklWMTBQRHA4eENueG0yX25Fb3hXUFZpOXBhY19yWjNTb2JKSkxTTzloU0pRYVhweVlGOXk5UDdEZXhUODg0Q09FeHBBV0NSR1Y4M1AxTU1mNXhHQl9PTXNfd082cGdxNmtXLTlpbG1rUnF5MlFwTzFOT21nWUx4WFpLdFROcWVBNXU5Uk51RFlYanhDbVhKZ044VU1XSjE3dUhONDdiQmZuWlNTOVY1T21Cd3lzbVJSZ0lIblczcURYTVdkYjlhdk5NaWhQWGRfbWI0dkJjQTVaUjRqN19KMmZmbGRidGNUTm1jbDZaOG5Kakw2WElyMVpHR2Q3M05UVmxtdmNVLWZhbDlvbVAzWjd0OHR6VmFmU2VQd3MzcFRwTUpkRS0zS1JmMUE4SVZLeTMtMFhCUnBUV0NZY3JIQjhaUGdfWXpiWWtIc3FUMldvdVRCX0xn0gGaA0FVX3lxTE1MTm9DMS1KUXE2dDFrV3k4NThvQllRUGpFalVWQVpOb1pydjJ0WjB1dW00MjRzV0JzZ0VadHc0ZmhQdjktWTdsN3lUWjhOc3RZUU1HaTVDaG9BaGZGbE5mMHhVRW9IM0QzQll0M2Z4SC1lU2d1Z19oWEx4a2htNjYtUmdQdE5vXzFuZk0zbVU2YnZOUUVXb05tNzJxclhvblU1OE9nMThXQXE4QUpubDhVVHdMMS1QVTU4WVI0RWxNWldoRUE2aVJBQlBXcHk0Nk5zdms4eW5KeGZscjRYNDUybWI0a1lNZmhjY0RRdzFlZzZvWjM3dFAtUUF1QThjQTIzcVFNTVhjZy04d21wU3NOcDM0NnFxSXI5Y294ajRSdE0xV05vblpxY3NneE02X3Z3ajlBMW10VXVJOTlqVldvN095V2d0YUoyM3d6dmJNdktETjk3VGRuMHhlQmtyU1k3VVhOOU5ZY0FSM09zb0hBa2RUeDh3emRtSkRxRHd3R3RZUURoWlJtT2hNV0luVi1Fb3Z0Sm03Znh3?oc=5"
     }
    ],
-   "last_at": 1797714000000,
+   "last_at": 1797721200000,
    "outlets": [
     "www.elzmannews.com",
     "إرم بزنس",
@@ -10562,6 +10580,45 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797640680000,
+   "id": "s358d9a7987",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797640680000,
+     "id": "a1a7e1fb82d39",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81YnBkQ3ZIVkFlZ2N4SkNWbUxtaEJPOVdZVjJ4c2o4VnNsbDlWeUktdUZuZmVfMEJjWWh4MUMxblg1SUY0Mm1iakNTX0RONFpKa0sxQkRVRWUxRjlGeVpz?oc=5"
+    },
+    {
+     "at": 1797660194000,
+     "id": "aec62a006b14e",
+     "outlet": "بوابة روز اليوسف",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lSWhQdTJOeHlYWU10aFVjamg1aU0tNFV0V1JITUlyT1U2X3NCNEFNTnRXQXhGSGdmZXUzYlV3ODh0TUlzSm1ZemJBcFNWUQ?oc=5"
+    },
+    {
+     "at": 1797662663000,
+     "id": "a8108ea7a0387",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQSW5Sd3V0OFU5ZndETUE0Mi00aXNESVZhQVNkQmxCRmRoUnBqRE9wTGpvWFVTeFpwS1l1dzcxTGRCOWZ3Y2o4TTlHZzl6RWpzcEp6NzR0Y1Z0SFNwMFF6ekt4MHVzTDNBSzNNU2RBaWh2aVN6S0JvNzFIY0h5TjFacEkxbU13dzBqb19ONG1TWEtFbGcxQzNDWWFEU0U0NWVGV3pCYlhZR1JucTJoNnFLbVNfSlhJX2J1SnhHbE9zbzNMYjFzb20zUkc4VTd6OGFvWjJGU2hKampVWTFLS3pqekxLalN1dGJ3TFNyMjlRbGIxYm9fV1g5OFIwNjJxX01LTWN3SllmbFdUdFc0cmVLSlM0bXNmSWpOWTVPNnphMDd0T2NDeXljTE53QjBwZVNhUi1RdTdWcXVKaG1NUThFZlNWcXIzOEFnQXJuYVh2TmVQRHRFUTZEamVRaDQyS1UxWXEzZjFYektLak5VNDE2THBvLXJCblEzUkFmc3NjeEZjUlRXUVZ4eDNzTmRla1J6VXFpTXNGMWFYTnEyNlE4UDdpSzgyUjFRQkRBRzRpRTBZaXRpZkpyQjd2TFNPcXpiaWpnb0ZxU2Q2Y1pLd0J1THdXdXNNLTdERldINHhjc095a1N1TXJHUXAyaTZKc2U5SFhyRkxYWnJfT2YwampLOTkwSzJOc21DV3FKcXdTcVNqTTBqNHdHZDNsQno0eUNGM3dOS1U1cTBwZWM?oc=5"
+    },
+    {
+     "at": 1797713415000,
+     "id": "ad3e1d4c0122c",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xSlUwTUdZV0dUYVp1bC1xb09DLWZybk5GTlZ3S0VFU0FrVlFPaHM5SjFfNXRWSHB2NHMxSDR5MXJmbk5IUU1qc3k5RUZwQmpJcU5VMURCRW9CTkZm?oc=5"
+    }
+   ],
+   "last_at": 1797713415000,
+   "outlets": [
+    "المصري اليوم",
+    "الوطن",
+    "بوابة روز اليوسف",
+    "مبتدا"
+   ],
+   "title": "سعر سبيكة الذهب اليوم السبت في محلات الصاغة.. تحديث جديد بعد تراجع الأسعار"
+  },
+  {
    "first_at": 1797652800000,
    "id": "sd92d211836",
    "independent_outlets": 4,
@@ -16805,38 +16862,6 @@
     "سكاي نيوز عربية"
    ],
    "title": "رئيس الوزراء اللبناني يرحب بقرار مجلس الأمن بشأن اليونيفيل"
-  },
-  {
-   "first_at": 1797640680000,
-   "id": "s358d9a7987",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797640680000,
-     "id": "a1a7e1fb82d39",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81YnBkQ3ZIVkFlZ2N4SkNWbUxtaEJPOVdZVjJ4c2o4VnNsbDlWeUktdUZuZmVfMEJjWWh4MUMxblg1SUY0Mm1iakNTX0RONFpKa0sxQkRVRWUxRjlGeVpz?oc=5"
-    },
-    {
-     "at": 1797660194000,
-     "id": "aec62a006b14e",
-     "outlet": "بوابة روز اليوسف",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lSWhQdTJOeHlYWU10aFVjamg1aU0tNFV0V1JITUlyT1U2X3NCNEFNTnRXQXhGSGdmZXUzYlV3ODh0TUlzSm1ZemJBcFNWUQ?oc=5"
-    },
-    {
-     "at": 1797662663000,
-     "id": "a8108ea7a0387",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQSW5Sd3V0OFU5ZndETUE0Mi00aXNESVZhQVNkQmxCRmRoUnBqRE9wTGpvWFVTeFpwS1l1dzcxTGRCOWZ3Y2o4TTlHZzl6RWpzcEp6NzR0Y1Z0SFNwMFF6ekt4MHVzTDNBSzNNU2RBaWh2aVN6S0JvNzFIY0h5TjFacEkxbU13dzBqb19ONG1TWEtFbGcxQzNDWWFEU0U0NWVGV3pCYlhZR1JucTJoNnFLbVNfSlhJX2J1SnhHbE9zbzNMYjFzb20zUkc4VTd6OGFvWjJGU2hKampVWTFLS3pqekxLalN1dGJ3TFNyMjlRbGIxYm9fV1g5OFIwNjJxX01LTWN3SllmbFdUdFc0cmVLSlM0bXNmSWpOWTVPNnphMDd0T2NDeXljTE53QjBwZVNhUi1RdTdWcXVKaG1NUThFZlNWcXIzOEFnQXJuYVh2TmVQRHRFUTZEamVRaDQyS1UxWXEzZjFYektLak5VNDE2THBvLXJCblEzUkFmc3NjeEZjUlRXUVZ4eDNzTmRla1J6VXFpTXNGMWFYTnEyNlE4UDdpSzgyUjFRQkRBRzRpRTBZaXRpZkpyQjd2TFNPcXpiaWpnb0ZxU2Q2Y1pLd0J1THdXdXNNLTdERldINHhjc095a1N1TXJHUXAyaTZKc2U5SFhyRkxYWnJfT2YwampLOTkwSzJOc21DV3FKcXdTcVNqTTBqNHdHZDNsQno0eUNGM3dOS1U1cTBwZWM?oc=5"
-    }
-   ],
-   "last_at": 1797662663000,
-   "outlets": [
-    "المصري اليوم",
-    "بوابة روز اليوسف",
-    "مبتدا"
-   ],
-   "title": "سعر سبيكة الذهب اليوم السبت في محلات الصاغة.. تحديث جديد بعد تراجع الأسعار"
   },
   {
    "first_at": 1797640620000,
