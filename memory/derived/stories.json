@@ -1,5 +1,5 @@
 {
- "items_considered": 26171,
+ "items_considered": 26203,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -211,9 +211,15 @@
      "id": "a83e9c05e1736",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pY1JwV1NvQUZHN0p4aTlPdzhoWmIyR0t2N29MOTNsTVVDTDNEc2JUN2dFUktkNWpKRVVrYXp5V25pMWVmSmRlYXFySC1JRzc5Q3p6S3lB?oc=5"
+    },
+    {
+     "at": 1797765060000,
+     "id": "a3bdf6ddc02f3",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMmFYbmI1SGRvXzVzbnJ6aTJyeE5fWWNzOU5OSllkOHVnelZhaFZDMVY3bXUzc01fSVMzMmZITGxVSlY5UHVrN0loU2E0ZVcxNG9TdjJB?oc=5"
     }
    ],
-   "last_at": 1797760440000,
+   "last_at": 1797765060000,
    "outlets": [
     "FilGoal",
     "Kooora",
@@ -16797,6 +16803,70 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797723960000,
+   "id": "s0aa1247d50",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797723960000,
+     "id": "ac7d16d1fcc7c",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xdGZ2RElhSk10cUo4Q21QQm54TTRmd3RweUx4bVVabmhaVW00eWt1QTN0M2VjVFBTN0hid0gwd3YyeEYwSTBXRTcxUFVtM0FUcWdIYkY4bWFtOXlWM1pz?oc=5"
+    },
+    {
+     "at": 1797757620000,
+     "id": "a593d615788c4",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwMk8yU1dBRXhucDRVbEl6bWh2bk5VTnh0dndEQXA4YmpWNjBPaUNPT2lZSENUTDd6blA0NldrTG5MRzU0cGZWMVdPR3cxUG9OUXRfLVZ3?oc=5"
+    },
+    {
+     "at": 1797762360000,
+     "id": "ab8b3de3c767d",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOWnJyWjRGelZHWEVwLWRHMjJCXzVTazJsbVFHcExSdHUwZ0xPME1pUGRYZU43VURHVk9rUi13Q015R1RqVGoxLVNINkdoemhVM012TkRwSDhUblM3TlhTNXh5aWczNEt2elFsMl9DWFZZVDBXVllhQVIzWjNDdy14S1F1VFFETFAyM0RlcnQwZEsxd1RMcGtHSlg3U0M2ZVdTOXloODFXbGJDdzZWRFdVTmJVY2VKSE1saHJRc21TWFhEclE0UDFZaDJmZE5mbTRLbl83Ql9RcXhkT0dsdTFSS3hDdVB2elVaNlYtV19WZDFscUtSYXB4azlfaGh0aWZEYU9OaHV4empXMWRiRmE4RXlrMExVRzNiQUdNZTFDY291d21DNU1qbTlFOXhXWF8zTHNsdmVuV2hHaC1QdjdnNEFhN2hERjI4M21oMzJ5SGdpbGVUaVNZbW1nNjZ0QThkYUZBYlZUTU9XRHY1dnlfenlNc1RGVDdyeUZGSHItTXV2eG5ZLTFYV3IzNGltOUh0eDBzdHBtZVdjc3R2YlpBa0ZCY3NBS3hIcEc4bnpSX1UydVVJR18zeWJxeXJRS2lIYU5uWWFxeXBUQVZrTWxRSElUQ2VfUTVEVTlZeTBvLVNrNjFPVERqU0hlMDljamxVV2FVY3FrOVpWTFlzblFZbDczSk9qc2NpQVFuYmFNR0xGNEMxVFRYMUFlZ2g3UdIBmARBVV95cUxOdXNzcVQ3NDZLT0NFQWJXcWQ3X0xDd1Fobl9RSWZLZnBvREs0dVpkX2JqMVpUYUhjOV9zcEVKa0NrUG1NRi00Um1sMDVEbE1KbnVxMUpYLVhoX1N4WW0tRk5ESnRWWnhGZ0tsV2FXcU9HcnlXMl9Ick9sc05SZS1SeVpiNVlSMDdIYW5Jby1SWm9Vemw5dkRydlYzQ2pHRk54dkFCN3UzX25SV3FEdDFjdE5RT0E4R1R5VlJfeTgwdGtETEhCREp0amdGQkVnd2FOLXJYX0MzVVgtTkEtb3E2ZnZLVFZCaGhJVFUtRVo2LVVzMzIxTkE2dGxrUi1xbTk1UDl6RHVnVzBjRTl2N1NSVlpsM0UyZ1g0cUw0dlNSX3FDRW10U2RuYU1BbGVQXzhZbHNMcGhRQVFfTTZNR25MSkh2QVRNYkJZd3g1OXY2elNNdzQzU2wyR3NiV0VnbFlOOFB3SHVyeEZwNURkQWJWTWd6djhOaUN4SDZiZ0VhajFhd1VJV3k3WFhETDhWQUE1X0w5ZVlRbENKYzA1M28wSWVkMzV6N3JzUlFRYlo1QnZsZG51blNFdTBzX1RpWVl5bjkxRkJrZXZmWER6WTlIVmJCSC1FOEZzZnBhYVJnZnhVeW41UE5IY01SLUxVdGQxV0V4Yjg4d0RwZU8yNXVUeEFIUUxKaEdldWNfMHZqZnEtMTRlMVBDZQ?oc=5"
+    }
+   ],
+   "last_at": 1797762360000,
+   "outlets": [
+    "المصري اليوم",
+    "اليوم السابع",
+    "بوابة الأهرام"
+   ],
+   "title": "بن جديدة أساسيًا.. تشكيل الأهلي المتوقع ضد الرجاء في الكونفدرالية"
+  },
+  {
+   "first_at": 1797687342000,
+   "id": "s7dd1413b8f",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797687342000,
+     "id": "af3e36365a0c2",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5354544"
+    },
+    {
+     "at": 1797754616000,
+     "id": "a583cf1636e54",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/news/2026/12/20/%d8%af%d9%81%d8%a7%d8%b9%d8%a7-%d8%b9%d9%86-%d8%a7%d9%84%d9%88%d8%ac%d9%88%d8%af-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87-%d9%8a%d8%ad%d8%b4%d8%af-%d9%85%d9%86%d8%a7%d8%b5%d8%b1%d9%8a%d9%87?traffic_source=rss"
+    },
+    {
+     "at": 1797762208000,
+     "id": "a575213a6b17a",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261220-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%B4%D8%AF-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D9%87-%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+    }
+   ],
+   "last_at": 1797762208000,
+   "outlets": [
+    "الجزيرة نت",
+    "الشرق الأوسط",
+    "فرانس 24"
+   ],
+   "title": "«حزب الله» يحشد في وسط بيروت... ويهدد بتدابير لتوسيع احتجاجاته"
+  },
+  {
    "first_at": 1797751340000,
    "id": "s85063fc7d8",
    "independent_outlets": 3,
@@ -24753,70 +24823,6 @@
     "صدى البلد"
    ],
    "title": "مواجهات نارية في الجولة العاشرة بالدوري المصري.. الزمالك يصطدم بالمصري والأهلي يُواجه غزل المحلة"
-  },
-  {
-   "first_at": 1796460310000,
-   "id": "s973120aa4a",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796460310000,
-     "id": "ac9879e34ab7b",
-     "outlet": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxPOHA2QzNtMnA5UU84TmlUT2k0WGh1cFlKQ2ZZTXVYZmRVS2E1Q2FNcU9OU0IwUThmeV8xUFFmb19VMHpraENzaFM2dXdlMzQ3WjBra01IUlB2Q1ZzdGdaRUlNZnBVc1VDYmZ3YUh0R0dpTzEwYXdmRUh6YnpPb0ZPYkxKWW1yQ1ZsdUdhU1diZ0o4b2dvLUJGOHNCTHRQUGJKaTk4NVYxMVhnUnNza3FLVEcxdFVjanpjdVlSczlRMU91elpUOU5sVG9DUGl5OHZFY1ZoSWYtdk1RTDFCQUIzS0lSb2hWYkpYWWNTZFJzZEdOVmFuM1djc1kxb1RYamI0SVRja1BFbGJTcnFTanQwNTJrRXF6d1NEQVpaTGNrbWk3ZEh6WjFZRlhTUlFQMUhPWXdkUFU4YWZYb3RBN1ZlWkNmQXU0Tlp1TEVjOFZ1Vno2ZDEydi15VzMyOFdRT3pfTDdYdUxnd3poRnZwSXczNkZmcW5uNlVCZldoMjB3M3RWLXlhVE9UelhCTnFLTzNId1E4Q2JOVWVaeDl3bm9GS1hDamIwbkFPWHViUnN1d010ZkdjQkRPZ1ZnclR6N1QwR1FIVVVmTUxybG1mckxZR3I4LXpwZUp0bTRvTnJRc0tfRVItaHdZUmlBeERyelA2a1lCT2JjaFZENks0cFVWOGRIc2tZRFdXSU5jOU1YaFFBakEtS3hibHVHNThxS3NKdmRiRl9DNkVqd2h6UUNpZU9vbmhzU0dZQ19ySU5kR3Y1NDJzYXVkNlFTN1Rub1lIcE45V2RXTHFkZVJNQ2VOQUlKVmw?oc=5"
-    },
-    {
-     "at": 1796463660000,
-     "id": "a1574bdec5f76",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vb1Y3b1pXLVRRcTVOanFWRVpURUlRdHkyZjVMZVJQa05Xd29oLUNZOEtWV1lJSWdSSUlzZEp4TFdmVFZYQUItZW1ILW1mRnFIbGJjRE9iTkt0SGwxUXdz?oc=5"
-    },
-    {
-     "at": 1796468721000,
-     "id": "abaa4fba374c7",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=IPeb3lyuFk4"
-    }
-   ],
-   "last_at": 1796468721000,
-   "outlets": [
-    "Anadolu Ajansı",
-    "القاهرة الإخبارية (يوتيوب)",
-    "المصري اليوم"
-   ],
-   "title": "غوتيريش: لا سلام بالشرق الأوسط دون الاعتراف بحق الفلسطينيين في تقرير مصيرهم"
-  },
-  {
-   "first_at": 1796461643000,
-   "id": "s3fcc7444e2",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796461643000,
-     "id": "a4d15408a9029",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yc1dWTlpISnFsX296UjNZdVZXaEc1cUgzVTVEdDE4RW55eVZ1dUdMTTJPZjF1MXluSm5ZTnhWTUxuTGo4LUtqSG1IRW04dzBOWUZF?oc=5"
-    },
-    {
-     "at": 1796462832000,
-     "id": "afb65acf10f55",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVVsUTBTNlJBOG9ZTW1OYzdmdHhtNmRtTzZUWkdsTTBoSDRWY0RnTTUzM0Q0V1NldFAxX0ViNThuQm5wTU52SGtVNmw4bjNLVmJGNzl4NktNbjJ0MDJEdlgxcFdPSzZkTFA0dXJ6SDNMMllGYk95alVrTUhNcFE5SDNsOWNFa1FsZVpnYjRFYkI0Rjh1c21OZHJKQVdaQ0hfWGNsYkpYWQ?oc=5"
-    },
-    {
-     "at": 1796468400000,
-     "id": "ae6ea951b2eeb",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNOUdIMHlUbDJZNTlJUXAtZHA5dFRuZXpMbVByUmpBWk5sU1lpbGE3eFo5Rko5ZVVGOGs5cGtTanNha1NmTXB0MWFiQW14WTgtcUVSOVQzSW1NaVRrT0RFUGp6eHd2VzZGbGstSGtRNjkxUzlEaF95ZklGRXRHcm9sZzJXQjlHUER1UTlQMnhpVGtmZXJLY2Rjd3JBM2ZxQ0FJMUlQQmR2TlMtd1I1UUE1SkhPVlZ3SEQxNkIyVUdCX3c4bmpYQVNiYlR3QnAyTURjSlU2dDNZYTJrbUtTc29jLTdRMzJVclRLMkZCRUwwM3czSnhnT2VMclBwNkJrOGZsVjBJdWdDYXFUOGk3TElyZlJKS3RmZFg4UlQ3cWNEc2l4Ulltc3M3YXFuSWpoeXRSSUJPT05hQWlTMmJnYXBnczltVXNFbG4taklRWWdHMzBaUUhKc1B4SFpSTzdrTHhTNWtLVzR2U2NSdXVXVEFWMUxKLWI0Wm84dDVMUzlPbTdIamh0T2NWTkNyUTZvYlJvLVlKLVZPME1rd3R2aE80S3NCZkVtR0oxZEZLYTlCLW9PRy1MM3QxZHdiQTJpNW5XdG9sZFNEVkVLVHJteFJuNE5wODlDSHFTYkdXWWJ30gHYA0FVX3lxTE9uanlJZ2RXc0RYZGQzbmhUODZPa0tzRWs5blpnRC1PQVg3dmxrU0ZZekF6Rjg4dlNoRXk1bDd3OG1SdjNObHg5NU9UczZteDBLcEJyWkd2QjRINEpqMzdrRjlzZk1qZlN1OGwtTVdIN2hfRUtSWWw0c25yVlpCSjY0VFBHSGhVcTlmVWJfbE40aDJIZTFfaFBKcS1WaVNtbFFsYnhqVUlpSmExdFhEcklqdS1YNWEzM2RwdnQwMk9ZTzJMejB1V1Q1NloxVW9LYkN4N0ZsWDlNUFA0aTBIbWVER3RxYTJla1J6eWZWamFfcG5CdzZPMy1pVllKenNhSzhwcWRHR1l6b2pLaGZXNTQtUWhwcktvQXlDcS10S2lTdjNBV0ktaHpYRHBoOWZVdE5JbzREYnZqRTZkcHhDcnpCdnF0WF9TNWRVaHNLVjhXeEVLWTNPcGxnOXY2OTctemV2Vk51OWFCVDdsTHJvdkRZYkxMM1FfclB2MUUzb3JSS2JHblRWdW4tM0JVQ1Z0Zl9Ia0xIZlBEaktOVmZ5eWxDb3hIT1FuSXZ3cDVVUDQ3Rm1wb2NEMVUwYm1wWlcyZlkyYUp2RUVzX0MtTi1FSk9adXZ4VWVNUDY?oc=5"
-    }
-   ],
-   "last_at": 1796468400000,
-   "outlets": [
-    "اليوم السابع",
-    "بوابة الشروق",
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "محافظ بني سويف يستقبل وزير الشباب والرياضة لافتتاح حمام سباحة ومنشآت رياضية وتفقد فعاليات شبابية بالمحافظة"
   }
  ]
 }
