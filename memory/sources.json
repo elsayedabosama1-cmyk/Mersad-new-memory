@@ -3,10 +3,10 @@
  "sources": [
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -19,10 +19,50 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "cat": "اقتصاد وأعمال",
+   "id": "src-7a466b92db",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "المصدر",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-a278a603c8",
+   "mode": "auto",
+   "name": "البورصة نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-cd220cf4a3",
+   "mode": "auto",
+   "name": "سي نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -35,10 +75,10 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-3141b06f11",
+   "cat": "أخبار مصر",
+   "id": "src-d6a87359f5",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -75,6 +115,14 @@
   },
   {
    "active": true,
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
+   "mode": "auto",
+   "name": "يلاكورة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-551b434c68",
    "mode": "auto",
@@ -87,14 +135,6 @@
    "id": "src-097f7f47a1",
    "mode": "auto",
    "name": "الهيئة الوطنية للإعلام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
-   "mode": "auto",
-   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -116,25 +156,9 @@
   {
    "active": true,
    "cat": "اقتصاد وأعمال",
-   "id": "src-a278a603c8",
-   "mode": "auto",
-   "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
    "id": "src-f2e516bd41",
    "mode": "auto",
    "name": "جريدة المال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -323,26 +347,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ثقافة وفن",
    "id": "src-b282acfaaf",
    "mode": "auto",
    "name": "بوابة أخبار اليوم الإلكترونية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-7a466b92db",
-   "mode": "auto",
-   "name": "المصدر",
    "ok_last_run": null
   },
   {
@@ -395,14 +403,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-103608b843",
-   "mode": "auto",
-   "name": "CNN Arabic",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "صحة",
    "id": "src-1bc8e3f88a",
    "mode": "auto",
@@ -423,6 +423,14 @@
    "id": "src-b726202cf8",
    "mode": "auto",
    "name": "winwin.com",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "ثقافة وفن",
+   "id": "src-103608b843",
+   "mode": "auto",
+   "name": "CNN Arabic",
    "ok_last_run": null
   },
   {
@@ -527,14 +535,6 @@
    "id": "src-5bfb1e6aa7",
    "mode": "auto",
    "name": "DW عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-6362e6cede",
-   "mode": "auto",
-   "name": "ar.mqalat.nl",
    "ok_last_run": null
   },
   {
