@@ -1,5 +1,5 @@
 {
- "items_considered": 25513,
+ "items_considered": 25535,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -16236,6 +16236,56 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797573600000,
+   "id": "s119df186dc",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797573600000,
+     "id": "a0b379ab36ef4",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SSHVKeXFWN2p6ZGdrQkN0OVRndmd4bS1PSWVtMUE4d003MTBuQW92UDdrMkxlUFpXcm9tbV83R1Z0OURUdFpR?oc=5"
+    },
+    {
+     "at": 1797679980000,
+     "id": "r14bece27fc2c",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QQjR3UF80YXFBWmpLUzJwT3RKTnVCUEJlMUR3V2FjQ0NmeHNtSEd2WnlUMnBKNEE0ZEpSeFZ4dGZ6X3NUSzl4all1SHNlZGtOdFl6d29uZDlGYkl6MHVB?oc=5"
+    },
+    {
+     "at": 1797693567000,
+     "id": "a670ca9295aff",
+     "outlet": "شبكة رؤية الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOLTM2WENKeGh1allyYktxZlA4SFhPZHZMS2ZwbUlHVmY0WWJqRUlPa3VXN1hEUTI0cE1SMTJFeDYxQTVNR3pSdkNNY3lLbWZqR1hvaUJsMURHTzlqRy0tckxiWUYtdFh6bDBDdVpVdDUtbk9meTVHOUtNZFpWWktNcE1PdXlILUp1YUxiTGlxeW81VnZTZFdkNG5WOENyekQ4SzJQWEN3azRyM2wxRWFMOWp4VWlZOHhuYVdCVE4zUmFMeW9YaGh1X1FFWDFnNi1DZk1PeUFteXljREVQUXZLYkRsbXFVNlRRQUcxYzNUSGl5S1FvaWZFOU5vbWdnOGd2a0ZaZHBadUJkWVlWUEV2VERlaldSd1hpMkNicmtQX3QtLW1vZ2NLQnRHa3p3SDRlRW1Hc2ZacU9CVGlvd2VNUWwxV3E?oc=5"
+    },
+    {
+     "at": 1797700920000,
+     "id": "ab93d4d03a859",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Nam5sR181WGMyMlJXdW13VkdQVFBrSDlDLXZpZnUtOEE5X2F0TENWaXJIalVHazNTRm9vdWtXV0NhTTBETklR?oc=5"
+    },
+    {
+     "at": 1797717600000,
+     "id": "a679a0f6e5eb6",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qVm1scE5IUDRjUVZ1c1RSQktFbDJyVjkxdUg2S2MyZjlEOVFEMXFIYWJBM2F2eWtvb3VRTWtkSEdZNHNvT2Iw?oc=5"
+    },
+    {
+     "at": 1797732000000,
+     "id": "ab7e56dbacce3",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BMzVCak04dTN6bzc0NFltMGtPUmVSZU9lZ2NSS1RZZnJzQy0zUjNkMWRmNC0xQjhlVEJIbUVJU2NvS1FIVTJF?oc=5"
+    }
+   ],
+   "last_at": 1797732000000,
+   "outlets": [
+    "المصري اليوم",
+    "شبكة رؤية الإخبارية",
+    "صدى البلد"
+   ],
+   "title": "سعر عيار 21 في الصاغة الآن"
+  },
+  {
    "first_at": 1797583800000,
    "id": "se5afe3c0d9",
    "independent_outlets": 3,
@@ -16342,50 +16392,6 @@
     "بوابة الأهرام"
    ],
    "title": "مصر تدين استهداف محطة توزيع الأحمال الكهربائية في منطقة جازان بالسعودية"
-  },
-  {
-   "first_at": 1797573600000,
-   "id": "s119df186dc",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797573600000,
-     "id": "a0b379ab36ef4",
-     "outlet": "صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SSHVKeXFWN2p6ZGdrQkN0OVRndmd4bS1PSWVtMUE4d003MTBuQW92UDdrMkxlUFpXcm9tbV83R1Z0OURUdFpR?oc=5"
-    },
-    {
-     "at": 1797679980000,
-     "id": "r14bece27fc2c",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QQjR3UF80YXFBWmpLUzJwT3RKTnVCUEJlMUR3V2FjQ0NmeHNtSEd2WnlUMnBKNEE0ZEpSeFZ4dGZ6X3NUSzl4all1SHNlZGtOdFl6d29uZDlGYkl6MHVB?oc=5"
-    },
-    {
-     "at": 1797693567000,
-     "id": "a670ca9295aff",
-     "outlet": "شبكة رؤية الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOLTM2WENKeGh1allyYktxZlA4SFhPZHZMS2ZwbUlHVmY0WWJqRUlPa3VXN1hEUTI0cE1SMTJFeDYxQTVNR3pSdkNNY3lLbWZqR1hvaUJsMURHTzlqRy0tckxiWUYtdFh6bDBDdVpVdDUtbk9meTVHOUtNZFpWWktNcE1PdXlILUp1YUxiTGlxeW81VnZTZFdkNG5WOENyekQ4SzJQWEN3azRyM2wxRWFMOWp4VWlZOHhuYVdCVE4zUmFMeW9YaGh1X1FFWDFnNi1DZk1PeUFteXljREVQUXZLYkRsbXFVNlRRQUcxYzNUSGl5S1FvaWZFOU5vbWdnOGd2a0ZaZHBadUJkWVlWUEV2VERlaldSd1hpMkNicmtQX3QtLW1vZ2NLQnRHa3p3SDRlRW1Hc2ZacU9CVGlvd2VNUWwxV3E?oc=5"
-    },
-    {
-     "at": 1797700920000,
-     "id": "ab93d4d03a859",
-     "outlet": "صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Nam5sR181WGMyMlJXdW13VkdQVFBrSDlDLXZpZnUtOEE5X2F0TENWaXJIalVHazNTRm9vdWtXV0NhTTBETklR?oc=5"
-    },
-    {
-     "at": 1797717600000,
-     "id": "a679a0f6e5eb6",
-     "outlet": "صدى البلد",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qVm1scE5IUDRjUVZ1c1RSQktFbDJyVjkxdUg2S2MyZjlEOVFEMXFIYWJBM2F2eWtvb3VRTWtkSEdZNHNvT2Iw?oc=5"
-    }
-   ],
-   "last_at": 1797717600000,
-   "outlets": [
-    "المصري اليوم",
-    "شبكة رؤية الإخبارية",
-    "صدى البلد"
-   ],
-   "title": "سعر عيار 21 في الصاغة الآن"
   },
   {
    "first_at": 1797705660000,
