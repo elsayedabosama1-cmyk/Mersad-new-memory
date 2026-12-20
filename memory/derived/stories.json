@@ -1,5 +1,5 @@
 {
- "items_considered": 26492,
+ "items_considered": 26516,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -16985,6 +16985,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797756660000,
+   "id": "se6d7d3829a",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797756660000,
+     "id": "a57a287d08538",
+     "outlet": "فيتو",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05SWFvQnE2S1MwU2dvMWx5azI2WlQ4N3E4TklOU0ZQVjFIbTQ1NDlNazgzc2g0YVY0ei1IYWpJUTdBdkUycmVj?oc=5"
+    },
+    {
+     "at": 1797758005000,
+     "id": "a621de2b9c92b",
+     "outlet": "جريدة الدستور",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DaERIQ0lEUXpfcTZIWFBjUEE4SG1XVkFiUmk3UkZ2ZklQelNNSGlfUVNCVTRhMnRvanYyeVQ4RGRoSUZZ?oc=5"
+    },
+    {
+     "at": 1797778735000,
+     "id": "afca9b6acf11c",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/20/2014920"
+    }
+   ],
+   "last_at": 1797778735000,
+   "outlets": [
+    "البورصة نيوز",
+    "جريدة الدستور",
+    "فيتو"
+   ],
+   "title": "ارتفاع جماعي لمؤشرات البورصة بمستهل تعاملات اليوم"
+  },
+  {
    "first_at": 1797723000000,
    "id": "sdb9f1d0c74",
    "independent_outlets": 3,
@@ -24863,38 +24895,6 @@
     "صحيفة جدة 24"
    ],
    "title": "فيدان في منتدى الدوحة: تركيا عازمة على تكريس الاستقرار الإقليمي وحلف مكة ليس موجهًا ضد أي طرف"
-  },
-  {
-   "first_at": 1796428388000,
-   "id": "s4a1035eba6",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796428388000,
-     "id": "abcf3cae4e833",
-     "outlet": "جريدة الشرق",
-     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOTE1MWjZFNXVocWZMOF9lNloxUzROOUhsLWlaNWdNZUpCUXB2ak5KbWtoVmZoVTAwNlU4Vm1TSFhqWVg4VU56djlnZXE3SUtnM0M5RW13aWZIV2hTVlctQl91VmFPTkIzMFdqM2tyVHMwWlJuaXNHXzBYTlZiVzRtYUJYek8zTmpud2FiMEY1OWZKVkNQaEF5ajd4OERHcE1SVmY0T2NJTmsybXl3b2dLamNNZkpHbXBXMlZ0ZV94emRKQkxYU2M4YmFTSVNhdXF5ZFRmSnVSOW5KTGZmem1sMGdnblpnTV9JMW5Gc1JwdDkwejFqTEp5NWRZU2tzb3NVdWVxN1NRUEtwWExub1hFc0xkVlZaMFJzWDJPX1RBeGpkMFl6Rk1BV0JyeDRHdEU?oc=5"
-    },
-    {
-     "at": 1796446948000,
-     "id": "a3dfda4c720ce",
-     "outlet": "الجزيرة (يوتيوب)",
-     "url": "https://www.youtube.com/shorts/ZA9ZNWwm7kg"
-    },
-    {
-     "at": 1796473140000,
-     "id": "a9d582e70f59a",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=KqPhrCVdVvM"
-    }
-   ],
-   "last_at": 1796473140000,
-   "outlets": [
-    "الجزيرة (يوتيوب)",
-    "القاهرة الإخبارية (يوتيوب)",
-    "جريدة الشرق"
-   ],
-   "title": "وزير الخارجية المصري يصل الدوحة"
   }
  ]
 }
