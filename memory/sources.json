@@ -3,6 +3,14 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-206ba2cfe0",
    "mode": "auto",
@@ -12,17 +20,17 @@
   {
    "active": true,
    "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "id": "src-cc671674a7",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -39,6 +47,14 @@
    "id": "src-3951f87ae6",
    "mode": "auto",
    "name": "القاهرة 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -75,10 +91,10 @@
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-3141b06f11",
+   "cat": "أخبار مصر",
+   "id": "src-c73392d728",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -100,17 +116,17 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-097f7f47a1",
+   "id": "src-2280e092aa",
    "mode": "auto",
-   "name": "الهيئة الوطنية للإعلام",
+   "name": "studio.dostor.org",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-eb3dadc736",
+   "cat": "أخبار مصر",
+   "id": "src-097f7f47a1",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "الهيئة الوطنية للإعلام",
    "ok_last_run": null
   },
   {
@@ -127,6 +143,14 @@
    "id": "src-5af80ac0d7",
    "mode": "auto",
    "name": "العربي الجديد",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -159,14 +183,6 @@
    "id": "src-69b98b19a9",
    "mode": "auto",
    "name": "mof.gov.eg",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -223,14 +239,6 @@
    "id": "src-d6a87359f5",
    "mode": "auto",
    "name": "الشرق بلومبرغ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
-   "mode": "auto",
-   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -356,6 +364,14 @@
   {
    "active": true,
    "cat": "صحة",
+   "id": "src-f6ca64b2cc",
+   "mode": "auto",
+   "name": "بوابة الغد",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
    "id": "src-d02df9f796",
    "mode": "auto",
    "name": "elghad.news",
@@ -388,6 +404,14 @@
   {
    "active": true,
    "cat": "صحة",
+   "id": "src-45eae413ec",
+   "mode": "auto",
+   "name": "تليجراف مصر",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
    "id": "src-a7fa876feb",
    "mode": "auto",
    "name": "بوابة روز اليوسف",
@@ -399,6 +423,14 @@
    "id": "src-90afcdad54",
    "mode": "auto",
    "name": "الأخبار المسائى",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-551b434c68",
+   "mode": "auto",
+   "name": "الأسبوع",
    "ok_last_run": null
   },
   {
@@ -643,14 +675,6 @@
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-ba362ea6bb",
-   "mode": "auto",
-   "name": "Kechpresse",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "تحقيقات وتقارير",
    "id": "src-903ddaa02e",
    "mode": "auto",
@@ -663,14 +687,6 @@
    "id": "src-afecb6133c",
    "mode": "auto",
    "name": "إيجي إن 16 ديسمبر 2026؛ اليوم السابع 16 ديسمبر 2026؛ الهيئة العامة للاستعلامات 16 ديسمبر 2026؛ مباشر 16 ديسمبر 2026",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-ca03018bde",
-   "mode": "auto",
-   "name": "صحيفة مال",
    "ok_last_run": null
   },
   {
@@ -703,14 +719,6 @@
    "id": "src-241764e8f2",
    "mode": "auto",
    "name": "برلمانيات",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "المحلة الكبرى",
-   "id": "src-45eae413ec",
-   "mode": "auto",
-   "name": "تليجراف مصر",
    "ok_last_run": null
   },
   {
