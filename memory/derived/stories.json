@@ -1,12 +1,12 @@
 {
- "items_considered": 25397,
+ "items_considered": 25420,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
   {
    "first_at": 1797631200000,
    "id": "sbb1fec18d1",
-   "independent_outlets": 20,
+   "independent_outlets": 21,
    "items": [
     {
      "at": 1797631200000,
@@ -225,6 +225,12 @@
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43cnpWX2Y2WEhnWG94b0oyMjZ0ZExJX05HdTlxWFNadVdGV3lwUU5aUEVXMm03TXBYaE5FSHZyQ2pDMVRHa0Nz?oc=5"
     },
     {
+     "at": 1797686732000,
+     "id": "a62bb848fe83e",
+     "outlet": "بوابة دار المعارف",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NdjYzRS1KS1hVdmNwYzJ5anJPOXN4azhYZi1icFdNeXIwRDFMVHhpQ2tWOXEzazYxYjFTRW9ISGRPcWlGdXFFU1VqWWJrbDg1VGc?oc=5"
+    },
+    {
      "at": 1797692280000,
      "id": "af8395b5606bd",
      "outlet": "البوابة نيوز",
@@ -265,6 +271,7 @@
     "اليوم السابع",
     "بوابة أخبار اليوم الإلكترونية",
     "بوابة الأهرام",
+    "بوابة دار المعارف",
     "جريدة المال",
     "سي نيوز",
     "صدى البلد",
@@ -2755,6 +2762,12 @@
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSDA3bi1ueWtSenlMTWlIeDNLcUt3UHlSN0xvVTVuTndUR25NN1YzcllWR253d2Y0MUhaNjJuX29FN0xpQ2tZcmY2dy1idWoyUE1QcUF0aS1hOVhpTEF2SlpwZEpwUGQzbjViT2RiWGc1eUJXN28xdlVSVTF1ZzRsT2FwU2RROG9NVlFNN1JGa0NPdWp3MHRmVnVNel8zWFdKUzhoNFFhNnJsb0dMS2pIT1RRei11VTVhaUdfZlk1ZWNESGlvRzZTT1I4TTVCSDgtMkZ6WTJDTEJTOUFXcEVpUHI1bVpHM25rYjVJVkxVbVRXU0dPcVhCSnhoWUxSUXFjYTNCOFVKbTdvWlhjUzhqNktuU2xsa2xaSzJxYVJR?oc=5"
     },
     {
+     "at": 1797692400000,
+     "id": "a8a88339f0f6c",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84ZjRaXzVWWWQ2cXZsajFxTGxBX0g3VWhJcWhrMjVkdVo1MWFMam54bkRJUmViRW52aGNxdGRoUGpmakxHaG5V?oc=5"
+    },
+    {
      "at": 1797696334000,
      "id": "a4905f574b2f2",
      "outlet": "بوابة دار المعارف",
@@ -3537,15 +3550,9 @@
      "id": "a5efbf2012250",
      "outlet": "اليوم السابع",
      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPbS0xNU1WSjI0NWJhdGJpamZlV05iRmUzdDBXS2lTREtGTTVlTE5xZzJCb3JkYXA1T2t2bGFnV0hHczVvamVTQmZVNFJhTnU3SHlDakpnS3UwX3lmZEQwV2dselZfTjVFUTRUcmZld0FGYkpUVVpKWjRnekVLSXc5azZuTjZISXB1SnAxTXN5ckZYX0swZmtnbHQwWl9CRFk0b0VfUFFNMUJLU2xHRHMwdXBBV0h5X1dlWFN5eUhONC1ENEMzaU5fY0c3X0R2cExvcldCd1F0NDRVbWRXMmZweWlpOWN2dXVHLVlhS2NDbDlKenRMQ3hzWUNKakdYT19nNE11VzlNZHVsMjlxakI3VnRoRGNXUzhmSFFIWF9NX2JwME1OdVVUXzFoVDB6aDJjZWRjSHY3NV9uMWdDSU53RVpLWHpBWEtoSHJKZFJTU29jSTBuX3d0M1pTTXg1Mzh2bF91T2J4WFpiV2s2RG9SbmgzWFh3U2_SAfICQVVfeXFMUG9SQnMtRTBJaTl1VGhKZG1VQkdPSlN1SnpUNjVrQ01Kc0VMQW03MXlkVENPWjB5SWx3dElSdWZaekpFUmZLckRVSkJLZHdrZkpCaFZoX3JYMWlhRGlmMExqSjQ2TDc1TE45VHBSY3dueWxONlpFTFY5SnhTbVFFZ0xSYVpvM2dWbXdHN293dkVVWEdpNnZiMzJNWVAyVUtPdXZKa2gwazNEcFJCcWVkclpTLUlHUXpOdjdSSklxbnFIWWM3UW1OUEpRU1BBdE9XWlAtN3BrZzBEcUpKSjU4RlQ4U1ZrRDg2aTBtVUw0ZWRDTEZmbGE2YS1qemN1M0ViRUJ4NHVPdVVTN0RqU1ZkUEVDakdHcWllZFRZYkpUZ29wVjZCVnZoTjNVQThlMndQM0JMc2pQUmx0Ry1yaEZ1S2xXZEg0QWpnY3VZdVdqTjJFYWg5OWhNZHFxamI1aVBLSmpHUlRkOHdtSDM2YjN5cTY0UQ?oc=5"
-    },
-    {
-     "at": 1797708720000,
-     "id": "aa65a194f256f",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbnBDb1VHV21NS2NxZ09QVEs4Q1hxRGpNaWYtRTlud2RnQVpKTWZSOUM4UGZjVDlpejV4bHhQRHB2VVJJRkRueDd5QThIV2FLOVNNSGExRGduU212ZS1v?oc=5"
     }
    ],
-   "last_at": 1797708720000,
+   "last_at": 1797706800000,
    "outlets": [
     "أهل مصر",
     "البوابة نيوز",
