@@ -12,14 +12,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-3141b06f11",
    "mode": "auto",
    "name": "المصري اليوم",
@@ -35,26 +27,10 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-c64873496d",
-   "mode": "auto",
-   "name": "بطولات",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
-   "mode": "auto",
-   "name": "يورونيوز عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "id": "src-eb3dadc736",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -68,9 +44,9 @@
   {
    "active": true,
    "cat": "أخبار عالمية",
-   "id": "src-5bfb1e6aa7",
+   "id": "src-3fd34478f8",
    "mode": "auto",
-   "name": "DW عربية",
+   "name": "يورونيوز عربي",
    "ok_last_run": null
   },
   {
@@ -83,10 +59,18 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
+   "cat": "رياضة",
+   "id": "src-c64873496d",
    "mode": "auto",
-   "name": "الشرق بلومبرغ",
+   "name": "بطولات",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -95,6 +79,14 @@
    "id": "src-1e2583bdc7",
    "mode": "auto",
    "name": "Masrawy",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
+   "mode": "auto",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -108,9 +100,41 @@
   {
    "active": true,
    "cat": "أخبار مصر",
+   "id": "src-c73392d728",
+   "mode": "auto",
+   "name": "بوابة الأهرام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-5bfb1e6aa7",
+   "mode": "auto",
+   "name": "DW عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d6a87359f5",
+   "mode": "auto",
+   "name": "الشرق بلومبرغ",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
    "id": "src-097f7f47a1",
    "mode": "auto",
    "name": "الهيئة الوطنية للإعلام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -164,14 +188,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-243e3cb37e",
    "mode": "auto",
    "name": "الجزيرة نت",
@@ -191,14 +207,6 @@
    "id": "src-d2c7131a3e",
    "mode": "auto",
    "name": "جريدة الدستور",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -247,22 +255,6 @@
    "id": "src-086cbf917f",
    "mode": "auto",
    "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
-   "mode": "auto",
-   "name": "يلاكورة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-fe2fb662c0",
-   "mode": "auto",
-   "name": "صحيفة الخليج",
    "ok_last_run": null
   },
   {
@@ -347,14 +339,6 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-d062b20a81",
-   "mode": "auto",
-   "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-76cfc5c8d6",
    "mode": "auto",
@@ -391,6 +375,14 @@
    "id": "src-aa67dc47c0",
    "mode": "auto",
    "name": "أخبار الناس اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-d062b20a81",
+   "mode": "auto",
+   "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
    "ok_last_run": null
   },
   {
@@ -535,6 +527,14 @@
    "id": "src-e9acd41863",
    "mode": "auto",
    "name": "جريدة الطريق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-fe2fb662c0",
+   "mode": "auto",
+   "name": "صحيفة الخليج",
    "ok_last_run": null
   },
   {
