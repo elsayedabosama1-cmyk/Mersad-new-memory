@@ -1,5 +1,5 @@
 {
- "items_considered": 27505,
+ "items_considered": 27548,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -5323,6 +5323,66 @@
    "title": "«كانوا على متن سفينة غرقت قبالة السواحل الكوبية».. «الخارجية» تُعيد 11 بحارًا مصريًا إلى أرض الوطن"
   },
   {
+   "first_at": 1797739183000,
+   "id": "s489e72f084",
+   "independent_outlets": 7,
+   "items": [
+    {
+     "at": 1797739183000,
+     "id": "a1b0f562f14ba",
+     "outlet": "جريدة الطريق",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9HVVpISlEzbVZHNkJTS2FiTnJSTmkwak9zZHlablFlbmswWUVWei15T044VklCbjJIUzZVeWVSRnBHQzhL?oc=5"
+    },
+    {
+     "at": 1797793005000,
+     "id": "acf31d9535b3a",
+     "outlet": "مباشر",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNTm5xX1dqYW1GaWZVOERHZWRUcEhfem1ralhidlVjS1JVeEhjYVNZamNQTUpYTzg3VElOajM0Wk5BRmd2Sk5kRHlXWjYxd3ZVNldjaXA2VW5pV3c5X2VweTlUQTJRenl5YnlZWTk4U2E4MnlXcF9CYXFJam5ReFBWWHEwM2NMYUl0b3VveUFoLWQwY3QxNmJCZDBBTVpOcEpvTWZqMkg3UlZicjhvbGdiZ0VOTmZOSS1xZzNhUnpUWFpZbHY2VUpTNXB1cFMxZkhPQ0lDVW9iZFlrM1k4V2o0TDdqTDBuT1Y4aE1US0l4bUF1TWEwRmtDdDU2cVpGTnFwNDBRTEpEOHVqSkFWRU1raFhHSWtWdXhGNUFCbnEySGZEUHprcjBCOS1GYUNEVWRNQkctdUlQUVFIeFpzZmZ2LVg0WXRCekNNaEotZThORVFlRU1FMS1Xa2RSei1NN0hOUk1nUmVTV3JhUU5OZWJabUlwMVV0TzJtRGNTUkVB?oc=5"
+    },
+    {
+     "at": 1797818373000,
+     "id": "aae4078204c58",
+     "outlet": "الوطن",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80bWp2UjBiZXFjSFhXUWloX0ZJcGstOG5PQmVjdW1WV0ozYnhpaTlPWWJ1RDJuSXE0ZGVFTlI3bjhiUUJoYlpWZmtRczlYbDlpWDZUd1doRmRTTTNf?oc=5"
+    },
+    {
+     "at": 1797828360000,
+     "id": "a60e8cdda5811",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOQ05WekRMalp2Y3VEamktZzBUdzJKT2dEdERxUXY1dDJmV3Rmd1d5em1XVVl1SXc1NzBKWDQ2aDZIa096LTQwVE14TXAzYW9xVWd3UjNYX0lqRC1oNUtoTW1KN3AwTmdNX2hNY1haRER5MS14LWtaZWZsTlpRUGV5T1pfSi1ENlg3Z2NweFRsaks5S3IwWVh5WTFMSHhBd2stWlZHMmtYbzlYZEF3eHdveFVrNkItRkRwQndYSEEtblhkdTdEa1JwNTlSWFdpOUhZYm1HWkhVc1VkUGVrcUhaMVQ5c1JsckZRMGdMZk5IMFdkUHVtd0t6VHp0eXUxc3JPSDhHODJoWjlYMnBRMm4zeXYzbkR5Vl9LZWtoWjBzcGdzWEVua2lNUWtpWkZIcmpSaklBdXVuOV9hTm4ycl9lMkF5VlUxVWRFN1ZEeUQ4eEpPb3FkSlk0NTY0ZjByUQ?oc=5"
+    },
+    {
+     "at": 1797837034000,
+     "id": "a8a8a45e1d1b8",
+     "outlet": "بوابة دار المعارف",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRENhTjQwNWg3TnYtQVdTcllNZWxSazE1alNZaFdvc3RHbkFldVVoZEpLX05UMlVJSkp1Y3hQR2MwbC0xYU56SnpQQ3pKMWNsU0E?oc=5"
+    },
+    {
+     "at": 1797843600000,
+     "id": "a515ebf854504",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPN0ctZEoxWjhQMmowWUY4cG11cjZ4ZVc1OFRGU0JDcUJxWUc0V2tqcnhGd2xSX1FpUExfM0J3bEFoaExXZ1VTZ1FGeVlBR21LRUx0cFlhbXFyTFVndWlxaEVYbDA1Tm1PU0ZpU2UxV1hyY0ZVT0tqQzBJdDZVT05MTUdQTmZaSmpqN1JHWEt5MGJVbllITnJwYkRobVN6T3J2RFRVX2c5NTZCMzhpUDJ6WjF1M1hDS1lTY21tWngtaWZlNDZVWERaN3Z0S2VkSXZ6VjJibjRQMWwteGVLWjl5dmI2ejFqbkNDdmFkem5WU2l5Q29QQmNQQlc1MWpTb1diWDNUdFB4MTRPZ3hvQ0tpNHowTkVNTGJmXy13OW9fUHg0YjRKQ016bm9uRTVDUU5XZkFFb0N5cnQwWTdGZDFwbHg5d1E0OFNSXzNTYU1xdzFYcUNXd3h6ZFAxeVRQWUs2OXJaTXRoTmdmYXpHeVU4QWVKTkljOWtCZEdvV9IB9wJBVV95cUxQZHRCYkZVUTRDRGJmblNCQkFrcXpPZ05fenZRWnR6RjA3d0NZTEh0bUV5eXZMcWtGMW1nSHFjX2tvR1VTbTFGczJGelZ6UHd4amdSblpLQ1BMOWhyV0xGLVE0WTVaVXNaT2VFcFFlclRIbXRpSFBoLW40RFBxZW4zamdoa2VGVkZveFdoYThYV2EzMHRGMS0zaGEyWXZnZU9tZ3NGSy1DZU5lZXk0dTZoTUo2MnBZUWVNTi1Zc2lISU1LRHVrTU5uelpibUtEbWZzc2lLcDA2Qnhvdm9YWmJSNmd2eWhod2Z5SVJsSWxvMEowX2YzS2hDNUJWdU93ZTNiamI3Q053MV9yVV81ZU90MEdJV280OUhGSHowcldFQVlCcjM5Vkd4SUFGY3lMUE04MGtGZVl2WkcwRjVoZjNJNm5qQUVNNXNiVXI2MlRIbnljM1FGNEE3TU1YcFFyT0dSeXhyN0M2eFMxZHJzWm1UQVFGZlc2Y0U?oc=5"
+    },
+    {
+     "at": 1797846754000,
+     "id": "af3b781943d3f",
+     "outlet": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPTWtDc1RFcmZXcFM4RkozSWRmU2lLek5GTHZZek5LS0hzS2V0WDZNZndvOXUwUjY5S0RNNWJXNUdQZWNfaEdEQ3haR2l4WVNmNnRDbkdFVUZQbHBSZkNMRUtrSURiOXdaRmNVWWdjcFNJel9JUGZRN2wzbnJZV19mRFRBQVIwd1dDb0tORGpVU2UwejlBT3NEQk9ZQmU3R29ZZEwzazc3UUdVUFRSbDlsaDViZXZVR3JnX0I1NExEYlJCNGpNNEJSWTJZa2hiX2tYTTkwand6NEozMGZ0TlRQZ0F6dGk1NWU0eVZYOGJOYk9TOWtzdi15dWJfZHJhemtRZ0t1VF91SFYwQUFKMGlId1liWUMwZ0NSdUNtS3dxVENkXzgwbVllQmlGSHZlc0l1X2ZhaXpodFJaU1FseVNKRUJJclE5dkdCNFhB?oc=5"
+    }
+   ],
+   "last_at": 1797846754000,
+   "outlets": [
+    "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+    "الوطن",
+    "اليوم السابع",
+    "بوابة دار المعارف",
+    "جريدة الطريق",
+    "مباشر",
+    "مبتدا"
+   ],
+   "title": "أسعار الذهب اليوم السبت في مصر.. عيار 21 يسجل 5795 جنيهًا"
+  },
+  {
    "first_at": 1797504600000,
    "id": "s8dc79292b5",
    "independent_outlets": 7,
@@ -7103,59 +7163,6 @@
     "جريدة حابي"
    ],
    "title": "تقارير عن اتجاه مصر لتعيين عمرو أبو العينين رئيسًا تنفيذيًا لصندوقها السيادي"
-  },
-  {
-   "first_at": 1797739183000,
-   "id": "s489e72f084",
-   "independent_outlets": 6,
-   "items": [
-    {
-     "at": 1797739183000,
-     "id": "a1b0f562f14ba",
-     "outlet": "جريدة الطريق",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9HVVpISlEzbVZHNkJTS2FiTnJSTmkwak9zZHlablFlbmswWUVWei15T044VklCbjJIUzZVeWVSRnBHQzhL?oc=5"
-    },
-    {
-     "at": 1797793005000,
-     "id": "acf31d9535b3a",
-     "outlet": "مباشر",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNTm5xX1dqYW1GaWZVOERHZWRUcEhfem1ralhidlVjS1JVeEhjYVNZamNQTUpYTzg3VElOajM0Wk5BRmd2Sk5kRHlXWjYxd3ZVNldjaXA2VW5pV3c5X2VweTlUQTJRenl5YnlZWTk4U2E4MnlXcF9CYXFJam5ReFBWWHEwM2NMYUl0b3VveUFoLWQwY3QxNmJCZDBBTVpOcEpvTWZqMkg3UlZicjhvbGdiZ0VOTmZOSS1xZzNhUnpUWFpZbHY2VUpTNXB1cFMxZkhPQ0lDVW9iZFlrM1k4V2o0TDdqTDBuT1Y4aE1US0l4bUF1TWEwRmtDdDU2cVpGTnFwNDBRTEpEOHVqSkFWRU1raFhHSWtWdXhGNUFCbnEySGZEUHprcjBCOS1GYUNEVWRNQkctdUlQUVFIeFpzZmZ2LVg0WXRCekNNaEotZThORVFlRU1FMS1Xa2RSei1NN0hOUk1nUmVTV3JhUU5OZWJabUlwMVV0TzJtRGNTUkVB?oc=5"
-    },
-    {
-     "at": 1797818373000,
-     "id": "aae4078204c58",
-     "outlet": "الوطن",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80bWp2UjBiZXFjSFhXUWloX0ZJcGstOG5PQmVjdW1WV0ozYnhpaTlPWWJ1RDJuSXE0ZGVFTlI3bjhiUUJoYlpWZmtRczlYbDlpWDZUd1doRmRTTTNf?oc=5"
-    },
-    {
-     "at": 1797828360000,
-     "id": "a60e8cdda5811",
-     "outlet": "مبتدا",
-     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOQ05WekRMalp2Y3VEamktZzBUdzJKT2dEdERxUXY1dDJmV3Rmd1d5em1XVVl1SXc1NzBKWDQ2aDZIa096LTQwVE14TXAzYW9xVWd3UjNYX0lqRC1oNUtoTW1KN3AwTmdNX2hNY1haRER5MS14LWtaZWZsTlpRUGV5T1pfSi1ENlg3Z2NweFRsaks5S3IwWVh5WTFMSHhBd2stWlZHMmtYbzlYZEF3eHdveFVrNkItRkRwQndYSEEtblhkdTdEa1JwNTlSWFdpOUhZYm1HWkhVc1VkUGVrcUhaMVQ5c1JsckZRMGdMZk5IMFdkUHVtd0t6VHp0eXUxc3JPSDhHODJoWjlYMnBRMm4zeXYzbkR5Vl9LZWtoWjBzcGdzWEVua2lNUWtpWkZIcmpSaklBdXVuOV9hTm4ycl9lMkF5VlUxVWRFN1ZEeUQ4eEpPb3FkSlk0NTY0ZjByUQ?oc=5"
-    },
-    {
-     "at": 1797837034000,
-     "id": "a8a8a45e1d1b8",
-     "outlet": "بوابة دار المعارف",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRENhTjQwNWg3TnYtQVdTcllNZWxSazE1alNZaFdvc3RHbkFldVVoZEpLX05UMlVJSkp1Y3hQR2MwbC0xYU56SnpQQ3pKMWNsU0E?oc=5"
-    },
-    {
-     "at": 1797843600000,
-     "id": "a515ebf854504",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPN0ctZEoxWjhQMmowWUY4cG11cjZ4ZVc1OFRGU0JDcUJxWUc0V2tqcnhGd2xSX1FpUExfM0J3bEFoaExXZ1VTZ1FGeVlBR21LRUx0cFlhbXFyTFVndWlxaEVYbDA1Tm1PU0ZpU2UxV1hyY0ZVT0tqQzBJdDZVT05MTUdQTmZaSmpqN1JHWEt5MGJVbllITnJwYkRobVN6T3J2RFRVX2c5NTZCMzhpUDJ6WjF1M1hDS1lTY21tWngtaWZlNDZVWERaN3Z0S2VkSXZ6VjJibjRQMWwteGVLWjl5dmI2ejFqbkNDdmFkem5WU2l5Q29QQmNQQlc1MWpTb1diWDNUdFB4MTRPZ3hvQ0tpNHowTkVNTGJmXy13OW9fUHg0YjRKQ016bm9uRTVDUU5XZkFFb0N5cnQwWTdGZDFwbHg5d1E0OFNSXzNTYU1xdzFYcUNXd3h6ZFAxeVRQWUs2OXJaTXRoTmdmYXpHeVU4QWVKTkljOWtCZEdvV9IB9wJBVV95cUxQZHRCYkZVUTRDRGJmblNCQkFrcXpPZ05fenZRWnR6RjA3d0NZTEh0bUV5eXZMcWtGMW1nSHFjX2tvR1VTbTFGczJGelZ6UHd4amdSblpLQ1BMOWhyV0xGLVE0WTVaVXNaT2VFcFFlclRIbXRpSFBoLW40RFBxZW4zamdoa2VGVkZveFdoYThYV2EzMHRGMS0zaGEyWXZnZU9tZ3NGSy1DZU5lZXk0dTZoTUo2MnBZUWVNTi1Zc2lISU1LRHVrTU5uelpibUtEbWZzc2lLcDA2Qnhvdm9YWmJSNmd2eWhod2Z5SVJsSWxvMEowX2YzS2hDNUJWdU93ZTNiamI3Q053MV9yVV81ZU90MEdJV280OUhGSHowcldFQVlCcjM5Vkd4SUFGY3lMUE04MGtGZVl2WkcwRjVoZjNJNm5qQUVNNXNiVXI2MlRIbnljM1FGNEE3TU1YcFFyT0dSeXhyN0M2eFMxZHJzWm1UQVFGZlc2Y0U?oc=5"
-    }
-   ],
-   "last_at": 1797843600000,
-   "outlets": [
-    "الوطن",
-    "اليوم السابع",
-    "بوابة دار المعارف",
-    "جريدة الطريق",
-    "مباشر",
-    "مبتدا"
-   ],
-   "title": "أسعار الذهب اليوم السبت في مصر.. عيار 21 يسجل 5795 جنيهًا"
   },
   {
    "first_at": 1797670240000,
