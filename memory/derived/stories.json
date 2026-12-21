@@ -1,5 +1,5 @@
 {
- "items_considered": 27465,
+ "items_considered": 27505,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -17763,6 +17763,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797841158000,
+   "id": "s4d40fbe3e9",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797841158000,
+     "id": "afd2089857e75",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5355110"
+    },
+    {
+     "at": 1797843743000,
+     "id": "a0ab2b9c69901",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261221-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%B6%D8%A7%D8%A1-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
+    },
+    {
+     "at": 1797845434000,
+     "id": "ab63c48867eba",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/21/arrest-warrants-issued-for-lebanese-figures-in-the-beirut-port-explosion-case"
+    }
+   ],
+   "last_at": 1797845434000,
+   "outlets": [
+    "الشرق الأوسط",
+    "فرانس 24",
+    "يورونيوز عربي"
+   ],
+   "title": "لبنان: توقيف قائد الجيش ومدير المخابرات السابقين في قضية انفجار مرفأ بيروت"
+  },
+  {
    "first_at": 1797756660000,
    "id": "se6d7d3829a",
    "independent_outlets": 3,
@@ -25273,38 +25305,6 @@
     "موقع في الجامعة"
    ],
    "title": "تعطيل الدراسة في محافظة كفر الشيخ بقرار من ديوان المحافظ بسبب طقس الغد"
-  },
-  {
-   "first_at": 1796396188000,
-   "id": "sd876a3f13d",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796396188000,
-     "id": "a1966910e0af9",
-     "outlet": "العالم اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5udGlHMzRwUHlpcFJFejlObld2bkI1amlhdG95cXJVYTJrOGFsUzNJSk9qT3FHbGVxd2UtOWpKY0wxVHVuMmc?oc=5"
-    },
-    {
-     "at": 1796461048000,
-     "id": "abd126669dd99",
-     "outlet": "مجلة البوصلة الاقتصادية",
-     "url": "https://news.google.com/rss/articles/CBMi3AVBVV95cUxPYS11RTlmQVQ0Q3hqWjM0bVhvZXZzaDJWM3gtY0VTSV9IX1JyN1RCRjNXamJCbW5ObnVBSTdIVnFVSUQweFJMWlN5VnFraUs2dURVREtHdTBDMDh5NTR1dDNKYmRZOENEcnpldG5tQXhCZG5EdXAwc3ItajhhQmhiQXdfUThxSGFFMXAtSFQ5dWVzZVBvd1d2WXNKYXBuU0RYYUVJT3NFS0YyZWRkQ3FKX1htMnFpdnJGcVJjTkRyRU5lTzlhczFnMjlvU0taazhWRmc2eDFPbjlhUnNBeEpNS205SlVhTU1yOVIwTklkcUFJOHQ0c0ptOElvbEtNYzk2cXhhQmlldHBUWEF4ZDVrcUl6eWdrbWdkemMtZXI5TDE1bzdJc1VDZWFPM2JKVGZwYTRvcFpLakF2cGJHYWNtbkk2MkJGRWJJYzV2UmJaVWtqWUZJTFZtOGVVdlZEb0pNSTVTUlFRb2ZPNTlvVzBGNjhNTVNXMERsRUR2SlFBM3NzS1BtdVdlOG1aNnZMdUM2NnpaSGd0bDFPX0M4Y0hSazZfSXRaUHZiWFV1ek5KdC15ODlYQ01sNHZ0UHRfOWdFWXNLZmN5b0xMSklYNFBfUXhmLUYzWXo1ZUhiYk9XMEt1NGZoQWhNdDFQN0xSRHVwa3NvRWYyUnJTeVYzakxyTDhkZnFhN0FjRTQxT3V2cHg4bmVQcDZsR3pncEs5N0pMRDR3MU03ckxxa3RNNXNtS3Jrbk5RMGhmNGg3Rmhjcm4xWkl1ZWZlX1Q4a2NyODRzcWFHMTlNa1hYcGY4eDNZSWZmOWtWQ2RYMjY0S0JkdHhtVFNjSDY1bzdtVzFOS1QzemRIbHIxZXYxMnlEaGl5VEJsaXQ4N1d3cXZrYktsaU1TTEhpd3RoTDhPRE5fdDMxaWtMXy1KNGl3UEFpWVRrN1JoX29WM3UyWGo4ZmlnMmEzeF80aE9EanRYZF8?oc=5"
-    },
-    {
-     "at": 1796499940000,
-     "id": "a608a1c20286a",
-     "outlet": "جريدة المال",
-     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPM3dWeFg3US0yOTVUNlVWMWdKRmVERkFkMVZPWkNtX0xHM3MtdlhXWnhlWE5HYkVTOVdyUHRPamw5OTZ2NVp5S081N1B3VHcwaWpsRW91VGZobzIxWXUzaHlHUUFuVmRNSEVWUlRaWFZHMFRuVERYTHZHM0xJdjJPeDBSeGR1c2JoSjFwQ3FkVF9CN2J3V2dyeWphdzZtcmthMjhwOEw2MVIzTDFSZHZ0MTJlYTVCR191UWYxOWVLUlZsWk5jLVBRZ2hiRWlJR3ROaF9kdEN4a0ltUEtWU1Ywa2Z5cGtEb2dSNU9BR3F3NEJ5dmFjZWJmaW9lcjBERUE4bTBTLXBqZnFPN1FQYU4wUVp4RjRvdGk2cGlpVlNLeG45akpob1FacGh6SzZha1hKTUtvcEZPTVo2WktYTzM2X2wyVk8xQWtmYXJEMzBraVRNUQ?oc=5"
-    }
-   ],
-   "last_at": 1796499940000,
-   "outlets": [
-    "العالم اليوم",
-    "جريدة المال",
-    "مجلة البوصلة الاقتصادية"
-   ],
-   "title": "المصرية للاتصالات يتصدر انشط الأسهم بالبورصة خلال أسبوع بقيمة 5.56 مليار جنيه"
   }
  ]
 }
