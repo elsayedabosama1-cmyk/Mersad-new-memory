@@ -1,5 +1,5 @@
 {
- "items_considered": 28101,
+ "items_considered": 28125,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -18016,6 +18016,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797832800000,
+   "id": "s808dd39fb8",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797832800000,
+     "id": "aff8127fe7239",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUk9ueDJGQmJFUmJOOE9fb294UzY1Z1FabnBqQTRpXzVCV0cwYnkwZGxucjNONkRRTl92dnpHN0NXUjJJMlVz?oc=5"
+    },
+    {
+     "at": 1797851098000,
+     "id": "aa849f51c0b62",
+     "outlet": "Masrawy",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxPMktRdWZZYjNScVQ2dmYzNlRyOEw3ZEk4VmMyMnFpRVNZdGFPYnBiTlg3WG4wdldoWVN0XzFQQnJxSlZlUTBKQjUzVzRmdlMybHYyNVEzZ09nc1VlLURtRElZN3ZlQmJ5NUJfVFcxSVJzbVlqZURNdElhS1IyaldGT0NGenhlclJvQUZ2RUJ0cHNJT1JqRlBOZTZXMHFtaUdrX2hTa2JfWWpEdVlYYk4tZFJUbmNVQkU4OFotblpTREM2eHNTRzN2MV9zVTNOYlpqUkRTUXEyZXFzdEtPT21lb1ZhQWlIMXZycmdjWi1ITjJJem9rdXNCYTNYY28tak5pSTNfLTBGRk40SzV1ZF92aE5vUHlqVE1tZ09CX1UwYlFSTFJBQUNUZ0IzM0JoYU9IbTNMX1R0cXB1aHNld04ybnk2X3BnS0Z2enRXT1RaeExpSXNWQm1oNVZsdGZXNnMxUmZSaFFxYmFsZGkwcC1JX3pYMjdxUmVHbmUxTDFJeXNCMzFQNGdad0MwYjBISFBjTU1kYkhaX2tXbDU3d3dTTWx0Uzd6dkRXaEQtMXNxZVZvbjFjaTQzY09aTW9NeEVEcHZYd1BhUjQtdE9tYlFwYW8wTm9RU0JDeEk00gHgA0FVX3lxTFBuQVZ3TktfSVB2NjZveDFMMEVhb205ZV9ZMUllMEJiaHZGQWhkUWVTUUZxRVc3R2VPZFdaYTFKWDlhS2t3bjZ4QkplajV4RzhaWUhBcll3Z2hIS1Jza2I3N0txSk9TaVoyeEtrTzRjeVZselBGZHJZUlBQUnRoNzF0eFYwNXdxaVA2NEw3c0pZdU5qMVkyQUpBN0huTXZNYWVQR2RHQnpkNUN6MEZ5WUhvSDVfLVY5b0JtaGo1NjBSaUkzemJyd0lncmU0aUNCb1VBNXJvVG5jYks4ZnBiRkM1bVVUSFpVNHFQZ2NyV2pEbTZhbkpsMmlaRHEwaEhZa2lkQktia09Cel95YTFjZGhZYkc4QXpkZTM4ckVBTERIZ3VXQTBxcHZ6OXZqeGNEcktoNm5CS1lqWjNQVWdWTmlULVVKLVpPWk9MOWdCS294R3NUS3hTV3VrVW5GSmthTzJiWV8xVG5VLXVtT3ZJcC14cElBQlo1cm1VWTNqcHZ4R0JmTHpvWjFKRHhwdkdTazh2OXlZYVdKTW5BSnhyUWg4QzFXb0o4SUdDcjFhZmR1UzhidUUwZXJjS1U5X2tzbks2N0dxNHlBUy1zSHliVkVOdU03ZVhfT0pxaVlrSjJDVw?oc=5"
+    },
+    {
+     "at": 1797884580000,
+     "id": "a4d9a04540297",
+     "outlet": "بوابة الأهرام",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GX2dKSkZEZVdNV1BLdThCcFdxYUlNLWZueGFRYUxpUVhPaE5HdFBlbjFTQV81Y2pWN2FMcXRzNkRfcGNMbThCalFxU21wcVRjcmJaazFn?oc=5"
+    }
+   ],
+   "last_at": 1797884580000,
+   "outlets": [
+    "Masrawy",
+    "بوابة الأهرام",
+    "صدى البلد"
+   ],
+   "title": "سعر الذهب في مصر بمستهل التعاملات الصباحية الإثنين"
+  },
+  {
    "first_at": 1797865200000,
    "id": "s3dc2d5f1b8",
    "independent_outlets": 3,
@@ -18037,6 +18069,12 @@
      "id": "ae1de72cb04e5",
      "outlet": "FilGoal",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fTTQ2WDZIaGJNT29oYXdJSmlwR2VLRnpNWmttOWVBZGlXRkVHSmlhNU1YWmJyTmI1enNtQWpsRE5LMjhOeGpXa0RJeW1uNlVG0gG-A0FVX3lxTE1zQlluREhRMUJ0R1B3Y09LdHR4U0FkVWV5NHZscDE4S0MwWEVmeWtFUTFpVV9pNnFwMVFGWGxzN3o3eWNKeDZRbU9Xc0J6N2pYOHdRdGdnZHJuRWNVTkVGcFFGMnFpR1N2MWJYVlRiLThJRXFZQVF6TzR0VFVTZkFHQ1RuNXBUM1hUZ09YSmY4M0ZlVkt4U3NySm1oWFg1MjhKRlFWOG1lSzJqdEMwR1hwdDFUaUsydHgxbVhhX09BWXdhR3liM0tKMU9OYnNXbEF3M09hQ2dUOUplNkQzcmRobk5lWHh4aUJsTUhDSEg4Y29VUG83YWNHNEZvekZtZzZPd3lGRnNfS0xDWUlvbkVwVWNuMUpsTjk1cS1TRHdMMEpZREI1ZG10SW9zdW5BSWVQam9zOV9MWUc1UXRVdlkxSlh0Wmk0RmM3VTJPcHpPZGRIbkdEcnFnUGR4cDJENlNhOGFqNXE4ZzhIUHN3cHZyM1lsdURwRS1ma094S29BTFFudXdjUWtObEZFbVlRbjNHYm5rbk80YnM2TE9KS2JDQmh6YVp4dTJka0hmNFRNY01JelpVYUlqOTg2Y2NR?oc=5"
+    },
+    {
+     "at": 1797880740000,
+     "id": "a9279096dd1bf",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNNFVxTzJOMzgzd0x0cDRmazVNWGUwOS1wUVlQZUNYX2pMZXRJdzJsdlE5eHJZVGFVVEdHSFM5VFNyUWtsV1dvVktLZkdiai1vVnlNTzRSM2NaNnJPTnlMSnN0VE45TGM5Q2NETmxVbjJVNDllbmwzU2tadDZJdHBEWF96MEZ5b3dpbjVpMWtQSkJsTHdaOVV1ajNLNmFUSVQ2R1hiMHhoQ3FqY1lzWGE4eFFhSmNBaHltZEdaS0dPS19SR1JKM1dybkZzeEhtQ2hWT3dXVHJ1dWpJS1BaX29qTHN2dFVOdEhPRjVsNFV3eGFzUm9MbW1Ibl9tSDhxWktUR09WN2NTSjR3VVZ1TTVuSk4yUWwyRHR6aUVhdFdzZnlvMGwzNjNhd3BmUThOM1dJVUxWaFRER0d4SlVmSWFsVmpNNlJUWTdURXZCSlN2eHlFWkJCeV9jX3Z1bjhWYW1YdGJFdTJZeHJiOGJkQkZnT3VVUDdKb2xvYmkzS1Nob3hHUF9KalZYc1lB0gGEA0FVX3lxTE1STlBPbWFNdkQ5WHBNazd5UVlzMDg3NHJYTWZiQkIwUXhZekRIYk1zWVRFVXljSE1DUDVUMHk4dXAwRFprWFdGZjFRckZsR0xkeTlLZUxEa2VnTE5vVVphUFFjbDVYcUFNYV93UU14U3E2dzNidEhPbEZ6VHN0dDBFX004bHNING1YZlMyNjltWS1VcXBrNmZTNHA1M2czS0thU1V1cGVvc2NGZHZpWm5ZZ2I5QkFiVjNHT1ZtaEJGVHo4ZW02anM0bVpnSWlsM01qS1NBTTVkT191UnhsR3V0ZE9lRW00RTdpTzBxTW9fMnhHUUk4NXBaa3MtYmVVYUNqQ3FVU01raDB4R2hON0xQTU1TLXhCTnlOaFFzNXpIZTBoU29xSzhrUkVvUVk0OU04SU1NTXZTckIzeGdzbHQwMzRQeWxRSUhUc3ktc3JUN25TRzBicGhBYnBmR21RWW9STVNGSjEtX256Z250Z0NkdjZweXlRSFdJZ3lBUm1nSWZ3OE4?oc=5"
     },
     {
      "at": 1797880920000,
@@ -25386,38 +25424,6 @@
     "الوطن"
    ],
    "title": "عاجل| وظائف حكومية جديدة في وزارة النقل.. التقديم والشروط"
-  },
-  {
-   "first_at": 1796464858000,
-   "id": "sa0864a0c4f",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796464858000,
-     "id": "aae97cb8429a4",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/2026/12/05/us-f16-crash-hormuz-friendly-fire-iran"
-    },
-    {
-     "at": 1796485009000,
-     "id": "a65ccc6f492e4",
-     "outlet": "القاهرة الإخبارية (يوتيوب)",
-     "url": "https://www.youtube.com/watch?v=SG7Dp--Q3e0"
-    },
-    {
-     "at": 1796510160000,
-     "id": "aa0ab720203e8",
-     "outlet": "العربية",
-     "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxOLUp4ODdzb2d2U0FSWGk1eGdPTFpfUWliU3pRdFBVS3pXRFJmc2thRE5KR0FUU0owWDJ3Rzl2TEtvYVZ5OHdXWnRuSWc3VUtfR05UQ3h1WV8wWVpGZkF1Y2l2eEt0TEV5dDhPN1dLWlBTMmhxWEVVN1JVV0U1SUhLUWdramVCVFVpaU5ENWpyNUk0d2lvYTJncVh4UHFDcW9CYlIwazE1OVhWNTZzX0RpZFN3YmhKWURoX2xCRUkyNExrdzh4RVk5QlhyZ1ROV2kzSmJ0QVo2RlpvTjlHaG5PREFzLXNzMkYyTlNySldmSjNSX01oaVNPOGt4TnVwSEIzTHg5Z1BNQlFmbmNPQ2NjV0NNd0Zkd05wNDdfWFNYSWFXRGI0Ym1sUmg5VE8zd0Y4SFhwdUtKdU96aVpwc21PejlKT0t2Y3lGa1lyRXhBVGhEMmFSUzRzWXdaaFE4NE1PaXVDaVJGZHBxLWpCZXIwOVJGRk44XzdjQ2lyMmQybHZBdXMwVEhlcFdqenV2ZGpSVTlyUnU4SXNFeVVObC1QQlBJZW1xcnhhaXFRNjFZWE5PbW9ZNnRxRjkyR2gyNjZIXzV4TjdIS0dRNW1NRlp2Q3BJV0p5QU11MUVjRFpoZmhiNG5iQkM1MmRTcWdldXNTd3dkdjRHbjIxTDl1and3bVJkWTAzOVd6TERTenlkYkx1VkXSAZgEQVVfeXFMUGpfdGVtSGFZYkJCT1l2SlF6ckdxUFRQNFVoQ1g4V2d2YXl4ZG9hQ3hYanVLWnU4VjItYTdnYkc3Sy03N0pFbHp2b1paNXZiRzk1MTVkcVR5WlowZWVfeW9pLUl4OFFqeElibkdmLVpRT252RUhWdjlCV1czd2dvUXNxcTlmZVRScFBrX2RiNjcxZ29FdGhwVHBPNHN1MHhDZ0psaFB5dV9HNDhQSE1JN1BEQnM4SmJjZWNLRGhXazIxeDNXRGZmN05wNjltWVFNeUlZX0xvNjZ6aERHNEQwR0pIX3hVODVDekxsNnZ6RlNuSXlkMUFSWjhOMjluYWNiTk95VUJsWjZHQ1NhVjhCRnl4MWYtaDdTRHZ1MWdieHJLTDIzY0NoV2pRSmk4V3lHdUNDaGZnejlnZ3BzWTZpSXBULXdQZlY5VzNxemJDYVVkb0FXNGkzT2hZOHh4QjFkUUNtdTJ1SE9WSVZrUGZUUWRsa0RiN0ZmRmUxcWJZeHVkeWtlUFh3Yy1Vb2tDMlNwTk92ZnVzUzNfZ3gtWXd1d0hwLUpnSjBCUVp5Z1VHUVFTWXpRZVVjWnlwQ1VneEpNYXBnWW01blFUWHQ4Mmw1Rk5VQVpKcDMzWF9uRmZQOTJRVzNyOWM0QW8wNFFpTmZVb2U3dFFJcXg5eVJXRHhYWVNkVjlxTzdvOTFEdnR1eWJmXzhqUE5zM0E?oc=5"
-    }
-   ],
-   "last_at": 1796510160000,
-   "outlets": [
-    "العربية",
-    "القاهرة الإخبارية (يوتيوب)",
-    "يورونيوز عربي"
-   ],
-   "title": "روايات متضاربة حول سقوط مقاتلة أمريكية قرب هرمز.. نيران صديقة أم إسقاط إيراني؟"
   }
  ]
 }
