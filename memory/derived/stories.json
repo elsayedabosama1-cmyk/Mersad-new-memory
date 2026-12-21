@@ -1,12 +1,12 @@
 {
- "items_considered": 26897,
+ "items_considered": 26918,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
   {
    "first_at": 1797715260000,
    "id": "sc562361335",
-   "independent_outlets": 24,
+   "independent_outlets": 25,
    "items": [
     {
      "at": 1797715260000,
@@ -231,6 +231,18 @@
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ1ljVmdMMTVYdEhjd2dnQnVTdlQtNVViTWVBTUtQa1dPRmdXTmJmZ09WOURoZi0tM2pjZUdTVGpnMTVjZ2FMNjJOd1puWGRsYTQxRUttSHlkMGhudW1iVmltUFo2akJfcDc3MmlVdGdSUDQ5RWNFcHVjVXZuanJEUE5ka3UwcU8xajZzNk9zdnAxc2VQVnBUQU9EdGZhYkRGam5KU2pQRXBXbGd2Vk5yMGpJaGhPZEJ0M1d2ZFpwVTZaYXM0VDc1Ni1jODZDa2Y4NW9vVnRUMC15ck9BOWcxak5TalZlLXg5YXVUaTR2dnd1Y21CTHJkbQ?oc=5"
     },
     {
+     "at": 1797787212000,
+     "id": "a89f692c9f467",
+     "outlet": "بوابة أخبار اليوم الإلكترونية",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOXy1CMHVoT3hGcWR3cGRoQkZBUXhhNUNnWGt1N0p1dUxjRENtN3psR1lZTnBfcDM0WHV0dW8tT2VVbm4xMVZTTU1pelIwOWNnVkI4VTREREZ6VDZyNlkzcUhzSkVKZWtBdlRvUUw2TzdpeFFxQUtkWVhxZl8yTVhac1lyZTZnTnFnaTZaZ2J2Q3dZVEcxTVFGNThHY3hKR0ZBSlVPUm1zTEJNcG03RGdLekozd0VmVDVvTkJVazhyMWNRTEs3YnBwWTU5blppU3Y2cTF6Qkc2LU9zVXBTNW82dy12SGhiWHFJMnBhN3BaNjBLbVhpak9tV2xjUFpfLXEtRDJsM0NYNXQ2ZUpZRFBRUWU2aWEyMzNpNWdxZE01NHRDeUZEYzVsRERlYkxUX2R5X1AyVDA3ZXVuczJGaWR5enVFdW0wdEtUckdTS0VmWm9zeDNVOEw0QmM4ME84dmJ3enpwME1ubUtrS0M2SzhTWDU4dUdpQUc0NU5DdUZn?oc=5"
+    },
+    {
+     "at": 1797789360000,
+     "id": "aa56bff0cc4be",
+     "outlet": "البوابة نيوز",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wSjR6X24tT2NEUG9XQzBzSVpkOWhGdWQ0VzdzT2U2dm1SZUZEZE83aExDVWJCYzh6XzlyeVp1akI1VU42N3o5WWpxeDM?oc=5"
+    },
+    {
      "at": 1797793200000,
      "id": "aa5ca94ef8ffa",
      "outlet": "اليوم السابع",
@@ -257,6 +269,7 @@
     "المصري اليوم",
     "اليوم السابع",
     "بنوك اون لاين",
+    "بوابة أخبار اليوم الإلكترونية",
     "بوابة الأهرام",
     "بوابة دار المعارف",
     "بوابة دار الهلال",
@@ -17294,6 +17307,38 @@
    "title": "موعد مباراة الأهلي القادمة أمام الرجاء المغربي في كأس الكونفيدرالية 2026"
   },
   {
+   "first_at": 1797681600000,
+   "id": "s3ac0d0cde0",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797681600000,
+     "id": "a4e3d409e32d9",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPSEtlcjJUUVdEZ3lvbml5bjZzWHBfaUpiNENXQkh6QVA0b3VBTjduUWxLaXhRamRzLVZvdVlqSWhtZ1NFeHZnUDc2M2FRMEFiOEstd1owVUZIbWFreHo1UDc3N2U4WW9nX0RuNGM1akxydXlySGJfRDg1ZXAxOGZDNzJVZU1fUWNJckc2dHNOc0tHRTNXQ0E3aGJGLTZEWFkxOWVMTURnNTNpVnhYY3l2V0dfYlNyWGhraTEzOUhpRGRRanJkRVN1Z05ZN1F3aDFhMHZlbzM3MDFPYmpIb3BEWXRKOW5Qa19teEhkZmtjMTU1Y2NvVmxLMFk5RjlaOHdxVEtyLUJQcEF0WVBpbWFQLXlUR3JLZ1pETzIzUl9KUDNiNHlLRjV0cjc2UjJDUG1yMkxGTWp1V2RFczRkTWZWYWlnaUkweGRmQXJiUEt5ZFBxekN4OEpJQ3RQbEJGU2owWkpEYThDNjdaa0YxV1FZYzV6aEtXSFM1bVZtejduV1V0TzJlbUhmSzNmLVE4UkVGTmJ0cjJUbjVQbnRSQTdVWFlmVmwyVFFRMGE3V2xpY2t4Z25rd3dfdHFneGxnS19JRnBJOEVVY3JaVGVYTjNsVENJdXBGNVgxaFB4QkRlWkpvQ2hNREdz0gHiA0FVX3lxTE1aUnBIZ1pBOTQ5eWg3UkMyM0lZcmRYSUVHYld4VHlSdmVoM2VOUlk5cDBaa2VpV2N4a1EtYVU2RkhsZF9rUTVMVjRFZUUyRkt4cFRreHFCbGlEdnlVSWkwbkJlczlzekVxWGhEZUs2anFoNjVydmhpcEt3R2xOQ2FnLVpBcE5qb3dnQzBnenY4NFZCczJqTFdnZ0k5UTRzRjBxTVRfM1JhYzVnbFJqdnNpYk1Sb2E1NmlySGRNT1d0RlJpREVlRVpFOGFxMGdJUFZCN2RTMy1pdUhOc2F0OWZaMWMwYkVQSzE3dXprVXBWY2pKcGNZWElWWXRyM19oSHlMM09QMWF3RFY0cXJHRGF4R0VydHc1Q2M2NnVZWFU3SURBMHVCUS14dHJBa2FtVlQyVFVXWlkzUFVEcmY2VW9ubWJHWFNSalBNamxncTJJYVZvTGJsS3BianNPT3NvNktLVjV6RUhJQkdxMmtPM0VkU0x5aEtmSFA0Yml6ZWctSGliUXI5V1VvQkM0RWh2U2tLVVpaYmdia0NpUEprWVBWX2VJT0VwZ3cyU0lfSU55cklZdnpwNklmejZhMnJOSnR1Mjg2M3NacFcycml5TEJHU3JHZGZEdTVhVXgzUURmb1RB?oc=5"
+    },
+    {
+     "at": 1797705704000,
+     "id": "a3b583978b069",
+     "outlet": "Pioneers Misr",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNMUFWVmc2Rkd5LUI2aHI1clFxRVpaOXhZNk9NT2xOZ0JtZ3JjdU9aWmQtWUR3NEVoRmt0ZHJJSzV1cDk4VU1JOEFVNUUtZWx5Q3A2VkJ1QXpGWFhZWE8taUF1M1QtcktET29QT2dtT3daYUNscjE1YkgwSEdxX1FKaDFxUVp1RzN1UGtfTS1KRDBOLW5WYlVIbzZSQmUyRmF6Mm9jYVdvUkFfODdWM0k2dGxlc2tUbDVjY0pHZDdEMlJCTG4teW5UMnRlMDdyWjdIeFlRSDNXSE9yRFp6UGRGQTU4ZG9fNXhxb1FfZWRnbC1SRFgwUnZWNi1oRW4xOGlJUEw3N19tU3FfdDFFdS1aRk9qeXZFRnRpckJpT3VyRFNzT1lnam1QTnZR?oc=5"
+    },
+    {
+     "at": 1797782400000,
+     "id": "a75eb75f865c2",
+     "outlet": "صدى البلد",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHaDhyUU5SS29tYjM0akVNbURwSVc4dUZ1WllLRGs0cmJqejVkTk1leHFNZzNBZm1SWDdoQ255VGg2OE81bTM0?oc=5"
+    }
+   ],
+   "last_at": 1797782400000,
+   "outlets": [
+    "Pioneers Misr",
+    "اليوم السابع",
+    "صدى البلد"
+   ],
+   "title": "اعرف سعر الدولار بكام فى البنك المركزى المصرى اليوم السبت"
+  },
+  {
    "first_at": 1797716640000,
    "id": "s4b676b6c7b",
    "independent_outlets": 3,
@@ -24950,44 +24995,6 @@
     "بوابة الشروق"
    ],
    "title": "برلماني يطالب تمكين القطاع الخاص وفتح المجال أمام جيل جديد من الشركات الوطنية"
-  },
-  {
-   "first_at": 1796371123000,
-   "id": "s066384cca0",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796371123000,
-     "id": "affe7b8b9af95",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWTkQ2cUpnelNSdFhEZTNBcEdMSXJYVGZMVXlwS1E2YmZvWTVMTVRWV3BLckg2RlZ4R1NUSGNoMWNkTGZZ?oc=5"
-    },
-    {
-     "at": 1796447654000,
-     "id": "abb89969d7f43",
-     "outlet": "مانكيش نت",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONVRqd3Z1cFZKRVZQeWRoQ1gzTWZ0NjZZSDFkT1NjY0djZ2hMbXhMX3cxSkN1QnhnVGVFd29YQ3dqY2NORnk2eU5xaEFscjJKTGNfQndoeXFMbkQ5YXNnOUxDYzFtSXliSWxsV3Z1dDRsemdELVJwTkg5N3ZTVVlEUnFVR0RMZV9CeUg1SjBPd3U0ZXk2ZTJoS3pPSGIyTWxWb3FvZzNkMTZHbThfNVBOaHRDMGZMN3lHSmhncm5kUzZmSWJlT1dVLU1WLWpsTWllaXAwSWE2eF9XWElsTHc3dUd4NEZyNjU0NXk3WE5wX1czSlNhVmdhSjdLSm5YdnoxeDlpeDc2dUhaLVpNQVF1T2NraWROR0VVVDlxNERkVWtsM1RrZmEwZ1N0c0cwQ0Z4Z1NPOEFTdDFNQTFKMnc?oc=5"
-    },
-    {
-     "at": 1796448432000,
-     "id": "a34b07380a7fc",
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yTGJCLVNZdjI0eDU1aGlQTlg3WGp3d2V4UmxDOGlST05fWllSZ2VVWFpDM2d1SlpRWlJMSHBLQU91UVJmanVjZDNPSFl1SEx3NzBJ?oc=5"
-    },
-    {
-     "at": 1796478836000,
-     "id": "ad9eebca7d416",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DVFp3cGtLR3dPTUt5X0FPbXRXaENGSjRMWGVJWnc0bFlqc2JUU1UyZDM1ZFFJZ3lNdHVnWlZSVTgwQ3hU?oc=5"
-    }
-   ],
-   "last_at": 1796478836000,
-   "outlets": [
-    "جريدة الدستور",
-    "شبكة تواصل الإخبارية",
-    "مانكيش نت"
-   ],
-   "title": "ترتيب الدوري المصري 2026-2027.. بيراميدز يتصدر والأهلي والزمالك يواصلان المطاردة"
   }
  ]
 }
