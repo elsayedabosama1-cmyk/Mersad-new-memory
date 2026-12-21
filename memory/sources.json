@@ -3,6 +3,22 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-103608b843",
+   "mode": "auto",
+   "name": "CNN Arabic",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
@@ -15,14 +31,6 @@
    "id": "src-eb3dadc736",
    "mode": "auto",
    "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
-   "mode": "auto",
-   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -219,14 +227,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-103608b843",
-   "mode": "auto",
-   "name": "CNN Arabic",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عربية",
    "id": "src-243e3cb37e",
    "mode": "auto",
@@ -299,6 +299,14 @@
   },
   {
    "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-eaef6a2656",
+   "mode": "auto",
+   "name": "يلا بيزنس",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-b30c108c12",
    "mode": "auto",
@@ -323,14 +331,6 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-7a466b92db",
-   "mode": "auto",
-   "name": "المصدر",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أسعار الذهب",
    "id": "src-76cfc5c8d6",
    "mode": "auto",
@@ -343,14 +343,6 @@
    "id": "src-086cbf917f",
    "mode": "auto",
    "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-eaef6a2656",
-   "mode": "auto",
-   "name": "يلا بيزنس",
    "ok_last_run": null
   },
   {
@@ -959,6 +951,14 @@
    "id": "src-1bc8e3f88a",
    "mode": "auto",
    "name": "موقع الموقع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-7a466b92db",
+   "mode": "auto",
+   "name": "المصدر",
    "ok_last_run": null
   },
   {
