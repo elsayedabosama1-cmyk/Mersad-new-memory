@@ -1,5 +1,5 @@
 {
- "items_considered": 27776,
+ "items_considered": 27800,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -17848,6 +17848,44 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797841158000,
+   "id": "s4d40fbe3e9",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797841158000,
+     "id": "afd2089857e75",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5355110"
+    },
+    {
+     "at": 1797843743000,
+     "id": "a0ab2b9c69901",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261221-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%B6%D8%A7%D8%A1-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
+    },
+    {
+     "at": 1797845434000,
+     "id": "ab63c48867eba",
+     "outlet": "يورونيوز عربي",
+     "url": "https://arabic.euronews.com/2026/12/21/arrest-warrants-issued-for-lebanese-figures-in-the-beirut-port-explosion-case"
+    },
+    {
+     "at": 1797861324000,
+     "id": "a96ffe5367c7c",
+     "outlet": "فرانس 24",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%88%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+    }
+   ],
+   "last_at": 1797861324000,
+   "outlets": [
+    "الشرق الأوسط",
+    "فرانس 24",
+    "يورونيوز عربي"
+   ],
+   "title": "لبنان: توقيف قائد الجيش ومدير المخابرات السابقين في قضية انفجار مرفأ بيروت"
+  },
+  {
    "first_at": 1797835170000,
    "id": "s170aba061c",
    "independent_outlets": 3,
@@ -18038,38 +18076,6 @@
     "سكاي نيوز عربية"
    ],
    "title": "وفاة الفنان المصري محمد منير"
-  },
-  {
-   "first_at": 1797841158000,
-   "id": "s4d40fbe3e9",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797841158000,
-     "id": "afd2089857e75",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5355110"
-    },
-    {
-     "at": 1797843743000,
-     "id": "a0ab2b9c69901",
-     "outlet": "فرانس 24",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261221-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%B6%D8%A7%D8%A1-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
-    },
-    {
-     "at": 1797845434000,
-     "id": "ab63c48867eba",
-     "outlet": "يورونيوز عربي",
-     "url": "https://arabic.euronews.com/2026/12/21/arrest-warrants-issued-for-lebanese-figures-in-the-beirut-port-explosion-case"
-    }
-   ],
-   "last_at": 1797845434000,
-   "outlets": [
-    "الشرق الأوسط",
-    "فرانس 24",
-    "يورونيوز عربي"
-   ],
-   "title": "لبنان: توقيف قائد الجيش ومدير المخابرات السابقين في قضية انفجار مرفأ بيروت"
   },
   {
    "first_at": 1797756660000,
