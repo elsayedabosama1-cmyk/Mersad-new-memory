@@ -1,5 +1,5 @@
 {
- "items_considered": 28010,
+ "items_considered": 28033,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -11956,6 +11956,45 @@
    "title": "يسجل 53.95 جنيه.. متوسط سعر الدولار في مصر مستهل اليوم الخميس"
   },
   {
+   "first_at": 1797867555000,
+   "id": "s0414bdad8f",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797867555000,
+     "id": "af89fd62f3baf",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/21/2015272"
+    },
+    {
+     "at": 1797868675000,
+     "id": "ab970494c73fe",
+     "outlet": "CNBC عربية",
+     "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNTWdNVzY2dzZsb3NTUzM3cXZ2N1BUemd2R0xZNXZGelZ1aVNrUTU1X1FzdVVpTldPUF9MMGlLRHdxVTRUUHZ2bWp2MDdxMmI5Q3Z0dnIzbGw3ODE3MTlFVUxnMUF0NTRia0VTUEFLNjg5a0gyOFpGck02QnVfWmUyd1k5cVQ3UFptcy1pSGh2MUFFSnhhWHpwZHhQSzhtd0NnVkVXaHJhWWpKQ1lsV0hNR3RBMnVXQ2RSVkVSMkFNMjY3NkI0a1BJbTdWRGM5MXdBcFZrMzh5MW5qRHlabjFsZ2RXSFFPSnlZemlWYy1WR3lQN19PUHM2c0ZtNGdhdzFBSXdkWXlYMGNaeF80RElBb09sU1puVVFxWUd0M1JZRU50b3MyOEtsdDR5Q3FjYTQySjRBQnpnVjFFYmpfTVc1V2ZQRFFnSnpZRVlQU1U3R0JTd0RzVlJ0S3BwN29LRVljNDNJZ2JGdnQ3VENfbDlxdjFScFFhSHNkYWVaZ2FsdW1nWTdFaDc0clJoeWFUM0txWG15RWFBREVMTXdHbTB0VnVhLXpvWWJXZUpXaHU0WGVvTHp1WUpCcXN3UFIxdFdqckdvUk5HekV0MEd4cFNNd0k1clBaNUxhb09DRGkyNlp0cXhGMUlfTkNHNzRKbmFNa3NxS3VBV0xuelRqb3c?oc=5"
+    },
+    {
+     "at": 1797872359000,
+     "id": "a0452a9823151",
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXhGcHluMHJDempLWl8wLU9BY1JleHNmckxoaEUtdGhwMGdyTmh6NTZ6U0hXbVdhRHZYM0NSSFQxMDFoUXN6OU5hV19BX1JEYUpXSFBYU21ta0ZJWGgwOTd0MURKbUYzdVI3bWdXaGV1aXVycGhONm1qeEVRQWc?oc=5"
+    },
+    {
+     "at": 1797873858000,
+     "id": "a5a637ac6402c",
+     "outlet": "الشرق الأوسط",
+     "url": "https://aawsat.com/node/5355354"
+    }
+   ],
+   "last_at": 1797873858000,
+   "outlets": [
+    "CNBC عربية",
+    "Reuters",
+    "البورصة نيوز",
+    "الشرق الأوسط"
+   ],
+   "title": "الحكومة توقع 4 مذكرات تفاهم باستثمارات مليارى دولار لتحلية المياه"
+  },
+  {
    "first_at": 1797844464000,
    "id": "s30697bbe58",
    "independent_outlets": 4,
@@ -17975,38 +18014,6 @@
     "بوابة الشروق"
    ],
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
-  },
-  {
-   "first_at": 1797867555000,
-   "id": "s0414bdad8f",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797867555000,
-     "id": "af89fd62f3baf",
-     "outlet": "البورصة نيوز",
-     "url": "https://alborsaanews.com/2026/12/21/2015272"
-    },
-    {
-     "at": 1797868675000,
-     "id": "ab970494c73fe",
-     "outlet": "CNBC عربية",
-     "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNTWdNVzY2dzZsb3NTUzM3cXZ2N1BUemd2R0xZNXZGelZ1aVNrUTU1X1FzdVVpTldPUF9MMGlLRHdxVTRUUHZ2bWp2MDdxMmI5Q3Z0dnIzbGw3ODE3MTlFVUxnMUF0NTRia0VTUEFLNjg5a0gyOFpGck02QnVfWmUyd1k5cVQ3UFptcy1pSGh2MUFFSnhhWHpwZHhQSzhtd0NnVkVXaHJhWWpKQ1lsV0hNR3RBMnVXQ2RSVkVSMkFNMjY3NkI0a1BJbTdWRGM5MXdBcFZrMzh5MW5qRHlabjFsZ2RXSFFPSnlZemlWYy1WR3lQN19PUHM2c0ZtNGdhdzFBSXdkWXlYMGNaeF80RElBb09sU1puVVFxWUd0M1JZRU50b3MyOEtsdDR5Q3FjYTQySjRBQnpnVjFFYmpfTVc1V2ZQRFFnSnpZRVlQU1U3R0JTd0RzVlJ0S3BwN29LRVljNDNJZ2JGdnQ3VENfbDlxdjFScFFhSHNkYWVaZ2FsdW1nWTdFaDc0clJoeWFUM0txWG15RWFBREVMTXdHbTB0VnVhLXpvWWJXZUpXaHU0WGVvTHp1WUpCcXN3UFIxdFdqckdvUk5HekV0MEd4cFNNd0k1clBaNUxhb09DRGkyNlp0cXhGMUlfTkNHNzRKbmFNa3NxS3VBV0xuelRqb3c?oc=5"
-    },
-    {
-     "at": 1797873858000,
-     "id": "a5a637ac6402c",
-     "outlet": "الشرق الأوسط",
-     "url": "https://aawsat.com/node/5355354"
-    }
-   ],
-   "last_at": 1797873858000,
-   "outlets": [
-    "CNBC عربية",
-    "البورصة نيوز",
-    "الشرق الأوسط"
-   ],
-   "title": "الحكومة توقع 4 مذكرات تفاهم باستثمارات مليارى دولار لتحلية المياه"
   },
   {
    "first_at": 1797841158000,
