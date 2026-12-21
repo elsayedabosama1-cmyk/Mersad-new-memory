@@ -3,10 +3,26 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-7e32907ed5",
+   "mode": "auto",
+   "name": "PANET",
    "ok_last_run": null
   },
   {
@@ -19,10 +35,26 @@
   },
   {
    "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-76cfc5c8d6",
+   "mode": "auto",
+   "name": "أهل مصر",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-cc671674a7",
    "mode": "auto",
    "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d6a87359f5",
+   "mode": "auto",
+   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -163,14 +195,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
-   "mode": "auto",
-   "name": "الشرق الأوسط",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-156501fe47",
    "mode": "auto",
@@ -195,14 +219,6 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عربية",
    "id": "src-243e3cb37e",
    "mode": "auto",
@@ -211,18 +227,18 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
+   "cat": "أخبار عربية",
+   "id": "src-103608b843",
    "mode": "auto",
-   "name": "يلاكورة",
+   "name": "CNN Arabic",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-103608b843",
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "CNN Arabic",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -515,14 +531,6 @@
   },
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-a77dbe370d",
-   "mode": "auto",
-   "name": "العين الإخبارية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "صحة",
    "id": "src-36d84677e0",
    "mode": "auto",
@@ -583,6 +591,14 @@
    "id": "src-6f9eb15d30",
    "mode": "auto",
    "name": "اخبارك نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "ثقافة وفن",
+   "id": "src-a77dbe370d",
+   "mode": "auto",
+   "name": "العين الإخبارية",
    "ok_last_run": null
   },
   {
