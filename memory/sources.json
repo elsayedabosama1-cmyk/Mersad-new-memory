@@ -3,18 +3,26 @@
  "sources": [
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
@@ -60,9 +68,17 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "id": "src-c73392d728",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "بوابة الأهرام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-f6d3408496",
+   "mode": "auto",
+   "name": "الشرق رياضة",
    "ok_last_run": null
   },
   {
@@ -115,10 +131,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-c73392d728",
+   "cat": "رياضة",
+   "id": "src-1ceb8f429d",
    "mode": "auto",
-   "name": "بوابة الأهرام",
+   "name": "صحيفة اخبارنا",
    "ok_last_run": null
   },
   {
@@ -203,6 +219,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-213a906160",
+   "mode": "auto",
+   "name": "BBC",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "رياضة",
    "id": "src-8332ceba5c",
    "mode": "auto",
@@ -239,14 +263,6 @@
    "id": "src-156501fe47",
    "mode": "auto",
    "name": "جريدة البورصة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-82da67b211",
-   "mode": "auto",
-   "name": "Facebook",
    "ok_last_run": null
   },
   {
@@ -367,14 +383,6 @@
    "id": "src-a7fa876feb",
    "mode": "auto",
    "name": "بوابة روز اليوسف",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-1ceb8f429d",
-   "mode": "auto",
-   "name": "صحيفة اخبارنا",
    "ok_last_run": null
   },
   {
@@ -887,6 +895,14 @@
    "id": "src-66866b7b14",
    "mode": "auto",
    "name": "أموال الغد",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-82da67b211",
+   "mode": "auto",
+   "name": "Facebook",
    "ok_last_run": null
   },
   {
