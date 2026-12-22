@@ -4,7 +4,7 @@ import hashlib, json, os, sys, time, urllib.request, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gateway as g
 
-BASE = os.environ.get('MIRSAD_DATA', 'https://elsayedabosama1-cmyk.github.io/mirsad/data/')
+BASE = os.environ.get('MIRSAD_DATA', 'https://elsayedabosama1-cmyk.github.io/mirsad-news/data/')
 UA = {'User-Agent': 'mersad-memory/1 (read-only)'}
 
 
