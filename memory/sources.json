@@ -3,6 +3,46 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-c830933087",
+   "mode": "auto",
+   "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-a278a603c8",
+   "mode": "auto",
+   "name": "البورصة نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
@@ -31,30 +71,6 @@
    "id": "src-3fd34478f8",
    "mode": "auto",
    "name": "يورونيوز عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-a278a603c8",
-   "mode": "auto",
-   "name": "البورصة نيوز",
    "ok_last_run": null
   },
   {
@@ -91,10 +107,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-c830933087",
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d6a87359f5",
    "mode": "auto",
-   "name": "فرانس 24",
+   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -103,14 +119,6 @@
    "id": "src-fd23f61ef5",
    "mode": "auto",
    "name": "الشرق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
@@ -159,14 +167,6 @@
    "id": "src-27678a1628",
    "mode": "auto",
    "name": "منصة اللاجئين في مصر",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -311,14 +311,6 @@
    "id": "src-76e9c23515",
    "mode": "auto",
    "name": "قناة النيل للأخبار",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-7a466b92db",
-   "mode": "auto",
-   "name": "المصدر",
    "ok_last_run": null
   },
   {
@@ -1047,14 +1039,6 @@
    "id": "src-49a8b8bf35",
    "mode": "auto",
    "name": "AlSolta",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "تكنولوجيا",
-   "id": "src-c7e2ae2a7f",
-   "mode": "auto",
-   "name": "بوابة التكنولوجيا المالية",
    "ok_last_run": null
   },
   {
