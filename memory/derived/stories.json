@@ -1,5 +1,5 @@
 {
- "items_considered": 29589,
+ "items_considered": 29615,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -12693,6 +12693,12 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sVVliU2hNd3pHMTRXSjRWUVBpeXNRam5ISFlUUm1DT2RXSEhRQW9GQmhfVHl1UHpfWXdPNzlrdmI2dHNaMm1NRjNLVklfSWkxRkJ2Z2JYNFJMRFJCSE9V?oc=5"
     },
     {
+     "at": 1797961320000,
+     "id": "a4fe435d3f26f",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UeWRJQk1WZ1Ywbkd2bEJZTjVRVURfeHpfRnY1NGc3OFZic0tPMjR0MDFTbUtZN1J0ZTdtOUdpeGRjVXJpR3hIMjRCOWtaYTQyNjk0TzJIdkJoMHdTeENB?oc=5"
+    },
+    {
      "at": 1797962820000,
      "id": "a9b81c9dc80ed",
      "outlet": "اليوم السابع",
@@ -12715,9 +12721,15 @@
      "id": "ad266e2dbf1cb",
      "outlet": "بوابة الأهرام",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnX1NBVGxKaVdYWWszWlJFQndQel9qNVNRdk5CYUJiSHBWZ09mUWdvWjkzcjFjMlpSMEZJNDFqNDhuRkctUmpOSmdLYVJsRGxVQkpMRm1R?oc=5"
+    },
+    {
+     "at": 1797973020000,
+     "id": "a04fd89cb16db",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PRWFxbkg2aUJ0V1E1LXhCdTQ3WEc3Mi00SmpIalZScVNwZTg4VmJTU21EMXpsSnRFYWxMRlFGdVJ2VlpqMmJNdnJvUEFRckl4UUZOZXYtSjNYNEJfSE9J?oc=5"
     }
    ],
-   "last_at": 1797970380000,
+   "last_at": 1797973020000,
    "outlets": [
     "المصري اليوم",
     "اليوم السابع",
@@ -12725,6 +12737,45 @@
     "بوابة دار الهلال"
    ],
    "title": "سعر الذهب اليوم الثلاثاء 22-12-2026.. عيار 21 بكام الآن داخل أسواق الصاغة؟"
+  },
+  {
+   "first_at": 1797871860000,
+   "id": "s91068c0c9c",
+   "independent_outlets": 4,
+   "items": [
+    {
+     "at": 1797871860000,
+     "id": "abfa272941413",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VMm8zOXBNUzU3WFZicXlab2ZYU2hwMURkQ1FoaGY2LTZyOXdiXzdfbUptaTdNbVVyYldyUUt0ajVsUFh1R2ZYOVJHa1FaQW9LY2FZeHRxXzhWd3dQT1hF?oc=5"
+    },
+    {
+     "at": 1797952140000,
+     "id": "aecd2ccd332ba",
+     "outlet": "يلاكورة",
+     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQdVJaY1E1c3hldF9nb0h2N2YzMzJxM3NqRTgwTUlSUkdfdldKeUY1LVlfRTFZRUl2R0VXck9FSVJpVGJuTVRIZWZkWERHbjVyQ0ZSVTJXY1dxSzVRQzkxR1VWQTlWSWZRR3A2NjBEMzdBcjBUejVGT0dEUGZKTWo0SjdBcUZ4VmRvLUVzYzltR3Y4VEdzVmxvUUxCbHZPTUt1T25UQW1nUTBZdUVlc1Jsb0RMemM1OVVfeTRjTkNfU1A5N0dlRDFEa2RNeXphN3FnWFVFajZ0ZFFTbWo1eU5NZ1F3T29Eb2xDaGNUSHFsVVlQSzU4Y0xGY2JheDlndDJINlB6V1JZc2Z3TW5Xb3ZEV1dMZ2hkb1pPU0YtaHBBajlGcHlCbVd2aW9BSHBRZThuNDdWZDVCRGJkRFcta2lPdF9hSGZMQzBxRGNJQUtGMVJsN1FlTDhBeFI5WFRXTi1XcE9ITlNmN2U3aFJOcnVLS3RXclRET0lCblRQUHF2Uk9KNzRDeUMwcTBUMkTSAZIDQVVfeXFMTk9ZWEhHU01LMnVVbmlnZ0Rfak80RFl2MU00dDJZcFNrZG1EUXJZQnd4OW9NQzVyeTJPWVU0US1HeWRRVkd0UlNNeUVDQ2VGb0tfUE5reVlSaXFTOEhUXzQ3N21rZzNVWDdqQ2pjU2Q5SFFlRlMzWGYzREpnWEFGb3l1ekVTLXdNTHQ4cjNmV3BleUZPU04zSjBtTTBRSzFPaTRSeUZDUVBvNGdKVVRhY21mdkxsdmxaQ2h1SFJSUm9sOHZWYjVtcTVxRUNOWFp2V25zM0k5c2JhSlNRdkFvT2MyeUd3QlV3ZzZqQnhGUldWYkZxQW9LUVVtN1BGVHNLcDZuLUhvU2FBZEJUSi1TX2paTmNYTzBaTU84cjA2TFVwVWNVdFMySDdPdXVqWkVqTmZMa2JYaWlwYnF3S19RQ0IySGJDNUs2RVVMc1BPTUV3b3VKc1J6TjhDaThLTFR4MFhXR2k1ZWp2eWZqTXhwLXlvQkNSS2N3QTdpeUYwMjVsc2NiQzEwbjE0WmFQeGwxWTFR?oc=5"
+    },
+    {
+     "at": 1797952680000,
+     "id": "a160d7ed3bce2",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOYUUxZ1JuZzBkSUd4Zm5lSE1VN1V1Q1V1QldTZVNIS21SUE1OdUVNMnBXMnd4aEU4aFFVWlpBV2tYVHN3dXExQWF4WDV1Y0pPRVpEZnNVNWZxQzd4cjN4VmplVkNlZmJydWdwblk5alB2ZFZkaEUtVldIV3dEQzZZWUw2SFh5bXpndnJuTW9CWkJCT1ZtN29sNkFwVVA1akhZWnRLLWZubTFqTzdlbGRWRUZqdUU3Y1lhNTUtajczVGU3d21ITmJTM1Y5OWd1NkFlRWpWdzdFZzZWc1VrbWY4UEc3MjRkQVhUelF2ay13TkhjUTF6dVljUmNuNWRVdGJDcjlGMVFsUUYxSEZVYkZxVmRsOUJOemlVUEFtOXl3dm1LcHhiMW5KbEN4NXJIekllZm1SY2VOUHBjUEcxRWxwdVlQa2twMGo1VE1KejAyTG5WMG8wVnp1eXNicnNIOGItenZtSjZkTFJNQm1FVVJTaGV3clM2bnJJd1NZYXI4MDZVdzl4THVWbjJieUVQZjJMTlFySkNsZDBuU29pTTF3ZHg1cnh0d9IBoANBVV95cUxNYTktVFZZMWlKcTlkOE5IVHJBOEZ0REoyM2lGLTVrRlVnTFpfc1UxYXR0YzQ0a1A3SUF3ZWpMamk5VGROcTRxREpUQzNBc1dkU3UxY29wTDJQa2JUUkxWblpXRjk1QjNKVDZ3Q1pDZnBmdWhBNU5MNTd4eEJLSEdCVzQ4Z3VnRDI3bkctcUVrRlViNEt0TWhDbkVsbFFsRjlJYUFpdDVJUWNZMU9tZVRmVmlJSW1rRWNSZXBqZnllTWp2RmEzLUFDMHYxWkpfaFNMdllSUTZMQ19kMmZ5RWxKckxhT2lsVVhMczE1Vk5ySkoxZ3NWV05ESlNxWkYwNE5STWk1dGhsZGwxUU82cjh3SnNlYXh0enloalMzTWRURmFzRHVxX1RZdXpneWJSeWRjcmx5c1BSMjVualVKaDRzN2xCR1JjRk1YRnVqS1c4NUV4Mk1PdE0zLWlTRWlEY3VsUmdFM0xDMmlUOVlPT0lKc3JDQUUtbG1wUTZ1V2hLd2w1RGtuWjM4SlZYTm42ZjNKWFZtWUZiMkZ6LUpaLUl0MQ?oc=5"
+    },
+    {
+     "at": 1797964200000,
+     "id": "a12e8cc2d9313",
+     "outlet": "الجزيرة نت",
+     "url": "https://www.aljazeera.net/sport/2026/12/23/%d8%b1%d8%a7%d8%aa%d8%a8-%d8%a8%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d9%88%d9%85%d9%83%d8%a7%d9%81%d8%a3%d8%a9-%d8%ae%d8%a7%d8%b5%d8%a9-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84?traffic_source=rss"
+    }
+   ],
+   "last_at": 1797964200000,
+   "outlets": [
+    "الجزيرة نت",
+    "المصري اليوم",
+    "اليوم السابع",
+    "يلاكورة"
+   ],
+   "title": "الأهلي يعلن التجديد مع محمد هاني خلال ساعات (تفاصيل العقد الجديد)"
   },
   {
    "first_at": 1797927036000,
@@ -19168,38 +19219,6 @@
     "بوابة الأهرام"
    ],
    "title": "مصر تعرب عن خالص تعازيها لدولة الإمارات إثر الحادث المروري بإمارة الشارقة"
-  },
-  {
-   "first_at": 1797871860000,
-   "id": "s91068c0c9c",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1797871860000,
-     "id": "abfa272941413",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VMm8zOXBNUzU3WFZicXlab2ZYU2hwMURkQ1FoaGY2LTZyOXdiXzdfbUptaTdNbVVyYldyUUt0ajVsUFh1R2ZYOVJHa1FaQW9LY2FZeHRxXzhWd3dQT1hF?oc=5"
-    },
-    {
-     "at": 1797952140000,
-     "id": "aecd2ccd332ba",
-     "outlet": "يلاكورة",
-     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQdVJaY1E1c3hldF9nb0h2N2YzMzJxM3NqRTgwTUlSUkdfdldKeUY1LVlfRTFZRUl2R0VXck9FSVJpVGJuTVRIZWZkWERHbjVyQ0ZSVTJXY1dxSzVRQzkxR1VWQTlWSWZRR3A2NjBEMzdBcjBUejVGT0dEUGZKTWo0SjdBcUZ4VmRvLUVzYzltR3Y4VEdzVmxvUUxCbHZPTUt1T25UQW1nUTBZdUVlc1Jsb0RMemM1OVVfeTRjTkNfU1A5N0dlRDFEa2RNeXphN3FnWFVFajZ0ZFFTbWo1eU5NZ1F3T29Eb2xDaGNUSHFsVVlQSzU4Y0xGY2JheDlndDJINlB6V1JZc2Z3TW5Xb3ZEV1dMZ2hkb1pPU0YtaHBBajlGcHlCbVd2aW9BSHBRZThuNDdWZDVCRGJkRFcta2lPdF9hSGZMQzBxRGNJQUtGMVJsN1FlTDhBeFI5WFRXTi1XcE9ITlNmN2U3aFJOcnVLS3RXclRET0lCblRQUHF2Uk9KNzRDeUMwcTBUMkTSAZIDQVVfeXFMTk9ZWEhHU01LMnVVbmlnZ0Rfak80RFl2MU00dDJZcFNrZG1EUXJZQnd4OW9NQzVyeTJPWVU0US1HeWRRVkd0UlNNeUVDQ2VGb0tfUE5reVlSaXFTOEhUXzQ3N21rZzNVWDdqQ2pjU2Q5SFFlRlMzWGYzREpnWEFGb3l1ekVTLXdNTHQ4cjNmV3BleUZPU04zSjBtTTBRSzFPaTRSeUZDUVBvNGdKVVRhY21mdkxsdmxaQ2h1SFJSUm9sOHZWYjVtcTVxRUNOWFp2V25zM0k5c2JhSlNRdkFvT2MyeUd3QlV3ZzZqQnhGUldWYkZxQW9LUVVtN1BGVHNLcDZuLUhvU2FBZEJUSi1TX2paTmNYTzBaTU84cjA2TFVwVWNVdFMySDdPdXVqWkVqTmZMa2JYaWlwYnF3S19RQ0IySGJDNUs2RVVMc1BPTUV3b3VKc1J6TjhDaThLTFR4MFhXR2k1ZWp2eWZqTXhwLXlvQkNSS2N3QTdpeUYwMjVsc2NiQzEwbjE0WmFQeGwxWTFR?oc=5"
-    },
-    {
-     "at": 1797952680000,
-     "id": "a160d7ed3bce2",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOYUUxZ1JuZzBkSUd4Zm5lSE1VN1V1Q1V1QldTZVNIS21SUE1OdUVNMnBXMnd4aEU4aFFVWlpBV2tYVHN3dXExQWF4WDV1Y0pPRVpEZnNVNWZxQzd4cjN4VmplVkNlZmJydWdwblk5alB2ZFZkaEUtVldIV3dEQzZZWUw2SFh5bXpndnJuTW9CWkJCT1ZtN29sNkFwVVA1akhZWnRLLWZubTFqTzdlbGRWRUZqdUU3Y1lhNTUtajczVGU3d21ITmJTM1Y5OWd1NkFlRWpWdzdFZzZWc1VrbWY4UEc3MjRkQVhUelF2ay13TkhjUTF6dVljUmNuNWRVdGJDcjlGMVFsUUYxSEZVYkZxVmRsOUJOemlVUEFtOXl3dm1LcHhiMW5KbEN4NXJIekllZm1SY2VOUHBjUEcxRWxwdVlQa2twMGo1VE1KejAyTG5WMG8wVnp1eXNicnNIOGItenZtSjZkTFJNQm1FVVJTaGV3clM2bnJJd1NZYXI4MDZVdzl4THVWbjJieUVQZjJMTlFySkNsZDBuU29pTTF3ZHg1cnh0d9IBoANBVV95cUxNYTktVFZZMWlKcTlkOE5IVHJBOEZ0REoyM2lGLTVrRlVnTFpfc1UxYXR0YzQ0a1A3SUF3ZWpMamk5VGROcTRxREpUQzNBc1dkU3UxY29wTDJQa2JUUkxWblpXRjk1QjNKVDZ3Q1pDZnBmdWhBNU5MNTd4eEJLSEdCVzQ4Z3VnRDI3bkctcUVrRlViNEt0TWhDbkVsbFFsRjlJYUFpdDVJUWNZMU9tZVRmVmlJSW1rRWNSZXBqZnllTWp2RmEzLUFDMHYxWkpfaFNMdllSUTZMQ19kMmZ5RWxKckxhT2lsVVhMczE1Vk5ySkoxZ3NWV05ESlNxWkYwNE5STWk1dGhsZGwxUU82cjh3SnNlYXh0enloalMzTWRURmFzRHVxX1RZdXpneWJSeWRjcmx5c1BSMjVualVKaDRzN2xCR1JjRk1YRnVqS1c4NUV4Mk1PdE0zLWlTRWlEY3VsUmdFM0xDMmlUOVlPT0lKc3JDQUUtbG1wUTZ1V2hLd2w1RGtuWjM4SlZYTm42ZjNKWFZtWUZiMkZ6LUpaLUl0MQ?oc=5"
-    }
-   ],
-   "last_at": 1797952680000,
-   "outlets": [
-    "المصري اليوم",
-    "اليوم السابع",
-    "يلاكورة"
-   ],
-   "title": "الأهلي يعلن التجديد مع محمد هاني خلال ساعات (تفاصيل العقد الجديد)"
   },
   {
    "first_at": 1797929816000,
