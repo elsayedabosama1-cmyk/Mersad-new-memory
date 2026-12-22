@@ -3,10 +3,10 @@
  "sources": [
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
    "mode": "auto",
-   "name": "يورونيوز عربي",
+   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
@@ -19,10 +19,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "يلاكورة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-4d26cd8dce",
+   "mode": "auto",
+   "name": "BBC عربي",
    "ok_last_run": null
   },
   {
@@ -31,6 +39,46 @@
    "id": "src-eb3dadc736",
    "mode": "auto",
    "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-d2c7131a3e",
+   "mode": "auto",
+   "name": "جريدة الدستور",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-82da67b211",
+   "mode": "auto",
+   "name": "Facebook",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-a278a603c8",
+   "mode": "auto",
+   "name": "البورصة نيوز",
    "ok_last_run": null
   },
   {
@@ -51,18 +99,18 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
-   "mode": "auto",
-   "name": "يلاكورة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-c830933087",
    "mode": "auto",
    "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-77c4873ff9",
+   "mode": "auto",
+   "name": "الهيئة العامة للاستعلامات",
    "ok_last_run": null
   },
   {
@@ -75,10 +123,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -107,18 +155,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-4d26cd8dce",
+   "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
    "mode": "auto",
-   "name": "BBC عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-a278a603c8",
-   "mode": "auto",
-   "name": "البورصة نيوز",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -127,22 +167,6 @@
    "id": "src-9970632f55",
    "mode": "auto",
    "name": "العربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-82da67b211",
-   "mode": "auto",
-   "name": "Facebook",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -163,14 +187,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-d2c7131a3e",
-   "mode": "auto",
-   "name": "جريدة الدستور",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ريل",
    "id": "src-56344a832e",
    "mode": "auto",
@@ -183,14 +199,6 @@
    "id": "src-fdf99e1b33",
    "mode": "auto",
    "name": "القاهرة الإخبارية (يوتيوب)",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-1e2583bdc7",
-   "mode": "auto",
-   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -267,14 +275,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-086cbf917f",
-   "mode": "auto",
-   "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-d6a87359f5",
    "mode": "auto",
@@ -287,6 +287,14 @@
    "id": "src-993fd65ef2",
    "mode": "auto",
    "name": "www.mltzm.com",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -311,14 +319,6 @@
    "id": "src-4253cec3f2",
    "mode": "auto",
    "name": "MBC مصر (يوتيوب)",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -935,6 +935,14 @@
    "id": "src-aa67dc47c0",
    "mode": "auto",
    "name": "أخبار الناس اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "تكنولوجيا",
+   "id": "src-086cbf917f",
+   "mode": "auto",
+   "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
    "ok_last_run": null
   },
   {
