@@ -3,18 +3,18 @@
  "sources": [
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
    "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -67,6 +67,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-3fd34478f8",
    "mode": "auto",
@@ -83,10 +91,26 @@
   },
   {
    "active": true,
+   "cat": "صحة",
+   "id": "src-9a9cc47f26",
+   "mode": "auto",
+   "name": "صدى العرب",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-3141b06f11",
    "mode": "auto",
    "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -115,14 +139,6 @@
   },
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-1e2583bdc7",
    "mode": "auto",
@@ -147,10 +163,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-9970632f55",
+   "cat": "تكنولوجيا",
+   "id": "src-fd23f61ef5",
    "mode": "auto",
-   "name": "العربية",
+   "name": "الشرق",
    "ok_last_run": null
   },
   {
@@ -183,14 +199,6 @@
    "id": "src-2280e092aa",
    "mode": "auto",
    "name": "studio.dostor.org",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-fd23f61ef5",
-   "mode": "auto",
-   "name": "الشرق",
    "ok_last_run": null
   },
   {
@@ -259,6 +267,14 @@
   },
   {
    "active": true,
+   "cat": "تكنولوجيا",
+   "id": "src-d6a87359f5",
+   "mode": "auto",
+   "name": "الشرق بلومبرغ",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-eaef6a2656",
    "mode": "auto",
@@ -271,14 +287,6 @@
    "id": "src-cb635ae524",
    "mode": "auto",
    "name": "بوابة بلوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -1103,14 +1111,6 @@
    "id": "src-16e8ea89b6",
    "mode": "auto",
    "name": "بوابة الوفد الإلكترونية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "سياسة وبرلمان",
-   "id": "src-1d57a17a6d",
-   "mode": "auto",
-   "name": "برلمانى",
    "ok_last_run": null
   },
   {
