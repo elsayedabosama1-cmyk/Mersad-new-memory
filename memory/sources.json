@@ -4,17 +4,25 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "id": "src-3141b06f11",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
    "mode": "auto",
-   "name": "المصري اليوم",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
    "ok_last_run": null
   },
   {
@@ -23,6 +31,22 @@
    "id": "src-61fae57e27",
    "mode": "auto",
    "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-086cbf917f",
+   "mode": "auto",
+   "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -55,14 +79,6 @@
    "id": "src-811afa2769",
    "mode": "auto",
    "name": "FilGoal",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
@@ -107,10 +123,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "cat": "رياضة",
+   "id": "src-71b130baea",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -187,6 +203,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-82da67b211",
    "mode": "auto",
@@ -251,14 +275,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "رياضة",
    "id": "src-2723bf9d95",
    "mode": "auto",
@@ -271,14 +287,6 @@
    "id": "src-c64873496d",
    "mode": "auto",
    "name": "بطولات",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -327,14 +335,6 @@
    "id": "src-76cfc5c8d6",
    "mode": "auto",
    "name": "أهل مصر",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-086cbf917f",
-   "mode": "auto",
-   "name": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
    "ok_last_run": null
   },
   {
