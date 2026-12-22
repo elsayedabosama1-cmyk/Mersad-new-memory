@@ -3,10 +3,26 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
    "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-4d26cd8dce",
+   "mode": "auto",
+   "name": "BBC عربي",
    "ok_last_run": null
   },
   {
@@ -20,9 +36,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -43,18 +59,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
+   "cat": "أخبار مصر",
+   "id": "src-156501fe47",
    "mode": "auto",
-   "name": "يورونيوز عربي",
+   "name": "جريدة البورصة",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
    "mode": "auto",
-   "name": "يلاكورة",
+   "name": "يورونيوز عربي",
    "ok_last_run": null
   },
   {
@@ -71,6 +87,22 @@
    "id": "src-d2c7131a3e",
    "mode": "auto",
    "name": "جريدة الدستور",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-811afa2769",
+   "mode": "auto",
+   "name": "FilGoal",
    "ok_last_run": null
   },
   {
@@ -115,14 +147,6 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-811afa2769",
-   "mode": "auto",
-   "name": "FilGoal",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-f2e516bd41",
    "mode": "auto",
@@ -156,25 +180,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-097f7f47a1",
    "mode": "auto",
    "name": "الهيئة الوطنية للإعلام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-156501fe47",
-   "mode": "auto",
-   "name": "جريدة البورصة",
    "ok_last_run": null
   },
   {
@@ -211,10 +219,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-4d26cd8dce",
+   "cat": "اقتصاد وأعمال",
+   "id": "src-cb635ae524",
    "mode": "auto",
-   "name": "BBC عربي",
+   "name": "بوابة بلوم",
    "ok_last_run": null
   },
   {
@@ -279,14 +287,6 @@
    "id": "src-7a466b92db",
    "mode": "auto",
    "name": "المصدر",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-77c4873ff9",
-   "mode": "auto",
-   "name": "الهيئة العامة للاستعلامات",
    "ok_last_run": null
   },
   {
@@ -375,14 +375,6 @@
    "id": "src-993fd65ef2",
    "mode": "auto",
    "name": "www.mltzm.com",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-551b434c68",
-   "mode": "auto",
-   "name": "الأسبوع",
    "ok_last_run": null
   },
   {
