@@ -4,6 +4,54 @@
   {
    "active": true,
    "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-c73392d728",
+   "mode": "auto",
+   "name": "بوابة الأهرام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-d2c7131a3e",
+   "mode": "auto",
+   "name": "جريدة الدستور",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-097f7f47a1",
+   "mode": "auto",
+   "name": "الهيئة الوطنية للإعلام",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-701ae6dee6",
+   "mode": "auto",
+   "name": "مجلة المجلة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
    "id": "src-cc671674a7",
    "mode": "auto",
    "name": "سكاي نيوز عربية",
@@ -27,26 +75,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
-   "mode": "auto",
-   "name": "المصري اليوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-a278a603c8",
    "mode": "auto",
    "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
-   "mode": "auto",
-   "name": "الشرق الأوسط",
    "ok_last_run": null
   },
   {
@@ -91,6 +123,14 @@
   },
   {
    "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-eaef6a2656",
+   "mode": "auto",
+   "name": "يلا بيزنس",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-0a06713d3a",
    "mode": "auto",
@@ -107,26 +147,18 @@
   },
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9970632f55",
    "mode": "auto",
    "name": "العربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-d2c7131a3e",
-   "mode": "auto",
-   "name": "جريدة الدستور",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -155,18 +187,18 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-5bfb1e6aa7",
    "mode": "auto",
    "name": "DW عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-71b130baea",
+   "mode": "auto",
+   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -215,14 +247,6 @@
    "id": "src-77c4873ff9",
    "mode": "auto",
    "name": "الهيئة العامة للاستعلامات",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-097f7f47a1",
-   "mode": "auto",
-   "name": "الهيئة الوطنية للإعلام",
    "ok_last_run": null
   },
   {
@@ -359,14 +383,6 @@
    "id": "src-b282acfaaf",
    "mode": "auto",
    "name": "بوابة أخبار اليوم الإلكترونية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-eaef6a2656",
-   "mode": "auto",
-   "name": "يلا بيزنس",
    "ok_last_run": null
   },
   {
@@ -967,14 +983,6 @@
    "id": "src-66866b7b14",
    "mode": "auto",
    "name": "أموال الغد",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "تكنولوجيا",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
    "ok_last_run": null
   },
   {
