@@ -11,6 +11,38 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-5bfb1e6aa7",
+   "mode": "auto",
+   "name": "DW عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-3fd34478f8",
    "mode": "auto",
@@ -19,10 +51,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -52,14 +84,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-5af80ac0d7",
    "mode": "auto",
    "name": "العربي الجديد",
@@ -75,10 +99,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-5bfb1e6aa7",
+   "cat": "أخبار مصر",
+   "id": "src-2280e092aa",
    "mode": "auto",
-   "name": "DW عربية",
+   "name": "studio.dostor.org",
    "ok_last_run": null
   },
   {
@@ -115,10 +139,10 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
+   "cat": "أخبار مصر",
+   "id": "src-e089e56804",
    "mode": "auto",
-   "name": "يلاكورة",
+   "name": "Reuters",
    "ok_last_run": null
   },
   {
@@ -187,18 +211,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -243,14 +267,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-d6a87359f5",
    "mode": "auto",
@@ -267,26 +283,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-4d96687a19",
-   "mode": "auto",
-   "name": "القدس العربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-77c4873ff9",
    "mode": "auto",
    "name": "الهيئة العامة للاستعلامات",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-103608b843",
-   "mode": "auto",
-   "name": "CNN Arabic",
    "ok_last_run": null
   },
   {
@@ -1011,6 +1011,14 @@
   },
   {
    "active": true,
+   "cat": "ثقافة وفن",
+   "id": "src-103608b843",
+   "mode": "auto",
+   "name": "CNN Arabic",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "تكنولوجيا",
    "id": "src-897500cc54",
    "mode": "auto",
@@ -1039,6 +1047,14 @@
    "id": "src-f3b11edeb2",
    "mode": "auto",
    "name": "أخبار السعودية | saudi news",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "شؤون دولية",
+   "id": "src-4d96687a19",
+   "mode": "auto",
+   "name": "القدس العربي",
    "ok_last_run": null
   },
   {
