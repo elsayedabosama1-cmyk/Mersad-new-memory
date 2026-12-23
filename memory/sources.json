@@ -19,10 +19,34 @@
   },
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-d730c27fd7",
+   "mode": "auto",
+   "name": "الحرة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-3fd34478f8",
    "mode": "auto",
    "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-89b43d63a8",
+   "mode": "auto",
+   "name": "CNBC عربية",
    "ok_last_run": null
   },
   {
@@ -76,6 +100,14 @@
   {
    "active": true,
    "cat": "أخبار مصر",
+   "id": "src-acecf37dab",
+   "mode": "auto",
+   "name": "التلفزيون العربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
    "id": "src-c73392d728",
    "mode": "auto",
    "name": "بوابة الأهرام",
@@ -103,6 +135,14 @@
    "id": "src-811afa2769",
    "mode": "auto",
    "name": "FilGoal",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-b37cf3fbfd",
+   "mode": "auto",
+   "name": "بوابة مصر الجديدة",
    "ok_last_run": null
   },
   {
@@ -140,14 +180,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
-   "mode": "auto",
-   "name": "المصري اليوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-eb3dadc736",
    "mode": "auto",
    "name": "بوابة الشروق",
@@ -159,6 +191,14 @@
    "id": "src-d6a87359f5",
    "mode": "auto",
    "name": "الشرق بلومبرغ",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -199,14 +239,6 @@
    "id": "src-156501fe47",
    "mode": "auto",
    "name": "جريدة البورصة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -271,6 +303,14 @@
    "id": "src-d7d9ef11ac",
    "mode": "auto",
    "name": "Investing.com",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-865f9b8f91",
+   "mode": "auto",
+   "name": "annahar.com",
    "ok_last_run": null
   },
   {
