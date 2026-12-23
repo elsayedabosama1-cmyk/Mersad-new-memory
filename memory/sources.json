@@ -19,6 +19,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-c830933087",
+   "mode": "auto",
+   "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-5af80ac0d7",
    "mode": "auto",
@@ -91,10 +99,26 @@
   },
   {
    "active": true,
+   "cat": "صحة",
+   "id": "src-ef91d2cd97",
+   "mode": "auto",
+   "name": "الوطن",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "رياضة",
    "id": "src-53b1ee4d99",
    "mode": "auto",
    "name": "يلاكورة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-2280e092aa",
+   "mode": "auto",
+   "name": "studio.dostor.org",
    "ok_last_run": null
   },
   {
@@ -115,18 +139,18 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
-   "mode": "auto",
-   "name": "يورونيوز عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "رياضة",
    "id": "src-811afa2769",
    "mode": "auto",
    "name": "FilGoal",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
    "ok_last_run": null
   },
   {
@@ -147,6 +171,22 @@
   },
   {
    "active": true,
+   "cat": "صحة",
+   "id": "src-2dc8cd6109",
+   "mode": "auto",
+   "name": "جريدة الشرق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-3951f87ae6",
+   "mode": "auto",
+   "name": "القاهرة 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-a278a603c8",
    "mode": "auto",
@@ -163,10 +203,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-c830933087",
+   "cat": "أخبار مصر",
+   "id": "src-103608b843",
    "mode": "auto",
-   "name": "فرانس 24",
+   "name": "CNN Arabic",
    "ok_last_run": null
   },
   {
@@ -183,22 +223,6 @@
    "id": "src-5bfb1e6aa7",
    "mode": "auto",
    "name": "DW عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-ef91d2cd97",
-   "mode": "auto",
-   "name": "الوطن",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-103608b843",
-   "mode": "auto",
-   "name": "CNN Arabic",
    "ok_last_run": null
   },
   {
@@ -259,26 +283,26 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-27678a1628",
-   "mode": "auto",
-   "name": "منصة اللاجئين في مصر",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-156501fe47",
-   "mode": "auto",
-   "name": "جريدة البورصة",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "رياضة",
    "id": "src-4d1006e82f",
    "mode": "auto",
    "name": "صحيفة الرياضية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-359c370e97",
+   "mode": "auto",
+   "name": "مباشر",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-cd220cf4a3",
+   "mode": "auto",
+   "name": "سي نيوز",
    "ok_last_run": null
   },
   {
@@ -308,14 +332,6 @@
   {
    "active": true,
    "cat": "أسعار الذهب",
-   "id": "src-3951f87ae6",
-   "mode": "auto",
-   "name": "القاهرة 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
    "id": "src-266289deb2",
    "mode": "auto",
    "name": "مباشر بنوك مصر",
@@ -335,6 +351,14 @@
    "id": "src-cb635ae524",
    "mode": "auto",
    "name": "بوابة بلوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-3417613912",
+   "mode": "auto",
+   "name": "بنكي",
    "ok_last_run": null
   },
   {
@@ -415,22 +439,6 @@
    "id": "src-152c74cf7d",
    "mode": "auto",
    "name": "شبكة رؤية الإخبارية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-7909c6eff4",
-   "mode": "auto",
-   "name": "البوابة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-a77dbe370d",
-   "mode": "auto",
-   "name": "العين الإخبارية",
    "ok_last_run": null
   },
   {
