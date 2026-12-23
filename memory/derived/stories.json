@@ -1,5 +1,5 @@
 {
- "items_considered": 29687,
+ "items_considered": 29709,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -2058,6 +2058,12 @@
      "id": "a84856f900239",
      "outlet": "بوابة دار الهلال",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6Qk5GTXN2MGVEN3FqRXR0Mnc2Q195dUgxdTlTNDBCa3BNMS1kQ0QtUW9TSVZHb2RSU3YwaHd5bGpHX3BHdDVxUG1PaG1fVjczalE?oc=5"
+    },
+    {
+     "at": 1797947700000,
+     "id": "ac14b904727d1",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCeGhieVlNaTh2eXNJdFJ4dnl2TjNXMHRibnZkYklZRmdQVi1ISUE3dXltQVJlSEpweXZYUGxhOGV3cE11a3JSbC01b1haazJ0c3VWU0JFU0o0N2pRbF9N?oc=5"
     },
     {
      "at": 1797948660000,
@@ -19070,6 +19076,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797945195000,
+   "id": "sdc513d55b5",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797945195000,
+     "id": "a5d77397484d5",
+     "outlet": "يلاكورة",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnX2VHMFBjZ1VsWV8ydGhmYWVza3pKRkducWFzQ2tQUm11VURVQkQydGZnWlIwWG9lVkhFWVdhUk1pUzZVZEVnZFJLQTZoWmo3LTlnZlBCU0hsRllVSWlKTE40N04yMkU?oc=5"
+    },
+    {
+     "at": 1797976800000,
+     "id": "a866f04bd3526",
+     "outlet": "اليوم السابع",
+     "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPMlJFNFhLWTBWdUFHTGU3YnFyejMySUd3ak5qV25GVnZOblZXOUxnSHpvVE5FX2t0TGp2ZHhLbVJERm5MMXVoamJvQ00wMlJaajNxNjQybVRfSkdTc3hhSEN5ZkQzWGpVTDBlX1NaMHYxQVBrRjV2N094T2s4NVdSdDlYQ21UWW5sOXhIZFlZYzZ1REU1d1ZLOXFzZF8xLWxMLV93V1pmZjNVbkJvOXB5azVmRHdvdEdhZzJYd2Z4WjNxbUhVbXlBcS1mRGtWUzdLS2s1V0hzbXYwUU9PVWJrNzdZV2lSdVBQQ0hHRnB4LTVFWU01M05OcFVQU3lKYXcwNExJTFRDTmVPZ1duVDYzbFd5aVhzd1NHa3oxZVRZRGl2RERWc3FIeHVyNDJoOUNHeFVYcEJUSTB1R3dSSEI1a2xZZXRTTnZSX3dSMVpuMVRTM2xnck81SDIyYkpZeks0ZnJfY1ROMnRmeThFRHFmMFNPXzZzSnh2TV8zNEpaX3dlY0ZIMGRUTEJpTFA2SjZNRGFqTlJXaHlld193UXpsNFExTkRZZ3lxSnVLUWJ4aDY3bkxhMWZQUGw0Ym52S3gwNHRXNDZ4aWtEeFB6bmZCX0Y4dzZIVTVFWk9xeTVBLXc4UdIB3ANBVV95cUxNRmR5eEl0REhpS0hKZXAtYUl6SV9ZWjJrai1SYkdQczVGOVd3ZlRZVkkxNDBtRnJnOVVGRGpqaXEyc2Z0WWZjRXpmdFRVLURWdDFSZnE2aVU0U09LTTJKaTFyQzYyNGVpYncwX21OaEJsRlprRDZmTnE3M1dDTUtPNklra256aGVzLVNxblUwdENwakNva3E3Zl8tWXUzX3lsaXRJdzNFRUNDdWhiOVFMTTFzUFNDWlNHNmxNS3RfbXQtUXlmcWp1TkcxMEszVEVNWlExTTllZVExNkxYVzl4cVpHMEtPS29BUTlrNUFHYVNhcDdfYWExSExMSFNxNGFEanJiZUpPZVZqcnZSMU0yOUk2bGN0UEhyd3J4MjhfdGRCMTM4cXZhTTUtMTVLQmtpZVFDNWlkeHo2aDdoVDktcDNFbmY1VUJIcUdLM01ub1lULUNOQjlxRVlKczNMZ21fMGhld0c0Qkk3Mk82ZjdYdjQ4Nkg2NURTajIwelNrdWZ4NmYzZ0MyajE5TE5hMHUzdmhXOExLWDc4eHVPalE3ckc0ZEZ1M0dwUEdrTFE5cm1ydWdodDVRaTlQSEtnTU41ZHVjUzhQYjFZZndlNnE2RkR5RFpDTkFjRHJqdA?oc=5"
+    },
+    {
+     "at": 1797977220000,
+     "id": "a8518f55a8c5f",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWNXdKUzJ6cEJTX2RjdDUzU2FBTXctWDVMaUxlVHJMWWk5dGJVNnVXWXpka01BM28wdkl4TUYteHhodkNWYzVNazdFMko3SWpmU205Q2NvUTJxSFBreDhN?oc=5"
+    }
+   ],
+   "last_at": 1797977220000,
+   "outlets": [
+    "المصري اليوم",
+    "اليوم السابع",
+    "يلاكورة"
+   ],
+   "title": "مباريات الأربعاء 23 ديسمبر 2026"
+  },
+  {
    "first_at": 1797890400000,
    "id": "s962f43d22e",
    "independent_outlets": 3,
@@ -25920,38 +25958,6 @@
     "جريدة المال"
    ],
    "title": "الرقابة المالية تحدد 31 مارس لتطبيق معايير التقييم العقاري والآلات والمعدات والبنية التحتية"
-  },
-  {
-   "first_at": 1796562000000,
-   "id": "sfb90bea82d",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796562000000,
-     "id": "a9d93df319e1a",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOTTJwbUZrZHU4OXRIeFktUEpyX2VuZDJ6Yk5JTERLWjltZnhUY2hVa0dGVG93cW5ndkdrV1dzNmY5M2xpNThZSzB2MjhYT29LV0Vtak1ubVp2bnRmYzBIVG1MUmNlMmlGeEd3T3o3NTQtY2YwbWxRMWNLSV9TLWkzRUlsUVpDUy15UTdXY1Zaa0dIb0pnTVo2RzhURTJoN3U1ZUhsT2dRMnR4bEx2WTF5bWFLSGN3YVJQMDgxQWMzNTVMX080cUVJLUVkNXFSSmZGVF9ibU1WLUJrWXptYms2NlozMENkYkt1aElhR0NZTm9QS1FWTzZnRU5QWmdnQUtqYTNFbU5mbWZNSG9nbE5WeUwxbE5KbFBRbmkyWFRFVS0xUUlNY2wyMzNWZ3J3b2M0TG0yelRWSE9pandZTEZQUDljMG5UeXJaeERjVnpJYUNGNkZ5RF9TNUVidnpYVzFRR01lTzZRV1pLRk9BNnFiZnRkbkxYMGtSUktFejZxOE5ZOWRmbmJpZGNnRzVhSEtvcHB2cjhJNVlmYUFJTHVVcnU1NFhMb1dmY0tWdmdJZ3VxX0ZLNEVOVWNYaHNWYWxFNy13NXVQck9sWlRfTEU3eEFjZzZDWjBuVjRWaU5Ga0FTT2V3RFlSdkY4cllrZXVKNkdnQnBxN3NINTN0NkdkR1NpV3UxUWRLS1Q3eEdB0gGIBEFVX3lxTE1QZ0JrbXIydGFCN3l4VnkwZUdGMlJuNkNNUnNxVFZJcmhtSVNVZ1k4YkQxN2piVXZhZ0RaTXVTWlNkdUMxWmlyLVBCZDVwMGZFci1LTTZhMW0yUWFYQUpuYmNNeU4xUW1tRUo2TWp4WE1vdDRDa0I4YWljdTJwRVBacmVYRW1KYVJLQTF2X2d6U25aTnpGUkhtVmdhUFE5RFNvNVowLXFQN2ZXRlFkemgzLTV3RzBjRnRUdWlVdWRib2RZRllZdVRORmVLQ2tLZ0ZLSXR3cWt1S0JYYms0WkoweDZsNUpwTzRRZE5mMWRZOXdMd1BJYXpTSVU5bzBqMzJmRFJHRVFyeE83YWEtcHdLN29UZ0l5TlNPRFptWk5vSmJMTmRZdGJqWkpseHpOTEdjSXN3VGNUdUVwdi1qQ0xfRG90YzcyTnZDLWZhbHJsUFFSSEw4MG94S0dzdzRsa1lXY0dKcElCMGU2Ry1ydDktRGdrYzVvWFJyWWhHbzdkbXpFeEMxdFdwVHBxbEFycjkyWjNUeDR5c21HMEtYT0RTdVRPVndJb2l3VkxvNkYtN3V1V01mcnRnM2RoTUVQSGxjRzZQVFV3WVp5dlpoRnIwVTBwX2E0MDJlZjBUdGxuR3h5cFFfUUtjbmF3Qm5pbHBnRnRLZTBRWlR4bHFSamQzYXBhQkEtNmE?oc=5"
-    },
-    {
-     "at": 1796562942000,
-     "id": "a01bae2fc968a",
-     "outlet": "اوان مصر",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRGNwUzg3eEgxbHlleE8ta1FzN3Uwa1hoN0tfLUJvQVI0Xy1QOVREVXB0RzdfaXB6Ti0xbTlUcll1cng3bHNiZlozSjdCbEN3ckJXUGE5NXhvY1VSeHFrT1FOdjVzMXpBdGVlYjZwU2xiQWlXM3BGdXJ4TlNKTWRlSmpHNDV2eTJmdWJCenVwSHZtc25ycjc2c0FhaktaMnJxa3NuVmtuU0xQaXpaNExtOXlOX1BFSUkwVWozOGxsbE5Gb0JDblY2OEI0c3NlZ0cwQ1IxaF9sRVdZVTlnU1h1ams2WUlqOXBOVlVQcHVPdTQ3VktfMkNNWHFrdzJjZEpjVFhSZk1aczduS1ViMHMzUWVqTmlQZXhrZEVaTUFsNF9EekNqUWtHM21nQWROV3NaTkIwNmpURW5aRmpoMHNTT20xdjQzUDQ?oc=5"
-    },
-    {
-     "at": 1796562957000,
-     "id": "a19a42618ddff",
-     "outlet": "جريدة الدستور",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96YmpKbkoxRDEwRTZfeDFkS2w4YnVxOVhiRWJ2TklQRGh4dy1fTXI4NU5VVzBZZGZzUVJ4bllEOG1PcVoz?oc=5"
-    }
-   ],
-   "last_at": 1796562957000,
-   "outlets": [
-    "اليوم السابع",
-    "اوان مصر",
-    "جريدة الدستور"
-   ],
-   "title": "وزير الصحة يبحث مع سفيرة نيوزيلندا ورئيس «أوريون هيلث» التعاون في التحول الرقمي"
   }
  ]
 }
