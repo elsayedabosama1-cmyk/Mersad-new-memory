@@ -1,5 +1,5 @@
 {
- "items_considered": 30050,
+ "items_considered": 30080,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -19457,6 +19457,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797953798000,
+   "id": "s4644c9ea43",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797953798000,
+     "id": "a27b31f819c26",
+     "outlet": "البورصة نيوز",
+     "url": "https://alborsaanews.com/2026/12/22/2015531"
+    },
+    {
+     "at": 1797964948000,
+     "id": "a516ced72672a",
+     "outlet": "جريدة البورصة",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZNzdlVkc2YzMtOUpRRmFzLTRBWDFtMS0xTnNZS1FhTDctemZDR1FzV25xTnF2R2pyUU1LUC1qbzRoZUxjcUxQaWVqazJFUU5nMWZGMHB3?oc=5"
+    },
+    {
+     "at": 1798005158000,
+     "id": "ae9ad6a35d7c4",
+     "outlet": "WAYA Media",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQckRFX3o5ZFZfVjNfdGdNalNNeVFHUElTSjhrSG1wRDZaZVI3Ym1aSWtFcElEa2tkM1ZoaUdFZDkzcUFodF9LTU5LWDludDZRSUthN04xcTV4ZDJMa1pybVJUZEtwWHZtbDlqYXltT2Z2bmFNUzNzU0lDUVBZcUstUDlxYmlrZTMyUmk2T09LVUNiS1NGSjc1OUhYZGpSUjI5Y2dZRV9NSktMeU5ZSVU1NERLQkVqR0J0QWFHcV95M1puU0RINnMxekRTTmRHeTlSVWtsdUpmMTQxc0lKMkFWQ2RYRDRsdGNDQVV5UnNxTGt6QTdhUjhaeVo4S2Q2Y2I0aUVqekZQS3ktQzFibDNkSGlRTURob0M2S3R0ZnA4OXQzRXBaUHE1WE4xZkxMYmN1MkNodFltUzZDUTBRQXc?oc=5"
+    }
+   ],
+   "last_at": 1798005158000,
+   "outlets": [
+    "WAYA Media",
+    "البورصة نيوز",
+    "جريدة البورصة"
+   ],
+   "title": "بنك مصر يحصل على تمويل بقيمة 500 مليون دولار من “AFC”"
+  },
+  {
    "first_at": 1797984000000,
    "id": "s86f86b98a0",
    "independent_outlets": 3,
@@ -26083,38 +26115,6 @@
     "بوابة الأهرام"
    ],
    "title": "فخامة الرئيس السيسى: أهمية تعميق التعاون بين مصر ومجموعة دانجوتي بمختلف المجالات"
-  },
-  {
-   "first_at": 1796568106000,
-   "id": "sbeb126e88b",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796568106000,
-     "id": "a344133bc72b4",
-     "outlet": "بوابة الشروق",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHQ2aDNVTVRWM2VSenVNV0hqaHlVMUh3MXQ3aG95RFpONE1TTkM4Y0ljSEIwQkxQU1lmYkNvazR1WTQxTTF3aWhEd20wVkI1Z1lkZUpkMDlDN3JCSWgxS2RpdXN1cURZdC0tcnJITW9YSy1WaDlSV21TNmV6dHU0Qm80UDNjQkdyYVRUSHFvaUNjYzZUYUd6RWFvSm5UTE4xYjBSa19IQQ?oc=5"
-    },
-    {
-     "at": 1796568240000,
-     "id": "a680e2892319d",
-     "outlet": "المصري اليوم",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wenJPWEVmZ0lPVncwYUpwZjdjZEY1Q2RHNFd1Q09RNE8xcXRHUDRuU1BMOElON1Z2bmxNc3hWWHo0bkwxZElWYVJlOENRRXNFNzBxQmozbm56cVdoNUow?oc=5"
-    },
-    {
-     "at": 1796568960000,
-     "id": "a83f5c415f683",
-     "outlet": "بوابة الأهرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YaTdLczRHVWVaWFBPdnZ4Ql9FUy1FN29LNlk1TFo3ai0wTmZaVnBxTmtUQmpLM0tkOGFRZlA4ZnBTaEhmTVM4WWVId2dodG14cHV1R0tn?oc=5"
-    }
-   ],
-   "last_at": 1796568960000,
-   "outlets": [
-    "المصري اليوم",
-    "بوابة الأهرام",
-    "بوابة الشروق"
-   ],
-   "title": "تعديل وحيد.. قمصان يعلن تشكيل الأهلي لمواجهة أسكو كارا"
   }
  ]
 }
