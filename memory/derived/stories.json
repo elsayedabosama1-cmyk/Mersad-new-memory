@@ -1,5 +1,5 @@
 {
- "items_considered": 29932,
+ "items_considered": 29960,
  "note": "مشتق ويُعاد بناؤه. عدد الجهات يعني كام جهة نشرت، لا يعني صحة الخبر.",
  "schema": 1,
  "stories": [
@@ -19373,6 +19373,38 @@
    "title": "محافظ القليوبية يستقبل رئيس التخطيط العمرانى ويستعرض إنجاز الأحوزة العمرانية"
   },
   {
+   "first_at": 1797976920000,
+   "id": "sc29149438f",
+   "independent_outlets": 3,
+   "items": [
+    {
+     "at": 1797976920000,
+     "id": "ab805a9b75dfe",
+     "outlet": "المصري اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aEhZRUZ4Q0dnQTVSWVdGU1Mydm1sR2FtbWgtOWl4NmRRSi11VHNQTVBKcnh1UktuRmtxRFBwMUdLYVYxMFpUcE41X0JCMk9tbll4eE5felNMQnZINk1z?oc=5"
+    },
+    {
+     "at": 1797984632000,
+     "id": "abe84cf550066",
+     "outlet": "بوابة دار الهلال",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xX2FmSmEwVW1RUjFtMjU0a1czWWJ2aW40aFBQQ3FUc2JwSG1MLWRPcU5EUDVJcTBfNjVqMlBkb29xN2Z0bk5ZQS1GaG04WmxHUEE?oc=5"
+    },
+    {
+     "at": 1797998538000,
+     "id": "ac7dfd1f949b0",
+     "outlet": "مبتدا",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNaTh3N0NST2ljQXNKWVpGbU9sdVI1eUxxbklmY3BKbHRabWlfMG9ST2UwNDNhWHNIUVdXazJGVDRadnY2ZlNpX0FDa3RLQjFjR2U5Y2NEVnBJU1NRQzcyMFljdG5nMWZNeHRFZWNjNFRYUVJkeGxkRUQtRmVOdG9sNkllRktCTVlXaFE0ZFdCZHM0dzRTNkdPRWxKd05RV3VDOXhodEFWaU9ZZzZReUo3MFB3aEszZ1dILXhudXp4VmMwbnVqdVdPeGpHbDAwSzNEVTFGeGUycXlHcm52bDY2RTNjcVdUREhfRWs3NGJUZmhrRHZveW5kck9CSHI0cnUtREF2Y2FrcWhRektRSks4ck9CdGFoSUZmN25HaldLVzFVQTFuanhfZWtsZnJza1pYSmsyTmdoMkNSZzF3aUtDeThlM01WdC0xZUtKZU9JMnppV0JGSnVVdnhWTnFKVG9wQjNCeFdnTTNBeXY4dzFSTFFqVWY4ZFNCRVhxTlBMSHNDakk3NXpBY3h0cDkzdzd2LUdWZl9UOEw0RlNDS2dtVy1FdVdyRms?oc=5"
+    }
+   ],
+   "last_at": 1797998538000,
+   "outlets": [
+    "المصري اليوم",
+    "بوابة دار الهلال",
+    "مبتدا"
+   ],
+   "title": "رسميًا بعد التراجع الجديد.. سعر الدولار مقابل الجنيه المصري اليوم الأربعاء 23 ديسمبر 2026"
+  },
+  {
    "first_at": 1797991499000,
    "id": "s86feb871c2",
    "independent_outlets": 3,
@@ -26027,38 +26059,6 @@
     "بوابة الشروق"
    ],
    "title": "موقف مرموش.. تشكيل توتنهام المتوقع أمام أرسنال في الدوري الإنجليزي"
-  },
-  {
-   "first_at": 1796562360000,
-   "id": "seae20c47dd",
-   "independent_outlets": 3,
-   "items": [
-    {
-     "at": 1796562360000,
-     "id": "a10b9af9cbdca",
-     "outlet": "اليوم السابع",
-     "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQbkJydHY3dDI1SzFWX0lmRjVCMThOdGVkbjI3c0JnbUxybXF3b3E1S1JQcTFJdmhMUzE0aGlsUFFBOGRmMmJEaHRqRVJHQjJEOFl6dG9yY0ZPLXF6VTJ2dUUyVjFsOG9MQ0xxNENRaENJU055M3lzLVdobmdfa29hS1RHeXZGa2RveXQtUkt6SmRhVmJNTjBkakEyZWx6ZWhhTkNhRXY2NDQxck5CTUlLN09lNVFfZ1EyYmEzUXpNRXlQaF9RT0RYNDV1eTJDX3JNcGl0Uk9Ca2Z2VkJEVWUwcHFWc1RNWDBQQmNRQlRUWUtQcGtNNWVIeWJFNEZQSm1YRmxaYnVuei1FUDRVZGhHTXhycE5GUWxBTGUxdmw1RFVKR1ZkVzBNb2FBMXJ4aEV6enotOEt1YUU1Mkp2SVU5WndKRTdoX1pnZEZKbnBSb1BJVk9TVHRrRTg5Zy05TF84TU10Z2dpNW9MZ0JRVUx6eXAzc21PZGlRbURtT0xlMldPTENuZVQ0eEktZThoblduV1MyNzhMNHl5U3NVc0g2aGMydWh2YkpSU0ZDNFZDd2RNNUFvLUtKYk9kVUdSd1VxbHAyYVczTFB0b0xsNUNRekhZTXZwN0Fp0gHTA0FVX3lxTFBaczhJNkwwVC1EaUF4SDVISHZNdTR2T05sU0RVV2JzQjJQTU5MZDJseTRWTmVKV0U5SDQwakNMcWh4anRoSF9BbGpQX3ktOTgyRkNPMVpSTW8wTm02VXdYOXpFMXc1YWpmdmVFR3pJV0ozOFBWZ0w2UUI0Ykp1QU1XNXB4Y1hRYXlHYWV2OFVJdEZRbTFXN242OVItSEdiR1dsb3B6MWtZQ2xuVVBVbTN3elBIT2FxdkFPcGhHTTROX2hWdHVvYjJsT3ZSRngtNW9ocDRGQzBKaU5fR1JoTHA2RzFFUUZfeDJDS3N2ZkpqZm1uV01melRBNmVBQ3o3ZWMwR08yMjNKV3pDQ2wtNXpHSjE5SGMxandwR3RmWG5Dd21YMFZ6b2VjT3VVcldtSDAzVTlhenM0ZlVpNEx2NVMwbmVvRUdHSTB3S196cmZTTXlhbUtHOEJaTG5xYUlYd2RueFVmT3pXbWpyLXU1TjVJUy1lQ1d0VTV6Y0pSS0ZaQjV1bEUtMEkzc05hQk5hQ2xSX3d1NHY4czAtM3g5dTFXTWtXRVpCRGU5QW1vcUhZREZjMnNaeXkxbXJSaWpPVWFnR01mWGdCY3V0YTNqdWktOFVB?oc=5"
-    },
-    {
-     "at": 1796563440000,
-     "id": "ade7861dbc486",
-     "outlet": "فيتو",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6X1NVQi1JYzRfZXc5NllpOUJmaDdBOEFtcTNQRWxnOW8zbVlsSDBsTmJSRnVtdmwtUkxYcGZGWDhBZ19kaHhN?oc=5"
-    },
-    {
-     "at": 1796565432000,
-     "id": "a28225679eebe",
-     "outlet": "بوابة بلوم",
-     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPN084c3laTzl3RV9iNTVKTG9Fd0VYWEpNMThKYW9GZzBPNHB2bnlpVnNObkZFY3JsdC1qVUhaaXBYTXJJOE5SUjR1RHY0VUZrSUlUQU5xNFhSUk9zX2lSXzJrRFo4OWN2Z3dqVHZjeWFsV0doUFk3cXZXVmRwS09jNWYyQkNkY2hWaXRwY1ByUmk5a01nN2g5Qm85TGdhcjZQV01XZF9ENVo5SS1hRTVFbkNKSi16OVlYc21oMTR0djIyQk9zeDhWRUdPa29uUno5N2tOYzRKNnZkTllGSXR2Ml8wR0xSRW9PT29RV1NKNi1VSUdSdlV1b29TQ3g0aVZaVEJRb09DR1dpeWMydnA0c1RXS0d0azdCcHdYbVhyZ2VVaDNhY1A0Y2hRQTZmWW5UejJ0b1RhVXlHM2dFLUw0ZDVjQ0lCX3hoYm1xbXlwc2lqY3VEMUNSbXE3ajQ1aURvV1NMdjR1NEtaZDNOblVN?oc=5"
-    }
-   ],
-   "last_at": 1796565432000,
-   "outlets": [
-    "اليوم السابع",
-    "بوابة بلوم",
-    "فيتو"
-   ],
-   "title": "بداية أسبوع حمراء.. البورصة تخسر 17 مليار جنيه بضغوط مبيعات عربية"
   }
  ]
 }
