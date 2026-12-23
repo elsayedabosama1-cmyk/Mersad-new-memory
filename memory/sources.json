@@ -3,6 +3,46 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
+   "mode": "auto",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-4d26cd8dce",
+   "mode": "auto",
+   "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
+   "mode": "auto",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-3141b06f11",
+   "mode": "auto",
+   "name": "المصري اليوم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
@@ -12,9 +52,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
+   "id": "src-4dd5b2cf6a",
    "mode": "auto",
-   "name": "بوابة الشروق",
+   "name": "بلقيس نت",
    "ok_last_run": null
   },
   {
@@ -31,14 +71,6 @@
    "id": "src-ef91d2cd97",
    "mode": "auto",
    "name": "الوطن",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-3141b06f11",
-   "mode": "auto",
-   "name": "المصري اليوم",
    "ok_last_run": null
   },
   {
@@ -63,14 +95,6 @@
    "id": "src-c830933087",
    "mode": "auto",
    "name": "فرانس 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
-   "mode": "auto",
-   "name": "سكاي نيوز عربية",
    "ok_last_run": null
   },
   {
@@ -171,14 +195,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-4d26cd8dce",
-   "mode": "auto",
-   "name": "BBC عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-097f7f47a1",
    "mode": "auto",
@@ -227,14 +243,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
-   "mode": "auto",
-   "name": "يورونيوز عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-f2e516bd41",
    "mode": "auto",
@@ -243,10 +251,26 @@
   },
   {
    "active": true,
+   "cat": "رياضة",
+   "id": "src-71b130baea",
+   "mode": "auto",
+   "name": "Kooora",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "صحة",
    "id": "src-6f9eb15d30",
    "mode": "auto",
    "name": "اخبارك نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-f6d3408496",
+   "mode": "auto",
+   "name": "الشرق رياضة",
    "ok_last_run": null
   },
   {
@@ -287,14 +311,6 @@
    "id": "src-8fad420481",
    "mode": "auto",
    "name": "عكاظ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
    "ok_last_run": null
   },
   {
@@ -399,6 +415,38 @@
    "id": "src-cd220cf4a3",
    "mode": "auto",
    "name": "سي نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-e06f6240c9",
+   "mode": "auto",
+   "name": "Mosaique FM",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-dc42cffcbd",
+   "mode": "auto",
+   "name": "صدى الأمة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-36d84677e0",
+   "mode": "auto",
+   "name": "Hespress",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "صحة",
+   "id": "src-d24ac81e6a",
+   "mode": "auto",
+   "name": "جريدة النهار المصرية",
    "ok_last_run": null
   },
   {
@@ -659,26 +707,10 @@
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-7e32907ed5",
-   "mode": "auto",
-   "name": "PANET",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "تكنولوجيا",
    "id": "src-46bb4f3db8",
    "mode": "auto",
    "name": "جريدة المستقبل",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-8cb6a130ff",
-   "mode": "auto",
-   "name": "Africa For Press",
    "ok_last_run": null
   },
   {
@@ -699,14 +731,6 @@
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-eef6b802b5",
-   "mode": "auto",
-   "name": "متن نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "تعليم",
    "id": "src-ee4917172a",
    "mode": "auto",
@@ -719,14 +743,6 @@
    "id": "src-51ae2bdb0e",
    "mode": "auto",
    "name": "صحيفة الوئام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-d86e0d0d6a",
-   "mode": "auto",
-   "name": "مبتدا",
    "ok_last_run": null
   },
   {
@@ -903,6 +919,14 @@
    "id": "src-82da67b211",
    "mode": "auto",
    "name": "Facebook",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "تكنولوجيا",
+   "id": "src-eef6b802b5",
+   "mode": "auto",
+   "name": "متن نيوز",
    "ok_last_run": null
   },
   {
