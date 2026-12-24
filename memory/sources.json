@@ -3,10 +3,26 @@
  "sources": [
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-d7d9ef11ac",
+   "cat": "أخبار عربية",
+   "id": "src-cc671674a7",
    "mode": "auto",
-   "name": "Investing.com",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-c830933087",
+   "mode": "auto",
+   "name": "فرانس 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
    "ok_last_run": null
   },
   {
@@ -15,6 +31,14 @@
    "id": "src-9fe83a08ee",
    "mode": "auto",
    "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-d7d9ef11ac",
+   "mode": "auto",
+   "name": "Investing.com",
    "ok_last_run": null
   },
   {
@@ -35,10 +59,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "اقتصاد وأعمال",
+   "id": "src-d6a87359f5",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
@@ -60,9 +84,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
+   "id": "src-97cdad8a42",
    "mode": "auto",
-   "name": "اليوم السابع",
+   "name": "autozone-mag.com",
    "ok_last_run": null
   },
   {
@@ -71,6 +95,14 @@
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-c73392d728",
+   "mode": "auto",
+   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -91,18 +123,10 @@
   },
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-c830933087",
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
    "mode": "auto",
-   "name": "فرانس 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
+   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -163,14 +187,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-fd23f61ef5",
    "mode": "auto",
@@ -183,14 +199,6 @@
    "id": "src-7e32907ed5",
    "mode": "auto",
    "name": "PANET",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-c73392d728",
-   "mode": "auto",
-   "name": "بوابة الأهرام",
    "ok_last_run": null
   },
   {
@@ -223,6 +231,14 @@
    "id": "src-5bfb1e6aa7",
    "mode": "auto",
    "name": "DW عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -271,14 +287,6 @@
    "id": "src-82da67b211",
    "mode": "auto",
    "name": "Facebook",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -340,6 +348,14 @@
   {
    "active": true,
    "cat": "أسعار الذهب",
+   "id": "src-cd220cf4a3",
+   "mode": "auto",
+   "name": "سي نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
    "id": "src-3951f87ae6",
    "mode": "auto",
    "name": "القاهرة 24",
@@ -363,10 +379,10 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-51fc6d655b",
+   "cat": "أسعار الذهب",
+   "id": "src-7909c6eff4",
    "mode": "auto",
-   "name": "اقتصاد سكاي نيوز عربية",
+   "name": "البوابة نيوز",
    "ok_last_run": null
   },
   {
@@ -455,22 +471,6 @@
    "id": "src-2c3490d28e",
    "mode": "auto",
    "name": "بوابة دار المعارف",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-d86e0d0d6a",
-   "mode": "auto",
-   "name": "مبتدا",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-5730003a57",
-   "mode": "auto",
-   "name": "ايكونومي بلس",
    "ok_last_run": null
   },
   {
@@ -667,14 +667,6 @@
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-7909c6eff4",
-   "mode": "auto",
-   "name": "البوابة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ثقافة وفن",
    "id": "src-b04a2fcdee",
    "mode": "auto",
@@ -788,25 +780,9 @@
   {
    "active": true,
    "cat": "تكنولوجيا",
-   "id": "src-cd220cf4a3",
-   "mode": "auto",
-   "name": "سي نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "تكنولوجيا",
    "id": "src-c7e2ae2a7f",
    "mode": "auto",
    "name": "بوابة التكنولوجيا المالية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-668e14cd76",
-   "mode": "auto",
-   "name": "Howl.link",
    "ok_last_run": null
   },
   {
