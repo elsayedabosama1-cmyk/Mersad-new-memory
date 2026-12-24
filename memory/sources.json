@@ -3,18 +3,18 @@
  "sources": [
   {
    "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-4d26cd8dce",
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
    "mode": "auto",
-   "name": "BBC عربي",
+   "name": "الشرق الأوسط",
    "ok_last_run": null
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-cc671674a7",
+   "cat": "أخبار مصر",
+   "id": "src-d2c7131a3e",
    "mode": "auto",
-   "name": "سكاي نيوز عربية",
+   "name": "جريدة الدستور",
    "ok_last_run": null
   },
   {
@@ -28,9 +28,57 @@
   {
    "active": true,
    "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "id": "src-cc671674a7",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-4d26cd8dce",
+   "mode": "auto",
+   "name": "BBC عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-53b1ee4d99",
+   "mode": "auto",
+   "name": "يلاكورة",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "اقتصاد وأعمال",
+   "id": "src-f2e516bd41",
+   "mode": "auto",
+   "name": "جريدة المال",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9970632f55",
+   "mode": "auto",
+   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -76,25 +124,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-d2c7131a3e",
-   "mode": "auto",
-   "name": "جريدة الدستور",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-b742677754",
    "mode": "auto",
    "name": "السفير العربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-53b1ee4d99",
-   "mode": "auto",
-   "name": "يلاكورة",
    "ok_last_run": null
   },
   {
@@ -155,6 +187,14 @@
   },
   {
    "active": true,
+   "cat": "رياضة",
+   "id": "src-71b130baea",
+   "mode": "auto",
+   "name": "Kooora",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-c73392d728",
    "mode": "auto",
@@ -164,25 +204,9 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-74541a6435",
    "mode": "auto",
    "name": "Anadolu Ajansı",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-9970632f55",
-   "mode": "auto",
-   "name": "العربية",
    "ok_last_run": null
   },
   {
@@ -219,34 +243,10 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-f2e516bd41",
-   "mode": "auto",
-   "name": "جريدة المال",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار عالمية",
    "id": "src-61fae57e27",
    "mode": "auto",
    "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -267,14 +267,6 @@
   },
   {
    "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-89b43d63a8",
-   "mode": "auto",
-   "name": "CNBC عربية",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-1c07652d31",
    "mode": "auto",
@@ -287,14 +279,6 @@
    "id": "src-a278a603c8",
    "mode": "auto",
    "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-72e254b5d2",
-   "mode": "auto",
-   "name": "Iran International",
    "ok_last_run": null
   },
   {
@@ -347,22 +331,6 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-192f647ce6",
-   "mode": "auto",
-   "name": "وان ثري",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-81c99eb19b",
-   "mode": "auto",
-   "name": "الزمالك اليوم",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "اقتصاد وأعمال",
    "id": "src-f2ed90fffa",
    "mode": "auto",
@@ -391,14 +359,6 @@
    "id": "src-d7d9ef11ac",
    "mode": "auto",
    "name": "Investing.com",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-b42698ab09",
-   "mode": "auto",
-   "name": "موقع الدفاع العربي",
    "ok_last_run": null
   },
   {
