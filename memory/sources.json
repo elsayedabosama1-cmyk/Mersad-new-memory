@@ -3,10 +3,18 @@
  "sources": [
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-de37861eaa",
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
    "mode": "auto",
-   "name": "نجوم إف إم",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-f2e516bd41",
+   "mode": "auto",
+   "name": "جريدة المال",
    "ok_last_run": null
   },
   {
@@ -28,6 +36,22 @@
   {
    "active": true,
    "cat": "أخبار عالمية",
+   "id": "src-5bfb1e6aa7",
+   "mode": "auto",
+   "name": "DW عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-61fae57e27",
+   "mode": "auto",
+   "name": "اليوم السابع",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
@@ -35,10 +59,34 @@
   },
   {
    "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
+   "cat": "أخبار عالمية",
+   "id": "src-3fd34478f8",
    "mode": "auto",
-   "name": "الشرق الأوسط",
+   "name": "يورونيوز عربي",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-811afa2769",
+   "mode": "auto",
+   "name": "FilGoal",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "رياضة",
+   "id": "src-de37861eaa",
+   "mode": "auto",
+   "name": "نجوم إف إم",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عالمية",
+   "id": "src-c830933087",
+   "mode": "auto",
+   "name": "فرانس 24",
    "ok_last_run": null
   },
   {
@@ -55,14 +103,6 @@
    "id": "src-d2c7131a3e",
    "mode": "auto",
    "name": "جريدة الدستور",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-3fd34478f8",
-   "mode": "auto",
-   "name": "يورونيوز عربي",
    "ok_last_run": null
   },
   {
@@ -84,25 +124,25 @@
   {
    "active": true,
    "cat": "رياضة",
-   "id": "src-152c74cf7d",
+   "id": "src-71b130baea",
    "mode": "auto",
-   "name": "شبكة رؤية الإخبارية",
+   "name": "Kooora",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-d6a87359f5",
+   "mode": "auto",
+   "name": "الشرق بلومبرغ",
    "ok_last_run": null
   },
   {
    "active": true,
    "cat": "رياضة",
-   "id": "src-811afa2769",
+   "id": "src-152c74cf7d",
    "mode": "auto",
-   "name": "FilGoal",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-c830933087",
-   "mode": "auto",
-   "name": "فرانس 24",
+   "name": "شبكة رؤية الإخبارية",
    "ok_last_run": null
   },
   {
@@ -124,14 +164,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-61fae57e27",
-   "mode": "auto",
-   "name": "اليوم السابع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-9970632f55",
    "mode": "auto",
    "name": "العربية",
@@ -139,10 +171,10 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-f2e516bd41",
+   "cat": "أخبار مصر",
+   "id": "src-2280e092aa",
    "mode": "auto",
-   "name": "جريدة المال",
+   "name": "studio.dostor.org",
    "ok_last_run": null
   },
   {
@@ -195,14 +227,6 @@
   },
   {
    "active": true,
-   "cat": "رياضة",
-   "id": "src-71b130baea",
-   "mode": "auto",
-   "name": "Kooora",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "أخبار مصر",
    "id": "src-82da67b211",
    "mode": "auto",
@@ -231,22 +255,6 @@
    "id": "src-103608b843",
    "mode": "auto",
    "name": "CNN Arabic",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-d6a87359f5",
-   "mode": "auto",
-   "name": "الشرق بلومبرغ",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عالمية",
-   "id": "src-5bfb1e6aa7",
-   "mode": "auto",
-   "name": "DW عربية",
    "ok_last_run": null
   },
   {
@@ -311,14 +319,6 @@
    "id": "src-a278a603c8",
    "mode": "auto",
    "name": "البورصة نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "رياضة",
-   "id": "src-c71e2a3239",
-   "mode": "auto",
-   "name": "الوطن سبورت",
    "ok_last_run": null
   },
   {
@@ -927,14 +927,6 @@
    "id": "src-5acf0c0633",
    "mode": "auto",
    "name": "مجلة أرقام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "تكنولوجيا",
-   "id": "src-46bb4f3db8",
-   "mode": "auto",
-   "name": "جريدة المستقبل",
    "ok_last_run": null
   },
   {
