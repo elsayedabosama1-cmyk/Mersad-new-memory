@@ -3,10 +3,34 @@
  "sources": [
   {
    "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-d7d9ef11ac",
+   "mode": "auto",
+   "name": "Investing.com",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-9fe83a08ee",
    "mode": "auto",
    "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1e2583bdc7",
+   "mode": "auto",
+   "name": "Masrawy",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-1d57a17a6d",
+   "mode": "auto",
+   "name": "برلمانى",
    "ok_last_run": null
   },
   {
@@ -31,14 +55,6 @@
    "id": "src-eb3dadc736",
    "mode": "auto",
    "name": "بوابة الشروق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-1e2583bdc7",
-   "mode": "auto",
-   "name": "Masrawy",
    "ok_last_run": null
   },
   {
@@ -147,6 +163,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-fd23f61ef5",
    "mode": "auto",
@@ -183,14 +207,6 @@
    "id": "src-01098119d5",
    "mode": "auto",
    "name": "https://www.sabanew.net/",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
@@ -323,10 +339,18 @@
   },
   {
    "active": true,
-   "cat": "اقتصاد وأعمال",
-   "id": "src-d7d9ef11ac",
+   "cat": "أسعار الذهب",
+   "id": "src-3951f87ae6",
    "mode": "auto",
-   "name": "Investing.com",
+   "name": "القاهرة 24",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أسعار الذهب",
+   "id": "src-9a9cc47f26",
+   "mode": "auto",
+   "name": "صدى العرب",
    "ok_last_run": null
   },
   {
@@ -451,22 +475,6 @@
   },
   {
    "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-cd220cf4a3",
-   "mode": "auto",
-   "name": "سي نيوز",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أسعار الذهب",
-   "id": "src-e9acd41863",
-   "mode": "auto",
-   "name": "جريدة الطريق",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ثقافة وفن",
    "id": "src-a3388ea1fe",
    "mode": "auto",
@@ -539,14 +547,6 @@
   },
   {
    "active": true,
-   "cat": "صحة",
-   "id": "src-3951f87ae6",
-   "mode": "auto",
-   "name": "القاهرة 24",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
    "cat": "ثقافة وفن",
    "id": "src-ea163e7d44",
    "mode": "auto",
@@ -607,14 +607,6 @@
    "id": "src-551b434c68",
    "mode": "auto",
    "name": "الأسبوع",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "صحة",
-   "id": "src-9a9cc47f26",
-   "mode": "auto",
-   "name": "صدى العرب",
    "ok_last_run": null
   },
   {
@@ -796,6 +788,14 @@
   {
    "active": true,
    "cat": "تكنولوجيا",
+   "id": "src-cd220cf4a3",
+   "mode": "auto",
+   "name": "سي نيوز",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "تكنولوجيا",
    "id": "src-c7e2ae2a7f",
    "mode": "auto",
    "name": "بوابة التكنولوجيا المالية",
@@ -943,14 +943,6 @@
    "id": "src-72829e9534",
    "mode": "auto",
    "name": "أخبار الغد",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "البورصة",
-   "id": "src-1ceb8f429d",
-   "mode": "auto",
-   "name": "صحيفة اخبارنا",
    "ok_last_run": null
   },
   {
