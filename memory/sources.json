@@ -3,10 +3,34 @@
  "sources": [
   {
    "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-eb3dadc736",
+   "mode": "auto",
+   "name": "بوابة الشروق",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار عربية",
    "id": "src-cc671674a7",
    "mode": "auto",
    "name": "سكاي نيوز عربية",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-9fe83a08ee",
+   "mode": "auto",
+   "name": "الشرق الأوسط",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-ef91d2cd97",
+   "mode": "auto",
+   "name": "الوطن",
    "ok_last_run": null
   },
   {
@@ -23,6 +47,14 @@
    "id": "src-82da67b211",
    "mode": "auto",
    "name": "Facebook",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
+   "cat": "أخبار مصر",
+   "id": "src-097f7f47a1",
+   "mode": "auto",
+   "name": "الهيئة الوطنية للإعلام",
    "ok_last_run": null
   },
   {
@@ -55,14 +87,6 @@
    "id": "src-4d26cd8dce",
    "mode": "auto",
    "name": "BBC عربي",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-9fe83a08ee",
-   "mode": "auto",
-   "name": "الشرق الأوسط",
    "ok_last_run": null
   },
   {
@@ -108,17 +132,17 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-d2c7131a3e",
+   "id": "src-76e9c23515",
    "mode": "auto",
-   "name": "جريدة الدستور",
+   "name": "قناة النيل للأخبار",
    "ok_last_run": null
   },
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-ef91d2cd97",
+   "id": "src-d2c7131a3e",
    "mode": "auto",
-   "name": "الوطن",
+   "name": "جريدة الدستور",
    "ok_last_run": null
   },
   {
@@ -135,14 +159,6 @@
    "id": "src-1ceb8f429d",
    "mode": "auto",
    "name": "صحيفة اخبارنا",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
-   "id": "src-eb3dadc736",
-   "mode": "auto",
-   "name": "بوابة الشروق",
    "ok_last_run": null
   },
   {
@@ -203,6 +219,14 @@
   },
   {
    "active": true,
+   "cat": "أخبار عربية",
+   "id": "src-243e3cb37e",
+   "mode": "auto",
+   "name": "الجزيرة نت",
+   "ok_last_run": null
+  },
+  {
+   "active": true,
    "cat": "أخبار مصر",
    "id": "src-3141b06f11",
    "mode": "auto",
@@ -220,14 +244,6 @@
   {
    "active": true,
    "cat": "أخبار مصر",
-   "id": "src-097f7f47a1",
-   "mode": "auto",
-   "name": "الهيئة الوطنية للإعلام",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار مصر",
    "id": "src-b3c92f1e49",
    "mode": "auto",
    "name": "dostor.org",
@@ -239,14 +255,6 @@
    "id": "src-e0a86d6d40",
    "mode": "auto",
    "name": "winwin",
-   "ok_last_run": null
-  },
-  {
-   "active": true,
-   "cat": "أخبار عربية",
-   "id": "src-243e3cb37e",
-   "mode": "auto",
-   "name": "الجزيرة نت",
    "ok_last_run": null
   },
   {
